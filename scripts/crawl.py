@@ -292,19 +292,26 @@ TRACKED = (("title", "タイトル"), ("start", "開始日"), ("end", "終了日
            ("venue", "会場"))
 
 
-def merge(old: dict | None, new: dict, today: str, detail_read: bool, initial: bool) -> tuple[dict | None, list[dict]]:
+def merge(old: dict | None, new: dict, today: str, detail_read: bool, initial: bool,
+          detail_wins: tuple = ()) -> tuple[dict | None, list[dict]]:
     """保存済みの1件と新しい事実をあわせる。変更が無ければ (None, [])。変化は history に残す。
-    個別ページを読まなかった日は、一覧から取れなかった項目(会場・休館日など)を前の値のまま残す。"""
+    個別ページを読まなかった日は、一覧から取れなかった項目(会場・休館日など)を前の値のまま残す。
+    detail_wins は、個別ページの値を優先する項目。読まなかった日に一覧の値へ戻さない(次に個別ページを読んだ日に変わる)。"""
     if old is None:
         rec = dict(new)
         rec.update({"first_seen": today, "initial": initial, "detail_on": today if detail_read else None,
                     "updated_on": today, "history": []})
         return rec, []
     rec = dict(old)
+    if not detail_read and old.get("detail_on") and detail_wins:
+        new = {**new, **{k: old.get(k) for k in detail_wins}}
     for k, v in new.items():
         if k in ("venue", "closed", "hours", "fee") and not detail_read and v is None:
             continue
         if k == "lastmod" and v is None:
+            continue
+        if k == "parts" and not v and not detail_read and _same_period(old, new):
+            # 前期・後期は個別ページにしか無い館がある。読まなかった日に消さない(会期が変わったら古い区切りは残さない)
             continue
         rec[k] = v
     if detail_read:
@@ -330,6 +337,10 @@ def merge(old: dict | None, new: dict, today: str, detail_read: bool, initial: b
     if rec == old:
         return None, []
     return rec, uniq
+
+
+def _same_period(a: dict, b: dict) -> bool:
+    return all(a.get(k) == b.get(k) for k in ("start", "end", "end_note"))
 
 
 def _show(v, key):
@@ -466,8 +477,10 @@ def crawl_museum(mod: ModuleType, get, store: Store, today: datetime.date, prev_
     t = today.isoformat()
     new_ids, changed = [], []
     writes = []
+    wins = (("title", "tentative") if m.get("detail_title_wins") else ()) + \
+        (("start", "end", "end_note", "parts", "period_text") if m.get("detail_period_wins") else ())
     for eid, rec in built.items():
-        merged, ch = merge(known.get(eid), rec, t, eid in detail_read, initial)
+        merged, ch = merge(known.get(eid), rec, t, eid in detail_read, initial, wins)
         if merged is None:
             continue
         writes.append(merged)
@@ -508,7 +521,10 @@ def run(mods, getter, store: Store, today: datetime.date, detail_budget: int | N
         get = getter.for_museum(mod.MUSEUM)
         try:
             r = crawl_museum(mod, get, store, today, prev, detail_budget, backfill, initial)
-            prev.update({"last_ok": t, "listed": r["listed"], "fail_streak": 0, "last_error": None})
+            prev.update({"last_ok": t, "fail_streak": 0, "last_error": None})
+            if not backfill:
+                # 件数の急減の基準は毎日の一覧だけ。過去分込みの件数を入れると、翌日から毎回「急減」で止まる
+                prev["listed"] = r["listed"]
             summary["museums"][slug] = {"status": "ok", **r}
         except BlockedError as e:
             prev.update({"fail_streak": int(prev.get("fail_streak") or 0) + 1, "last_error": f"blocked: {e}",
