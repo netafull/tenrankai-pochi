@@ -1,0 +1,23 @@
+{
+ "museum": "craft",
+ "id": "h28-03",
+ "url": "https://www.momat.go.jp/craft-museum/exhibitions/h28-03",
+ "title": "動物集合",
+ "category": null,
+ "start": "2017-02-28",
+ "end": "2017-05-21",
+ "end_note": null,
+ "parts": [],
+ "period_text": "2017年2月28日（火）－2017年5月21日（日）",
+ "venue": null,
+ "closed": "月曜日（3月20日、27日、4月3日、5月1日は開館）、3月21日（火）",
+ "hours": "10:00 – 17:00 ※入館時間は閉館30分前まで",
+ "fee": "一般210円（100円） 大学生70円（40円） 無料観覧日",
+ "tentative": false,
+ "lastmod": "2024-02-21T10:57:32",
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "detail_on": null,
+ "updated_on": "2026-12-24",
+ "history": []
+}

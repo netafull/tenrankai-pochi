@@ -1,0 +1,23 @@
+{
+ "museum": "craft",
+ "id": "r3-02",
+ "url": "https://www.momat.go.jp/craft-museum/exhibitions/r3-02",
+ "title": "めぐるアール・ヌーヴォー展 モードのなかの日本工芸とデザイン",
+ "category": null,
+ "start": "2021-12-25",
+ "end": "2022-03-21",
+ "end_note": null,
+ "parts": [],
+ "period_text": "2021年12月25日（土）- 2022年3月21日（月・祝）",
+ "venue": null,
+ "closed": "月曜日（1/10、3/21は開館）、年末年始（12月27日～1月1日）、1月11日（火）",
+ "hours": "午前9時30分-午後5時30分 ※入館時間は閉館30分前まで",
+ "fee": "一般 300円 250円 250円 大学生 150円",
+ "tentative": false,
+ "lastmod": "2023-12-27T11:32:13",
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "detail_on": null,
+ "updated_on": "2026-12-24",
+ "history": []
+}

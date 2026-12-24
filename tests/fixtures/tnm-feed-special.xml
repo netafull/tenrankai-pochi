@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+	<channel>
+		<title>東京国立博物館 - 特別展</title>
+		<link>https://www.tnm.jp</link>
+		<description>&lt;p&gt;（説明文は省略）&lt;/p&gt;</description>
+		<language>ja</language>
+		<copyright>Copyright  2004-2011</copyright>
+		<item>
+			<title>特別展「源氏物語　王朝のかがやき」</title>
+			<link>https://www.tnm.jp/modules/r_free_page/index.php?id=2763</link>
+			<description>&lt;p&gt;（説明文は省略）&lt;/p&gt;平成館 特別展示室&lt;br /&gt;2027年1月19日（火）～2027年3月14日（日）</description>
+			<guid isPermaLink="true">https://www.tnm.jp/modules/r_free_page/index.php?id=2763</guid>
+			<pubDate>Wed, 23 Apr 2025 00:00:00 +0900</pubDate>
+		</item>
+		<item>
+			<title>特別展「横尾忠則　生老病死・異」</title>
+			<link>https://www.tnm.jp/modules/r_free_page/index.php?id=2784</link>
+			<description>&lt;p&gt;（説明文は省略）&lt;/p&gt;本館 A室&lt;br /&gt;2027年4月20日（火）～2027年7月2日（金）</description>
+			<guid isPermaLink="true">https://www.tnm.jp/modules/r_free_page/index.php?id=2784</guid>
+			<pubDate>Mon, 21 Dec 2026 00:00:00 +0900</pubDate>
+		</item>
+		<item>
+			<title>智証大師諡号1100年記念　特別展「国宝 三井寺のすべて」</title>
+			<link>https://www.tnm.jp/modules/r_free_page/index.php?id=2777</link>
+			<description>&lt;p&gt;（説明文は省略）&lt;/p&gt;平成館 特別展示室&lt;br /&gt;2027年4月20日（火）～2027年6月13日（日）</description>
+			<guid isPermaLink="true">https://www.tnm.jp/modules/r_free_page/index.php?id=2777</guid>
+			<pubDate>Fri, 16 Oct 2026 00:00:00 +0900</pubDate>
+		</item>
+	</channel>
+</rss>

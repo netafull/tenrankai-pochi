@@ -1,0 +1,34 @@
+{
+ "museum": "craft",
+ "id": "h10-03",
+ "url": "https://www.momat.go.jp/craft-museum/exhibitions/h10-03",
+ "title": "近代日本工芸の巨匠展 : 常設展 : 所蔵作品による",
+ "category": null,
+ "start": "1998-07-31",
+ "end": "1998-09-20",
+ "end_note": null,
+ "parts": [
+  {
+   "label": "前期",
+   "start": "1998-07-31",
+   "end": "1998-08-30"
+  },
+  {
+   "label": "後期",
+   "start": "1998-09-02",
+   "end": "1998-09-20"
+  }
+ ],
+ "period_text": "1998年7月31日（金）－9月20日（日）",
+ "venue": "東京国立近代美術館工芸館",
+ "closed": null,
+ "hours": null,
+ "fee": "一般 420（210）円／高校・大学生130（70）円／小・中学生70（40）円",
+ "tentative": false,
+ "lastmod": "2024-02-20T18:01:48",
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "detail_on": null,
+ "updated_on": "2026-12-24",
+ "history": []
+}

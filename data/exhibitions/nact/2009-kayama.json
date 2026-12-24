@@ -1,0 +1,23 @@
+{
+ "museum": "nact",
+ "id": "2009-kayama",
+ "url": "https://www.nact.jp/exhibition_special/2009/kayama/",
+ "title": "加山又造展",
+ "category": "企画展",
+ "start": "2009-01-21",
+ "end": "2009-03-02",
+ "end_note": null,
+ "parts": [],
+ "period_text": "2009年1月21日（水）?3月2日（月）",
+ "venue": "国立新美術館 企画展示室1E",
+ "closed": "毎週火曜日（祝日又は振替休日に当たる場合は開館し、翌平日休館）",
+ "hours": "10：00から18：00まで ※金曜日は20：00まで。入館は閉館の30分前まで。",
+ "fee": "当日券 1,300円（一般）、900円（大学生）、700円（高校生）",
+ "tentative": false,
+ "lastmod": "2023-03-20T15:59:58+09:00",
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "detail_on": "2026-12-24",
+ "updated_on": "2026-12-24",
+ "history": []
+}

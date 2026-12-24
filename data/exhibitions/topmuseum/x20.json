@@ -1,0 +1,23 @@
+{
+ "museum": "topmuseum",
+ "id": "x20",
+ "url": "https://topmuseum.jp/exhibition/20/",
+ "title": "オノデラユキ",
+ "category": null,
+ "start": "2010-07-27",
+ "end": "2010-09-26",
+ "end_note": null,
+ "parts": [],
+ "period_text": "2010年7月27日（火） ～ 9月26日（日）",
+ "venue": "２階展示室",
+ "closed": "毎週月曜日（休館日が祝日・振替休日の場合はその翌日）",
+ "hours": null,
+ "fee": "一般 700（560）円／学生 600（480）円／中高生・65歳以上 500（400）円 ※9/20(月・祝)は65歳以上無料 小学生以下および障害者手帳をお持ちの方とその介護者は無料／第3水曜日は65歳以上無料",
+ "tentative": false,
+ "lastmod": "2026-05-27T04:49:28+00:00",
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "detail_on": "2026-12-24",
+ "updated_on": "2026-12-24",
+ "history": []
+}

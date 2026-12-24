@@ -1,0 +1,34 @@
+{
+ "museum": "rekihaku",
+ "id": "2027_exhibitions_kikaku_hatamoto",
+ "url": "https://www.rekihaku.ac.jp/event/2027_exhibitions_kikaku_hatamoto.html",
+ "title": "旗本とはなにか―天下泰平を支えた人びと―",
+ "category": "企画展示",
+ "start": "2027-03-09",
+ "end": "2027-05-09",
+ "end_note": null,
+ "parts": [
+  {
+   "label": "前期",
+   "start": "2027-03-09",
+   "end": "2027-04-11"
+  },
+  {
+   "label": "後期",
+   "start": "2027-04-13",
+   "end": "2027-05-09"
+  }
+ ],
+ "period_text": "2027年3月 9日(火)～2027年5月 9日(日)",
+ "venue": "国立歴史民俗博物館 企画展示室A・B",
+ "closed": "月曜日（月曜日が休日にあたる場合は開館し、翌平日休館）",
+ "hours": "9:30 ～ 17:00（入館は16:30まで） ※開館日・開館時間を変更する場合があります。",
+ "fee": "一般1500円／大学生800円",
+ "tentative": false,
+ "lastmod": null,
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "detail_on": "2026-12-24",
+ "updated_on": "2026-12-24",
+ "history": []
+}

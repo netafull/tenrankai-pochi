@@ -1,0 +1,23 @@
+{
+ "museum": "craft",
+ "id": "h16-01",
+ "url": "https://www.momat.go.jp/craft-museum/exhibitions/h16-01",
+ "title": "アール・デコの精華 : 所蔵作品展",
+ "category": null,
+ "start": "2004-04-20",
+ "end": "2004-06-27",
+ "end_note": null,
+ "parts": [],
+ "period_text": "2004(平成16)年4月20日(火)～6月27日(日)",
+ "venue": "東京国立近代美術館工芸館",
+ "closed": "月曜日(ただし5月3日(月･祝)は開館。5月6日(木)は休館)",
+ "hours": "午前10時～午後5時（入館は午後4時30分まで）",
+ "fee": "一般200円(100円)、大学生70円(40円)、高校生40円(20円) 無料観覧日",
+ "tentative": false,
+ "lastmod": "2024-01-24T16:53:54",
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "detail_on": null,
+ "updated_on": "2026-12-24",
+ "history": []
+}

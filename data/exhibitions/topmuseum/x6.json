@@ -1,0 +1,23 @@
+{
+ "museum": "topmuseum",
+ "id": "x6",
+ "url": "https://topmuseum.jp/exhibition/6/",
+ "title": "APAアワード2010",
+ "category": null,
+ "start": "2010-03-06",
+ "end": "2010-03-21",
+ "end_note": null,
+ "parts": [],
+ "period_text": "2010年3月6日（土） ～ 3月21日（日）",
+ "venue": null,
+ "closed": "毎週月曜日（休館日が祝日・振替休日の場合はその翌日）",
+ "hours": null,
+ "fee": "大人 500円／学生(高校生以上) 300円",
+ "tentative": false,
+ "lastmod": "2026-05-26T11:39:08+00:00",
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "detail_on": "2026-12-24",
+ "updated_on": "2026-12-24",
+ "history": []
+}
