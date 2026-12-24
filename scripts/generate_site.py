@@ -200,7 +200,7 @@ h2, h1.pt { font-size: 18px; padding-left: 10px; border-left: 4px solid var(--ac
 .item .p { margin-top: 6px; font-size: 13px; }
 .b { display: inline-block; font-size: 11px; font-weight: 700; padding: 1px 8px; border-radius: 999px; margin-right: 6px;
   vertical-align: 1px; border: 1px solid var(--accent); color: var(--accent); }
-.b.last { background: var(--accent); color: #fff; }
+.b.last { background: var(--accent); color: var(--card); }
 .b.end { border-color: var(--line); color: var(--muted); }
 @media (prefers-color-scheme: dark) { .b.last { color: #151313; } }
 .tag { font-size: 11px; color: var(--muted); border: 1px solid var(--line); border-radius: 4px; padding: 0 5px; margin-left: 4px; }
