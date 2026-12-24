@@ -79,10 +79,6 @@ def jp(dt: datetime.date, year: bool = True) -> str:
     return f"{dt.year}年{dt.month}月{dt.day}日（{w}）" if year else f"{dt.month}月{dt.day}日（{w}）"
 
 
-def short(dt: datetime.date) -> str:
-    return f"{dt.year}.{dt.month}.{dt.day}"
-
-
 def period_label(ex: dict) -> str:
     s, e = d(ex["start"]), d(ex.get("end"))
     if e:
@@ -90,12 +86,25 @@ def period_label(ex: dict) -> str:
     return f"{jp(s)}～{ex.get('end_note') or '終了日は公式サイトで確認'}"
 
 
-def period_short(ex: dict) -> str:
+YEAR_GAP_DAYS = 330   # 今日からこれより離れた日付には年を付ける(月日だけだと何年か紛らわしいため)
+
+
+def period_html(ex: dict, today: datetime.date) -> str:
+    """一覧・表・個別ページ上部の会期(エスケープ済みHTML)。例 10/24（土）～1/17（日）。
+    年は紛らわしいときだけ、曜日は終わっていない展覧会だけに付ける。SEARCH_JS の per() と同じ決まり(直すときは両方)。"""
     s, e = d(ex["start"]), d(ex.get("end"))
-    if e:
-        tail = f"{e.month}.{e.day}" if e.year == s.year else short(e)
-        return f"{short(s)}～{tail}"
-    return f"{short(s)}～{ex.get('end_note') or ''}"
+    ended = status(ex, today) == "ended"
+
+    def far(x):
+        return abs((x - today).days) > YEAR_GAP_DAYS
+
+    def day(x, year):
+        y = f"<i>{x.year}/</i>" if year else ""
+        w = "" if ended else f"<i>（{WEEKDAYS[x.weekday()]}）</i>"
+        return f'<span class="dt">{y}<b>{x.month}/{x.day}</b>{w}</span>'
+    s_year = ended or far(s)
+    tail = day(e, (e.year != s.year) if ended else far(e)) if e else esc(ex.get("end_note") or "")
+    return f'<span class="per">{day(s, s_year)}<i class="to">～</i>{tail}</span>'
 
 
 def status(ex: dict, today: datetime.date) -> str:
@@ -197,7 +206,13 @@ h2, h1.pt { font-size: 18px; padding-left: 10px; border-left: 4px solid var(--ac
 .item .mu { font-size: 12px; color: var(--muted); }
 .item .t { font-size: 15px; font-weight: 600; margin-top: 2px; display: -webkit-box; -webkit-line-clamp: 3;
   -webkit-box-orient: vertical; overflow: hidden; }
-.item .p { margin-top: 6px; font-size: 13px; }
+.item .p, .detail .p { margin-top: 6px; font-size: 16px; }
+.item .p .b, .detail .p .b { vertical-align: 2px; }
+.per { font-variant-numeric: tabular-nums; }
+.per .dt { white-space: nowrap; }
+.per b { font-weight: 600; }
+.per i { font-style: normal; font-size: .75em; color: var(--muted); }
+.per i.to { font-size: .85em; margin: 0 4px; }
 .b { display: inline-block; font-size: 11px; font-weight: 700; padding: 1px 8px; border-radius: 999px; margin-right: 6px;
   vertical-align: 1px; border: 1px solid var(--accent); color: var(--accent); }
 .b.last { background: var(--accent); color: var(--card); }
@@ -216,6 +231,7 @@ table.list { width: 100%; border-collapse: collapse; font-size: 13px; }
 table.list th, table.list td { border-bottom: 1px solid var(--line); text-align: left; padding: 7px 8px; vertical-align: top; }
 table.list th { color: var(--muted); font-weight: 500; white-space: nowrap; background: var(--bg); }
 table.list td.d { white-space: nowrap; }
+table.list .per i { font-size: .9em; }
 table.list a { color: var(--accent); text-decoration: none; }
 .detail { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 20px; margin-top: 12px; }
 .detail h1 { font-size: 21px; line-height: 1.45; }
@@ -426,7 +442,7 @@ def render_card(ex: dict, today: datetime.date) -> str:
     tag = '<span class="tag">仮称</span>' if ex.get("tentative") else ""
     return (f'<a class="item" href="/{ex_path(ex)}"><div class="mu">{esc(m["name"])}・{esc(m.get("pref", ""))}</div>'
             f'<div class="t">{esc(ex["title"])}{tag}</div>'
-            f'<div class="p"><span class="b {cls}">{esc(label)}</span>{esc(period_short(ex))}</div></a>')
+            f'<div class="p"><span class="b {cls}">{esc(label)}</span>{period_html(ex, today)}</div></a>')
 
 
 def render_grid(items: list[dict], today: datetime.date, empty: str = "該当する展覧会はありません。") -> str:
@@ -449,7 +465,7 @@ def render_table(items: list[dict], today: datetime.date, show_museum: bool = Tr
     trs = []
     for ex in items:
         mu = f'<td>{esc(museum_of(ex)["name"])}</td>' if show_museum else ""
-        trs.append(f'<tr><td class="d">{esc(period_short(ex))}</td><td><a href="/{ex_path(ex)}">{esc(ex["title"])}</a></td>{mu}</tr>')
+        trs.append(f'<tr><td class="d">{period_html(ex, today)}</td><td><a href="/{ex_path(ex)}">{esc(ex["title"])}</a></td>{mu}</tr>')
     th = "<th>館</th>" if show_museum else ""
     return ('<div class="tablewrap"><table class="list"><thead><tr><th>会期</th><th>展覧会</th>' + th
             + "</tr></thead><tbody>\n" + "\n".join(trs) + "\n</tbody></table></div>")
@@ -542,7 +558,7 @@ def render_ex_page(ex: dict, today: datetime.date, same_museum: list[dict]) -> s
     parts = [f'<div class="detail"><div class="mu"><a href="/museums/{esc(m["slug"])}/">{esc(m["name"])}</a>'
              f'（{esc(m.get("pref", ""))}{esc(m.get("city", ""))}）</div>',
              f'<h1>{esc(ex["title"])}{tag}</h1>', breadcrumb_nav(crumbs),
-             f'<p style="margin-top:8px"><span class="b {cls}">{esc(label)}</span>{esc(period_short(ex))}</p>',
+             f'<p class="p"><span class="b {cls}">{esc(label)}</span>{period_html(ex, today)}</p>',
              f'<table class="facts">{rows}</table>']
     if not (ex.get("closed") or ex.get("hours") or ex.get("fee")):
         parts.append('<p class="note">休館日・開館時間・観覧料は、まだ公式サイトに載っていないか、当サイトで取得できていません。</p>')
@@ -690,6 +706,18 @@ SEARCH_JS = """
   function norm(s) { return String(s || '').normalize('NFKC').toLowerCase(); }
   var today = new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10);
   function st(it) { return it.s > today ? 'upcoming' : (it.e && it.e < today ? 'ended' : 'current'); }
+  // 会期の見せ方。generate_site.period_html と同じ決まり(直すときは両方)
+  function per(it, ended) {
+    function t(x) { return Date.parse(x + 'T00:00:00Z'); }
+    function far(x) { return Math.abs(t(x) - t(today)) / 86400000 > __YEAR_GAP__; }
+    function day(x, year) {
+      var a = x.split('-');
+      return '<span class="dt">' + (year ? '<i>' + a[0] + '/</i>' : '') + '<b>' + (+a[1]) + '/' + (+a[2]) + '</b>' +
+        (ended ? '' : '<i>（' + '日月火水木金土'.charAt(new Date(t(x)).getUTCDay()) + '）</i>') + '</span>';
+    }
+    var tail = it.e ? day(it.e, ended ? it.e.slice(0, 4) !== it.s.slice(0, 4) : far(it.e)) : esc(it.n);
+    return '<span class="per">' + day(it.s, ended || far(it.s)) + '<i class="to">～</i>' + tail + '</span>';
+  }
   function run() {
     var q = norm(box.value.trim());
     var sv = fs ? fs.value : '', pv = fp ? fp.value : '';
@@ -712,7 +740,7 @@ SEARCH_JS = """
       var s = st(it), lb = s === 'upcoming' ? '開催予定' : (s === 'ended' ? '終了' : '開催中');
       return '<a class="item" href="/' + esc(it.u) + '"><div class="mu">' + esc(it.m) + '・' + esc(it.pr) +
         '</div><div class="t">' + esc(it.t) + '</div><div class="p"><span class="b ' + (s === 'ended' ? 'end' : 'now') +
-        '">' + lb + '</span>' + esc(it.p) + '</div></a>';
+        '">' + lb + '</span>' + per(it, s === 'ended') + '</div></a>';
     }).join('');
   }
   box.addEventListener('input', run);
@@ -736,7 +764,7 @@ def build_search_index(items: list[dict]) -> list[dict]:
     for ex in sort_by_start(items, reverse=True):
         m = museum_of(ex)
         out.append({"u": ex_path(ex), "t": ex["title"], "m": m["name"], "pr": m.get("pref", ""), "c": m.get("area", ""),
-                    "s": ex["start"], "e": ex.get("end") or "", "p": period_short(ex)})
+                    "s": ex["start"], "e": ex.get("end") or "", "n": ex.get("end_note") or ""})
     return out
 
 
@@ -749,7 +777,7 @@ def render_search_page() -> str:
             f'<label>都道府県 <select id="f-pref"><option value="">すべて</option>{opts}</select></label></div>'
             + '<p id="search-status"></p><div class="grid" id="search-results"></div>'
             + '<p class="lead">展覧会名・館名・地域（上野・六本木など）で探せます。スペースで区切ると、すべてを含むものに絞ります。</p>'
-            + SEARCH_JS)
+            + SEARCH_JS.replace("__YEAR_GAP__", str(YEAR_GAP_DAYS)))
     crumbs = [("トップ", ""), ("検索", "search/")]
     return list_page("検索", "展覧会を検索", "展覧会名・館名・地域で展覧会を検索。", "search/", crumbs, body)
 
