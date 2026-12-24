@@ -26,8 +26,8 @@
  "nmwa": {
   "last_ok": "2026-12-24",
   "listed": 7,
-  "fail_streak": 1,
-  "last_error": "abort: 一覧の件数が前回(48件)から大きく減りました(7件)",
+  "fail_streak": 0,
+  "last_error": null,
   "last_fail": "2026-12-24"
  },
  "tnm": {
@@ -39,22 +39,22 @@
  "mori": {
   "last_ok": "2026-12-24",
   "listed": 5,
-  "fail_streak": 1,
-  "last_error": "abort: 一覧の件数が前回(15件)から大きく減りました(5件)",
+  "fail_streak": 0,
+  "last_error": null,
   "last_fail": "2026-12-24"
  },
  "ejrcf": {
   "last_ok": "2026-12-24",
   "listed": 7,
-  "fail_streak": 1,
-  "last_error": "abort: 一覧の件数が前回(78件)から大きく減りました(7件)",
+  "fail_streak": 0,
+  "last_error": null,
   "last_fail": "2026-12-24"
  },
  "artizon": {
   "last_ok": "2026-12-24",
   "listed": 7,
-  "fail_streak": 1,
-  "last_error": "abort: 一覧の件数が前回(51件)から大きく減りました(7件)",
+  "fail_streak": 0,
+  "last_error": null,
   "last_fail": "2026-12-24"
  },
  "aichi": {
@@ -72,15 +72,15 @@
   "listed": 125
  },
  "teien": {
-  "fail_streak": 1,
-  "last_error": "abort: 一覧の件数が前回(50件)から大きく減りました(7件)",
+  "fail_streak": 0,
+  "last_error": null,
   "last_fail": "2026-12-24",
   "last_ok": "2026-12-24",
   "listed": 7
  },
  "momak": {
-  "fail_streak": 1,
-  "last_error": "abort: 一覧の件数が前回(45件)から大きく減りました(2件)",
+  "fail_streak": 0,
+  "last_error": null,
   "last_fail": "2026-12-24",
   "last_ok": "2026-12-24",
   "listed": 2
