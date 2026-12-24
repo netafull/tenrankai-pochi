@@ -1,6 +1,7 @@
 """サイト生成(scripts/generate_site.py)のテスト。小さな架空データで生成し、ページ・feed.json・sitemap・開示文を確かめる。"""
 import datetime
 import json
+import re
 import sys
 import tempfile
 import unittest
@@ -70,6 +71,20 @@ class GenerateTest(unittest.TestCase):
                   "search-index.json", "CNAME", ".nojekyll"):
             self.assertTrue((self.docs / p).exists(), p)
         self.assertEqual(self.read("CNAME").strip(), "tenrankai.netaful.jp")
+
+    def test_period_html(self):
+        """会期は月日と曜日。年は、終わった展覧会と、今日から遠い日付だけに付ける。"""
+        def text(start, end, **kw):
+            return re.sub(r"<[^>]+>", "", gs.period_html(rec("nact", "x", "展", start, end, **kw), TODAY))
+        self.assertEqual(text("2026-10-24", "2027-01-17"), "10/24（土）～1/17（日）")
+        self.assertEqual(text("2027-02-02", "2027-03-14"), "2/2（火）～3/14（日）")
+        self.assertEqual(text("2012-06-30", "2012-09-17"), "2012/6/30～9/17")
+        self.assertEqual(text("2025-12-01", "2026-02-01"), "2025/12/1～2026/2/1")
+        self.assertEqual(text("2025-12-01", "2027-01-11"), "2025/12/1（月）～1/11（月）")
+        self.assertEqual(text("2026-12-01", "2028-01-23"), "12/1（火）～2028/1/23（日）")
+        self.assertEqual(text("2026-03-28", None, end_note="2027年1月<中旬>予定"), "3/28（土）～2027年1月&lt;中旬&gt;予定")
+        self.assertIn('<b>10/28</b>', self.read("index.html"))
+        self.assertNotIn("__YEAR_GAP__", self.read("search/index.html"))
 
     def test_top_sections(self):
         top = self.read("index.html")
