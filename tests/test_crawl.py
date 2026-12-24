@@ -80,6 +80,21 @@ class GuardTest(Base):
         self.assertEqual(s["museums"]["aaa"]["status"], "aborted")
         self.assertEqual(len(crawl.load_all(self.tmp.name)), 10)
 
+    def test_backfill_count_is_not_the_baseline(self):
+        """過去分込みの件数を基準にして、翌日の毎日の一覧を「急減」と判定しない。"""
+        many = [entry(f"e{i}") for i in range(10)]
+
+        def lister(get, today, backfill=False):
+            return mc.ListResult(many if backfill else many[:3])
+        mod = fake_museum("aaa", lister)
+        self.run_once([mod], backfill=True, initial=True)
+        self.assertNotIn("listed", self.store.status()["aaa"])
+        s = self.run_once([mod])
+        self.assertEqual(s["museums"]["aaa"]["status"], "ok")
+        self.assertEqual(self.store.status()["aaa"]["listed"], 3)
+        self.run_once([mod], backfill=True)
+        self.assertEqual(self.store.status()["aaa"]["listed"], 3)
+
     def test_min_entries(self):
         mod = fake_museum("aaa", lambda get, today: mc.ListResult([entry("e1")]), min_entries=5)
         self.assertEqual(self.run_once([mod])["museums"]["aaa"]["status"], "aborted")
@@ -183,6 +198,36 @@ class HistoryTest(Base):
         s = self.run_once([mod], g, today=TODAY + datetime.timedelta(days=1))
         self.assertEqual(s["museums"]["aaa"]["details"], 0)
         self.assertEqual(crawl.load_all(self.tmp.name)[0]["closed"], "月曜日")
+
+    def test_parts_from_detail_are_kept(self):
+        """前期・後期が個別ページにしか無くても、読まなかった日に消さない。会期が変わったら残さない。"""
+        def detail(html, entry=None, today=None):
+            return {"period_extra": "前期 2027年1月10日～2月1日\n後期 2027年2月3日～3月1日"}
+        cur = {"period": "2027年1月10日～3月1日"}
+        mod = fake_museum("aaa", lambda get, today: mc.ListResult(
+            [entry("e1", period=cur["period"], need_detail=True)]), detail, detail_per_run=2)
+        g = StubGetter({"https://example.com/e1.html": "x"})
+        self.run_once([mod], g)
+        self.assertEqual(len(crawl.load_all(self.tmp.name)[0]["parts"]), 2)
+        self.run_once([mod], g, today=TODAY + datetime.timedelta(days=1))
+        r = crawl.load_all(self.tmp.name)[0]
+        self.assertEqual((len(r["parts"]), r["history"]), (2, []))
+        cur["period"] = "2027年1月10日～4月1日"
+        self.run_once([mod], g, today=TODAY + datetime.timedelta(days=2))
+        self.assertEqual(crawl.load_all(self.tmp.name)[0]["parts"], [])
+
+    def test_detail_wins_values_do_not_flip_back(self):
+        """個別ページの展覧会名・会期を優先する館で、読まなかった日に一覧の値へ戻さない。"""
+        def detail(html, entry=None, today=None):
+            return {"title": "正式な展覧会名", "period_text": "2027年1月12日～3月5日"}
+        mod = fake_museum("aaa", lambda get, today: mc.ListResult([entry("e1", need_detail=True)]), detail,
+                          detail_per_run=2, detail_title_wins=True, detail_period_wins=True)
+        g = StubGetter({"https://example.com/e1.html": "x"})
+        self.run_once([mod], g)
+        self.run_once([mod], g, today=TODAY + datetime.timedelta(days=1))
+        r = crawl.load_all(self.tmp.name)[0]
+        self.assertEqual((r["title"], r["start"], r["end"], r["history"]),
+                         ("正式な展覧会名", "2027-01-12", "2027-03-05", []))
 
     def test_detail_budget(self):
         items = [entry(f"e{i}", title=None, period=None, need_detail=True) for i in range(5)]
