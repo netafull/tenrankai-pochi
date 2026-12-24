@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+.cache/
+
+# 秘密情報
+.env
+.env.*
+!.env.example
+
+# 巡回の通知用(実行ごとに書き換わる。git には入れない)
+data/run_summary.json

@@ -1,0 +1,34 @@
+{
+ "museum": "craft",
+ "id": "482",
+ "url": "https://www.momat.go.jp/craft-museum/exhibitions/482",
+ "title": "「織」を極める：人間国宝 北村武資",
+ "category": null,
+ "start": "2012-02-07",
+ "end": "2012-04-15",
+ "end_note": null,
+ "parts": [
+  {
+   "label": "前期",
+   "start": "2012-02-07",
+   "end": "2012-03-11"
+  },
+  {
+   "label": "後期",
+   "start": "2012-03-13",
+   "end": "2012-04-15"
+  }
+ ],
+ "period_text": "2012年2月7日(火)～4月15日(日)",
+ "venue": null,
+ "closed": "月曜日(3月19日、3月26日、4月2日は開館)",
+ "hours": "10:00-17:00（入館は閉館30分前まで）",
+ "fee": "一般500円（350円） 大学生300円（150円） 一般850円 大学生450円",
+ "tentative": false,
+ "lastmod": "2024-02-20T19:40:56",
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "detail_on": null,
+ "updated_on": "2026-12-24",
+ "history": []
+}

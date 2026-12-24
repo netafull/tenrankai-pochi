@@ -1,0 +1,90 @@
+{
+ "nact": {
+  "last_ok": "2026-12-24",
+  "listed": 160,
+  "fail_streak": 0,
+  "last_error": null
+ },
+ "tobikan": {
+  "last_ok": "2026-12-24",
+  "listed": 125,
+  "fail_streak": 0,
+  "last_error": null
+ },
+ "momat": {
+  "fail_streak": 1,
+  "last_error": "blocked: HTTP 403: https://www.momat.go.jp/exhibitions/572",
+  "last_fail": "2026-12-24"
+ },
+ "craft": {
+  "fail_streak": 0,
+  "last_error": null,
+  "last_fail": "2026-12-24",
+  "last_ok": "2026-12-24",
+  "listed": 302
+ },
+ "nmwa": {
+  "last_ok": "2026-12-24",
+  "listed": 48,
+  "fail_streak": 0,
+  "last_error": null
+ },
+ "tnm": {
+  "last_ok": "2026-12-24",
+  "listed": 4,
+  "fail_streak": 0,
+  "last_error": null
+ },
+ "mori": {
+  "last_ok": "2026-12-24",
+  "listed": 15,
+  "fail_streak": 0,
+  "last_error": null
+ },
+ "ejrcf": {
+  "last_ok": "2026-12-24",
+  "listed": 78,
+  "fail_streak": 0,
+  "last_error": null
+ },
+ "artizon": {
+  "last_ok": "2026-12-24",
+  "listed": 51,
+  "fail_streak": 0,
+  "last_error": null
+ },
+ "aichi": {
+  "fail_streak": 0,
+  "last_error": null,
+  "last_fail": "2026-12-24",
+  "last_ok": "2026-12-24",
+  "listed": 5
+ },
+ "topmuseum": {
+  "fail_streak": 0,
+  "last_error": null,
+  "last_fail": "2026-12-24",
+  "last_ok": "2026-12-24",
+  "listed": 126
+ },
+ "teien": {
+  "fail_streak": 0,
+  "last_error": null,
+  "last_fail": "2026-12-24",
+  "last_ok": "2026-12-24",
+  "listed": 50
+ },
+ "momak": {
+  "fail_streak": 0,
+  "last_error": null,
+  "last_fail": "2026-12-24",
+  "last_ok": "2026-12-24",
+  "listed": 45
+ },
+ "rekihaku": {
+  "last_ok": "2026-12-24",
+  "listed": 2,
+  "fail_streak": 0,
+  "last_error": null
+ }
+}

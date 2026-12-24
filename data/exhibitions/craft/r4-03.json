@@ -1,0 +1,23 @@
+{
+ "museum": "craft",
+ "id": "r4-03",
+ "url": "https://www.momat.go.jp/craft-museum/exhibitions/r4-03",
+ "title": "工芸館と旅する世界展―外国の工芸とデザインを中心に",
+ "category": null,
+ "start": "2022-12-20",
+ "end": "2023-02-26",
+ "end_note": null,
+ "parts": [],
+ "period_text": "2022年12月20日（火）-2023年2月26日（日）",
+ "venue": null,
+ "closed": "月曜日（ただし1月2日、1月9日は開館）、年末年始（12月28日－1月1日）、1月10日（火）",
+ "hours": "午前9時30分-午後5時30分 ※入館時間は閉館30分前まで",
+ "fee": "一般 300円 250円 250円 大学生 150円",
+ "tentative": false,
+ "lastmod": "2023-12-27T11:30:17",
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "detail_on": null,
+ "updated_on": "2026-12-24",
+ "history": []
+}

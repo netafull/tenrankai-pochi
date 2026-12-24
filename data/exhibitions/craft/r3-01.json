@@ -1,0 +1,23 @@
+{
+ "museum": "craft",
+ "id": "r3-01",
+ "url": "https://www.momat.go.jp/craft-museum/exhibitions/r3-01",
+ "title": "たんけん！こども工芸館 ジャングル⇔パラダイス",
+ "category": null,
+ "start": "2021-07-17",
+ "end": "2021-09-26",
+ "end_note": null,
+ "parts": [],
+ "period_text": "2021年7月17日（土）- 2021年9月26日（日）",
+ "venue": null,
+ "closed": "月曜日（ただし7月18日は開館）、7月19日（火） 臨時休館：7月31日（土）－ 9月26日（日）",
+ "hours": "午前9時30分-午後5時30分 ※入館時間は閉館30分前まで",
+ "fee": "一般 300円 250円 250円 大学生 150円",
+ "tentative": false,
+ "lastmod": "2025-02-28T18:07:17",
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "detail_on": null,
+ "updated_on": "2026-12-24",
+ "history": []
+}

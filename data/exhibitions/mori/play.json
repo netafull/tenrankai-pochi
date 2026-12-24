@@ -1,0 +1,23 @@
+{
+ "museum": "mori",
+ "id": "play",
+ "url": "https://www.mori.art.museum/jp/exhibitions/play/index.html",
+ "title": "世界はあそびでできている：アート・子ども・社会",
+ "category": "企画展",
+ "start": "2027-04-29",
+ "end": "2027-09-23",
+ "end_note": null,
+ "parts": [],
+ "period_text": "2027.4.29（木）～ 9.23（木）",
+ "venue": "森美術館（六本木ヒルズ森タワー53階）",
+ "closed": null,
+ "hours": "10:00～22:00 ※火曜日のみ17:00まで ※ただし、5月4日（火・祝）、8月10日（火）は22:00まで",
+ "fee": "［平日］ 一般 2,300円（2,100円） 学生（高校・大学生）1,400円（1,300円） 中学生以下 無料 シニア（65歳以上）2,000円（1,800円）",
+ "tentative": false,
+ "lastmod": null,
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "detail_on": "2026-12-24",
+ "updated_on": "2026-12-24",
+ "history": []
+}

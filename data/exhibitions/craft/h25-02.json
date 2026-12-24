@@ -1,0 +1,29 @@
+{
+ "museum": "craft",
+ "id": "h25-02",
+ "url": "https://www.momat.go.jp/craft-museum/exhibitions/h25-02",
+ "title": "所蔵作品展 花",
+ "category": null,
+ "start": "2014-12-05",
+ "end": "2015-02-15",
+ "end_note": null,
+ "parts": [
+  {
+   "label": "前期",
+   "start": "2014-12-05",
+   "end": "2015-01-04"
+  }
+ ],
+ "period_text": "2014年12月5日(金)～2015年2月15日(日)",
+ "venue": null,
+ "closed": "月曜日(2015年1月12日は開館)、年末年始(12月28日(日)－1月1日(木・祝))、2015年1月13日(火)",
+ "hours": "10:00-17:00（入館は閉館30分前まで）",
+ "fee": "一般210円（100円） 大学生70円（40円） 高校生以下および18歳未満、65歳以上、障がい者手帳をお持ちの方とその付添者（1名）は無料。 無料観覧日",
+ "tentative": false,
+ "lastmod": "2024-02-21T10:29:44",
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "detail_on": null,
+ "updated_on": "2026-12-24",
+ "history": []
+}

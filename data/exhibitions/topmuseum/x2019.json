@@ -1,0 +1,23 @@
+{
+ "museum": "topmuseum",
+ "id": "x2019",
+ "url": "https://topmuseum.jp/exhibition/2019/",
+ "title": "写真新世紀東京展2013",
+ "category": null,
+ "start": "2013-10-26",
+ "end": "2013-11-17",
+ "end_note": null,
+ "parts": [],
+ "period_text": "2013年10月26日（土） ～ 11月17日（日）",
+ "venue": null,
+ "closed": "毎週月曜日（月曜日が祝日の場合は開館し、翌火曜日休館）",
+ "hours": null,
+ "fee": "入場無料",
+ "tentative": false,
+ "lastmod": "2026-06-17T05:06:38+00:00",
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "detail_on": "2026-12-24",
+ "updated_on": "2026-12-24",
+ "history": []
+}

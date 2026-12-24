@@ -1,0 +1,23 @@
+{
+ "museum": "craft",
+ "id": "r4-02",
+ "url": "https://www.momat.go.jp/craft-museum/exhibitions/r4-02",
+ "title": "ジャンルレス工芸展",
+ "category": null,
+ "start": "2022-09-16",
+ "end": "2022-12-04",
+ "end_note": null,
+ "parts": [],
+ "period_text": "2022年9月16日（金）-2022年12月4日（日）",
+ "venue": null,
+ "closed": "月曜日（ただし9月19日、10月10日は開館）、 9月20日、10月11日",
+ "hours": "午前9時30分-午後5時30分 ※入館時間は閉館30分前まで",
+ "fee": "一般 300円 250円 250円 大学生 150円",
+ "tentative": false,
+ "lastmod": "2023-12-27T11:30:57",
+ "first_seen": "2026-12-24",
+ "initial": true,
+ "detail_on": null,
+ "updated_on": "2026-12-24",
+ "history": []
+}
