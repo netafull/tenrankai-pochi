@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://tenrankai.netaful.jp/</loc><lastmod>2026-12-24</lastmod></url>
-<url><loc>https://tenrankai.netaful.jp/current/</loc><lastmod>2026-12-24</lastmod></url>
-<url><loc>https://tenrankai.netaful.jp/upcoming/</loc><lastmod>2026-12-24</lastmod></url>
-<url><loc>https://tenrankai.netaful.jp/museums/</loc><lastmod>2026-12-24</lastmod></url>
-<url><loc>https://tenrankai.netaful.jp/pref/</loc><lastmod>2026-12-24</lastmod></url>
-<url><loc>https://tenrankai.netaful.jp/month/</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://tenrankai.netaful.jp/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://tenrankai.netaful.jp/current/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://tenrankai.netaful.jp/upcoming/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://tenrankai.netaful.jp/museums/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://tenrankai.netaful.jp/pref/</loc><lastmod>2026-12-26</lastmod></url>
+<url><loc>https://tenrankai.netaful.jp/month/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://tenrankai.netaful.jp/search/</loc></url>
 <url><loc>https://tenrankai.netaful.jp/about/</loc></url>
 <url><loc>https://tenrankai.netaful.jp/museums/nact/</loc><lastmod>2026-12-24</lastmod></url>
@@ -13,12 +13,12 @@
 <url><loc>https://tenrankai.netaful.jp/museums/momat/</loc></url>
 <url><loc>https://tenrankai.netaful.jp/museums/craft/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://tenrankai.netaful.jp/museums/nmwa/</loc><lastmod>2026-12-24</lastmod></url>
-<url><loc>https://tenrankai.netaful.jp/museums/tnm/</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://tenrankai.netaful.jp/museums/tnm/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://tenrankai.netaful.jp/museums/mori/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://tenrankai.netaful.jp/museums/ejrcf/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://tenrankai.netaful.jp/museums/artizon/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://tenrankai.netaful.jp/museums/aichi/</loc><lastmod>2026-12-24</lastmod></url>
-<url><loc>https://tenrankai.netaful.jp/museums/topmuseum/</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://tenrankai.netaful.jp/museums/topmuseum/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://tenrankai.netaful.jp/museums/teien/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://tenrankai.netaful.jp/museums/momak/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://tenrankai.netaful.jp/museums/rekihaku/</loc><lastmod>2026-12-24</lastmod></url>
@@ -39,11 +39,11 @@
 <url><loc>https://tenrankai.netaful.jp/month/2027-08/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://tenrankai.netaful.jp/month/2027-07/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://tenrankai.netaful.jp/month/2027-06/</loc><lastmod>2026-12-24</lastmod></url>
-<url><loc>https://tenrankai.netaful.jp/month/2027-05/</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://tenrankai.netaful.jp/month/2027-05/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://tenrankai.netaful.jp/month/2027-04/</loc><lastmod>2026-12-24</lastmod></url>
-<url><loc>https://tenrankai.netaful.jp/month/2027-03/</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://tenrankai.netaful.jp/month/2027-03/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://tenrankai.netaful.jp/month/2027-02/</loc><lastmod>2026-12-24</lastmod></url>
-<url><loc>https://tenrankai.netaful.jp/month/2027-01/</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://tenrankai.netaful.jp/month/2027-01/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://tenrankai.netaful.jp/month/2026-12/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://tenrankai.netaful.jp/month/2026-11/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://tenrankai.netaful.jp/month/2026-10/</loc><lastmod>2026-12-24</lastmod></url>
@@ -467,6 +467,7 @@
 <url><loc>https://tenrankai.netaful.jp/ex/momak/p132583/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://tenrankai.netaful.jp/ex/nact/2027-diva2027/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://tenrankai.netaful.jp/ex/nmwa/2027matisse/</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://tenrankai.netaful.jp/ex/topmuseum/x13969/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://tenrankai.netaful.jp/ex/rekihaku/2027_exhibitions_kikaku_hatamoto/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://tenrankai.netaful.jp/ex/topmuseum/x5427/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://tenrankai.netaful.jp/ex/topmuseum/x5480/</loc><lastmod>2026-12-24</lastmod></url>
@@ -480,6 +481,7 @@
 <url><loc>https://tenrankai.netaful.jp/ex/tnm/p2763/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://tenrankai.netaful.jp/ex/teien/270116-0328_lithuania/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://tenrankai.netaful.jp/ex/tnm/p2778/</loc><lastmod>2026-12-24</lastmod></url>
+<url><loc>https://tenrankai.netaful.jp/ex/tnm/p2775/</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://tenrankai.netaful.jp/ex/topmuseum/x12698/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://tenrankai.netaful.jp/ex/ejrcf/202611_astrup/</loc><lastmod>2026-12-24</lastmod></url>
 <url><loc>https://tenrankai.netaful.jp/ex/tobikan/2026_waysofreading/</loc><lastmod>2026-12-24</lastmod></url>
