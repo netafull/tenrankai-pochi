@@ -217,6 +217,12 @@ class OldDetailPagesTest(unittest.TestCase):
         self.assertNotIn("（2016年）", f["title"])
         self.assertEqual(crawl.periods.parse_period(f["period_text"])["start"], "2016-01-03")
 
+    def test_yamatane_fee_drops_promotion_before_mutual_discount(self):
+        from museums import yamatane
+        fee = "一般1400円(1200円)、中学生以下無料(付添者の同伴が必要です)"
+        self.assertEqual(yamatane.cut_fee(fee + " 作品を一堂に展示！特別展です。相互割引サービス 100円引き"), fee)
+        self.assertEqual(yamatane.cut_fee(fee + " 相互割引サービス 100円引き"), fee)
+
     def test_sompo_japanese_slug_id(self):
         from museums import sompo
         u = "https://www.sompo-museum.org/exhibitions/2014/%e3%82%af%e3%82%a4%e3%83%b3%e3%83%86%e3%83%83%e3%83%88/"

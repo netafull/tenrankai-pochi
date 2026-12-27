@@ -78,12 +78,20 @@ def list_entries(get, today, known=None):
     return mc.ListResult(entries)
 
 
+def cut_fee(fee: str) -> str | None:
+    """「相互割引」から先を捨て、その直前に残る紹介文(金額の無い文)も捨てる。"""
+    parts = fee.split("相互割引")[0].split()
+    while parts and not re.search(r"円|無料|半額", parts[-1]):
+        parts.pop()
+    return " ".join(parts) or None
+
+
 def parse_detail(html, entry=None, today=None):
     lines = mc.html_to_lines(html)
     facts = mc.overview_facts(lines)
     fee = facts.get("fee") or ""
     if "相互割引" in fee:   # 割引の案内(公式の文章)は載せない
-        facts["fee"] = fee.split("相互割引")[0].strip() or None
+        facts["fee"] = cut_fee(fee)
     t = mc.og_title(html) or mc.page_title(html)
     if t:
         t = re.sub(r"[（(]\d{4}年[）)]\s*$", "", t.split(" | ")[0]).strip()
