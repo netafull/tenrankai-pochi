@@ -33,6 +33,17 @@ FIXTURE_MAP = {LIST: "fuchu-schedule.html", PAST: "fuchu-kikakuitiran.html",
                "https://www.city.fuchu.tokyo.jp/art/tenrankai/kikakuitiran/2021_1_haeru.html": "fuchu-haeru.html"}
 
 
+# 会期に年が書かれていない古いページの開催年。これまでの企画展の並び(新しい順)で前後の展覧会の年と、会期の曜日の両方に
+# 合う年で決めた(2026-12-27。田善は2000年も曜日が合うが、開館が2000年10月なので2006年)。
+# 年を補わないと「今日に一番近い年」になり、昔の展覧会がこれからの予定として載ってしまう。
+YEARS = {
+    "honoonohissenntenn": 2020, "gulliver": 2014, "east-asian-art": 2014, "Rockwell": 2010, "kuniyoshi": 2010,
+    "kikakuten_yukainamokuhanga": 2008, "kisu": 2007, "denen": 2007, "kodomo": 2007, "dobutu": 2007, "umi": 2007,
+    "aododenzen": 2006,
+}
+YEAR_RE = re.compile(r"\d{4}|平成|令和")
+
+
 def parse_schedule(html: str, today=None) -> list[mc.Entry]:
     out = []
     for blk in re.split(r'<div class="wysiwyg_wp">', html or "")[1:]:
@@ -56,7 +67,8 @@ def parse_past(html: str) -> list[mc.Entry]:
         if eid == "index" or eid in seen:
             continue
         seen.add(eid)
-        out.append(mc.Entry(id=eid, url=mc.absolute(PAST, path), title=mc.clean_title(text)))
+        out.append(mc.Entry(id=eid, url=mc.absolute(PAST, path), title=mc.clean_title(text),
+                            ref_year=YEARS.get(eid)))
     return out
 
 
@@ -100,6 +112,11 @@ def parse_detail(html, entry=None, today=None):
             i = [ln.strip() for ln in lines].index(facts["period_text"])
             extra = [ln.strip() for ln in lines[i + 1:i + 6] if re.match(r"^[【\[(（]?(前期|後期|中期)", ln.strip())]
             facts["period_extra"] = "\n".join(extra) or facts.get("period_extra")
+    if (facts.get("period_text") and not YEAR_RE.search(mc.nfkc(facts["period_text"]))
+            and entry is not None and entry.ref_year is None):
+        facts["period_text"] = None   # 年が分からない会期は使わない(推測で今年・来年の予定にしない)
+    if facts.get("hours"):   # 「注記：入場は…」「主催等」の見出しから先は載せない
+        facts["hours"] = re.split(r"\s*(?:注記\s*[0-9０-９]*\s*[:：]|主催等)", facts["hours"])[0].strip() or None
     if facts.get("fee"):   # 「注記：未就学児は無料。」「注記1：団体料金…」などの注記から先は載せない
         facts["fee"] = re.split(r"\s*注記\s*[0-9０-９]*\s*[:：]", facts["fee"])[0].strip() or None
     facts["title"] = None   # 一覧の展覧会名を使う

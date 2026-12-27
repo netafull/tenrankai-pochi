@@ -341,6 +341,22 @@ class OldDetailPagesTest(unittest.TestCase):
         self.assertEqual((rec["start"], rec["end"]), ("2021-05-22", "2021-07-11"))
         self.assertEqual([p["label"] for p in rec["parts"]], ["前期", "後期"])
 
+    def test_fuchu_period_without_year(self):
+        from museums import fuchu
+        html = ("<title>x</title><h2>会期</h2><p>3月4日（土曜日）から4月16日（日曜日）</p>"
+                "<h2>開館時間</h2><p>午前10時から午後5時</p><p>注記：入場は午後4時半まで</p>")
+        past = {e.id: e for e in fuchu.parse_past((FIX / "fuchu-kikakuitiran.html").read_text(encoding="utf-8"))}
+        e = past["aododenzen"]
+        self.assertEqual(e.ref_year, 2006)
+        f = fuchu.parse_detail(html, e, TODAY)
+        self.assertNotIn("注記", f["hours"] or "")
+        e.period_text = f["period_text"]
+        rec = crawl.build_record("fuchu", e, TODAY)
+        self.assertEqual((rec["start"], rec["end"]), ("2006-03-04", "2006-04-16"))
+        unknown = crawl.mc.Entry(id="unknown", url="https://www.city.fuchu.tokyo.jp/art/x.html", title="x")
+        self.assertIsNone(fuchu.parse_detail(html, unknown, TODAY)["period_text"])
+        self.assertTrue(set(fuchu.YEARS) <= set(past))
+
     def test_fuchu_old_combined_heading_and_no_heading(self):
         # 「会期・開館時間」とまとめた見出し(2008〜2012年ごろ)と、見出しが無いページ(南蛮)
         from museums import fuchu
