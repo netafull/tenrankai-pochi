@@ -1,0 +1,34 @@
+{
+ "museum": "mitsui",
+ "id": "s20150411",
+ "url": "https://www.mitsui-museum.jp/exhibition/list.html",
+ "title": "三井の文化と歴史 (前期)茶の湯の名品 (後期)日本屈指の経営史料が語る 三井の350年",
+ "category": "三井文庫開設50周年・ 三井記念美術館開館10周年記念特別展I",
+ "start": "2015-04-11",
+ "end": "2015-06-10",
+ "end_note": null,
+ "parts": [
+  {
+   "label": "前期",
+   "start": "2015-04-11",
+   "end": "2015-05-06"
+  },
+  {
+   "label": "後期",
+   "start": "2015-05-14",
+   "end": "2015-06-10"
+  }
+ ],
+ "period_text": "(前期)2015年4月11日(土)～5月6日(水)",
+ "venue": null,
+ "closed": null,
+ "hours": null,
+ "fee": null,
+ "tentative": false,
+ "lastmod": null,
+ "first_seen": "2026-12-27",
+ "initial": true,
+ "detail_on": null,
+ "updated_on": "2026-12-27",
+ "history": []
+}

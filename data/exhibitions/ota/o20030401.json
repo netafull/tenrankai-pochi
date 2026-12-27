@@ -1,0 +1,34 @@
+{
+ "museum": "ota",
+ "id": "o20030401",
+ "url": "https://www.ukiyoe-ota-muse.jp/exhibition/before2007",
+ "title": "浮世絵美人好みの変遷 －春信・清長・歌麿・北斎・広重－",
+ "category": null,
+ "start": "2003-04-01",
+ "end": "2003-05-25",
+ "end_note": null,
+ "parts": [
+  {
+   "label": "前期",
+   "start": "2003-04-01",
+   "end": "2003-04-26"
+  },
+  {
+   "label": "後期",
+   "start": "2003-05-01",
+   "end": "2003-05-25"
+  }
+ ],
+ "period_text": "前期：2003年4月1日（火）～4月26日（土）",
+ "venue": null,
+ "closed": null,
+ "hours": null,
+ "fee": null,
+ "tentative": false,
+ "lastmod": null,
+ "first_seen": "2026-12-27",
+ "initial": true,
+ "detail_on": null,
+ "updated_on": "2026-12-27",
+ "history": []
+}

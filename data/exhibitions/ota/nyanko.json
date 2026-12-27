@@ -1,0 +1,34 @@
+{
+ "museum": "ota",
+ "id": "nyanko",
+ "url": "https://www.ukiyoe-ota-muse.jp/exhibition/nyanko",
+ "title": "江戸にゃんこ 浮世絵ネコづくし",
+ "category": null,
+ "start": "2023-04-01",
+ "end": "2023-05-28",
+ "end_note": null,
+ "parts": [
+  {
+   "label": "前期",
+   "start": "2023-04-01",
+   "end": "2023-04-25"
+  },
+  {
+   "label": "後期",
+   "start": "2023-04-29",
+   "end": "2023-05-28"
+  }
+ ],
+ "period_text": "2023年4月1日（土）～5月28日（日）",
+ "venue": null,
+ "closed": null,
+ "hours": null,
+ "fee": "一般 1200円 大高生 800円 中学生（15歳）以下無料",
+ "tentative": false,
+ "lastmod": null,
+ "first_seen": "2026-12-27",
+ "initial": true,
+ "detail_on": null,
+ "updated_on": "2026-12-27",
+ "history": []
+}

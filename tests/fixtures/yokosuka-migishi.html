@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+	<title>三岸節子展 ｜ 展覧会 ｜ 横須賀美術館</title>
+	<meta property="og:title" content="横須賀美術館">
+</head>
+<body  class="drawer drawer--right">
+  <header class="Header">
+    <div class="Header__main">
+      <a href="/index.html" class="Header__logo">
+        </picture>
+      </a>
+      <div class="Header__box">
+        <div class="Header__info">
+          <a href="/calendar/index.html" class="open">本日開館</a>
+        </div>
+        <div class="Header__font">
+          <p>文字サイズ</p>
+          <ul id="fontZoom">
+            <li class="active">標準</li>
+            <li>拡大</li>
+          </ul>
+        </div>
+        <div class="Header__color">
+          <p>背景色</p>
+          <ul id="background">
+            <li id="inverse-btn" class="active">白</li>
+            <li id="inverse-btn-black">黒</li>
+            <li id="inverse-btn-blue">青</li>
+          </ul>
+        </div>
+        <div class="Header__language Turnbox">
+        <nav>
+          <div class="Turnbox__inner">
+            <div class="search_box">
+            <form method="get" action="https://www.google.co.jp/search" target="_blank">
+              <input type="text" name="q" maxlength="255" value="">
+              <input type="image" name="submit" name="btng" src="/static/images/ico_search.svg"
+              width="15px">
+              <input type="hidden" name="hl" value="ja">
+              <input type="hidden" name="sitesearch" value="https://www.yokosuka-moa.jp/">
+              </form>
+            </div>
+            <div class="search"></div>
+            <ul class="list" id="languagelist">
+              <li id="japanese"><a href="/" class="hover"><span>JA</span><span>Japanese</span></a></li>
+              <li id="english"><a href="/en/"><span>EN</span><span>English</span></a></li>
+            <li id="otherlanguage">
+              <select class="gtranslate" onchange="doGTranslate(this);"><option value="" selected disabled>Select Language</option><option value="jw|zh-CN">Chinese (Simplified)</option><option value="jw|zh-TW">Chinese (Traditional)</option><option value="jw|en">English</option><option value="jw|ko">Korean</option></select><div id="google_translate_element2"></div>
+            </li>
+          </ul>
+          </div>
+        </nav>
+        </div>
+        <div class="Header__sns">
+          <ul>
+            <li><a href="https://twitter.com/yokosuka_moa?s=20" class="snscircle-twitter" target="_blank"
+              ><i class="fab fa-brand fa-x-twitter"></i></a></li>
+            <li><a href="https://www.facebook.com/yokosukamoa" class="snscircle-facebook" target="_blank"><i class="fab fa-facebook-f"></i></a></li>
+            <li><a href="https://www.instagram.com/yokosuka_moa/" class="snscircle-instagram" target="_blank"><i class="fab fa-instagram"></i></a></li>
+            <li><a href="https://www.youtube.com/channel/UC_QU5GbS13PzNVyvdnoNSGQ" class="snscircle-youtube" target="_blank"><i class="fab fa-youtube"></i></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="Header__nav">
+			<button type="button" class="drawer-toggle drawer-hamburger">
+				<span class="sr-only">toggle navigation</span>
+				<span class="drawer-hamburger-icon"></span>
+			</button>
+			<nav class="drawer-nav" role="navigation">
+				<ul class="Menu drawer-menu" id="gnav">
+	          <li class="Menu__list drawer-dropdown"><a class="Menu__link drawer-menu-item" href="/exhibition/">展覧会<span class="drawer-caret"></span></a>
+	            <ul class="drawer-dropdown-menu">
+			          <li><a href="/exhibition/index.html" class="drawer-dropdown-menu-item">開催中・予告</a></li>
+			          <li><a href="/exhibition/schedule_reading.html" class="drawer-dropdown-menu-item">年間スケジュール</a></li>
+			          <li><a href="/exhibition/archive" class="drawer-dropdown-menu-item">展覧会アーカイブ</a></li>
+	            </ul>
+	          </li>
+	          <li class="Menu__list drawer-dropdown"><a class="Menu__link drawer-menu-item" href="/event/">イベント<span class="drawer-caret"></span></a>
+	            <ul class="drawer-dropdown-menu">
+			          <li><a href="/event/index.html" class="drawer-dropdown-menu-item">開催中・予告</a></li>
+			          <li><a href="/event/archive" class="drawer-dropdown-menu-item">イベントアーカイブ</a></li>
+	            </ul>
+	          </li>
+	          <li class="Menu__list drawer-dropdown"><a class="Menu__link drawer-menu-item" href="/collection/">所蔵品<span class="drawer-caret"></span></a>
+	            <ul class="drawer-dropdown-menu">
+			          <li><a href="/collection/index.html" class="drawer-dropdown-menu-item">収集方針</a></li>
+			          <li><a href="/collection/asaikanemon.html" class="drawer-dropdown-menu-item">朝井閑右衛門</a></li>
+			          <li><a href="/collection/sculpture.html" class="drawer-dropdown-menu-item">屋外彫刻</a></li>
+			          <li><a href="/collection/collectionDB.html" class="drawer-dropdown-menu-item">所蔵品データベース</a></li>
+	            </ul>
+	          </li>
+	          <li class="Menu__list drawer-dropdown"><a class="Menu__link drawer-menu-item" href="/taniuchi/">谷内六郎館<span class="drawer-caret"></span></a>
+	            <ul class="drawer-dropdown-menu">
+			          <li><a href="/taniuchi/index.html" class="drawer-dropdown-menu-item">谷内六郎館</a></li>
+	            </ul>
+	          </li>
+	          <li class="Menu__list drawer-dropdown"><a class="Menu__link drawer-menu-item" href="/museum/">美術館について<span class="drawer-caret"></span></a>
+	            <ul class="drawer-dropdown-menu">
+			          <li><a href="/museum/index.html" class="drawer-dropdown-menu-item">美術館概要</a></li>
+			          <li><a href="/museum/history.html" class="drawer-dropdown-menu-item">沿革</a></li>
+			          <li><a href="/museum/architecture.html" class="drawer-dropdown-menu-item">建築について</a></li>
+			          <li><a href="/museum/hyoka" class="drawer-dropdown-menu-item">美術館評価制度</a></li>
+	            </ul>
+	          </li>
+	          <li class="Menu__list drawer-dropdown"><a class="Menu__link drawer-menu-item" href="/outline/">ご利用案内<span class="drawer-caret"></span></a>
+	            <ul class="drawer-dropdown-menu">
+			          <li><a href="/outline/index.html" class="drawer-dropdown-menu-item">開館時間・観覧料（User Guide）</a></li>
+			          <li><a href="/outline/access.html" class="drawer-dropdown-menu-item">アクセス・駐車場（Access）</a></li>
+			          <li><a href="/outline/faq.html" class="drawer-dropdown-menu-item">よくあるご質問（FAQ）</a></li>
+			          <li><a href="/outline/entry.html" class="drawer-dropdown-menu-item">ご入館にあたってのお願い（Museum Rules）</a></li>
+			          <li><a href="/outline/group.html" class="drawer-dropdown-menu-item">団体観覧について（Group Visits）</a></li>
+			          <li><a href="/outline/facility" class="drawer-dropdown-menu-item">施設のご案内（Facilities [Except Exhibition Rooms]）</a></li>
+			          <li><a href="/outline/barrierfree.html" class="drawer-dropdown-menu-item">バリアフリー情報</a></li>
+			          <li><a href="/outline/takuji.html" class="drawer-dropdown-menu-item">託児サービス</a></li>
+			          <li><a href="/outline/furusato.html" class="drawer-dropdown-menu-item">ご寄附のお願い(ふるさと納税)</a></li>
+	            </ul>
+	          </li>
+	          <li class="Menu__list drawer-dropdown"><a class="Menu__link drawer-menu-item" href="/education/">教育普及<span class="drawer-caret"></span></a>
+	            <ul class="drawer-dropdown-menu">
+			          <li><a href="/education/index.html" class="drawer-dropdown-menu-item">各種イベントについて</a></li>
+			          <li><a href="/education/artcard.html" class="drawer-dropdown-menu-item">学校連携・アートカード</a></li>
+			          <li><a href="/education/volunteer.html" class="drawer-dropdown-menu-item">ボランティア</a></li>
+			          <li><a href="/education/fukushi.html" class="drawer-dropdown-menu-item">福祉関連事業</a></li>
+			          <li><a href="/education/publication" class="drawer-dropdown-menu-item">当館発行の刊行物</a></li>
+			          <li><a href="/education/web" class="drawer-dropdown-menu-item">ウェブで楽しむ横須賀美術館</a></li>
+	            </ul>
+	          </li>
+	          <li class="Menu__list drawer-dropdown"><a class="Menu__link drawer-menu-item" href="/area/">周辺観光<span class="drawer-caret"></span></a>
+	            <ul class="drawer-dropdown-menu">
+			          <li><a href="/area/index.html" class="drawer-dropdown-menu-item">周辺観光</a></li>
+			          <li><a href="/area/kannonzaki.html" class="drawer-dropdown-menu-item">観音崎・馬堀海岸エリア</a></li>
+			          <li><a href="/area/uraga.html" class="drawer-dropdown-menu-item">浦賀エリア</a></li>
+			          <li><a href="/area/yokosukachuo.html" class="drawer-dropdown-menu-item">横須賀中央エリア</a></li>
+	            </ul>
+	          </li>
+				</ul>
+			</nav>
+    </div>
+  </header>
+  <div class="Wrapper" role="main" id="content">
+    <div class="l-base">
+      <ul class="l-pankuzu">
+        <li><a href="/index.html">トップ</a></li>
+            <li><a href="/exhibition/index.html">展覧会</a></li>
+        <li>三岸節子展</li>
+      </ul>
+      <div class="l-column">
+        <div class="sharebox">
+          <div class="share-facebook"><a href="javascript:window.open('http://www.facebook.com/sharer.php?u='+encodeURIComponent(location.href),'sharewindow','width=550, height=450, personalbar=0, toolbar=0, scrollbars=1, resizable=!');">シェア</a></div>
+          <div class="share-twitter"><a href="javascript:window.open('http://twitter.com/share?text='+encodeURIComponent(document.title)+'&url='+encodeURIComponent(location.href),'sharewindow','width=550, height=450, personalbar=0, toolbar=0, scrollbars=1, resizable=!');">ツイート</a></div>
+        </div>
+        <p class="pagetopLabel">展覧会<br></p>
+        <div class="Titlebox">
+          <div class="tagbox">
+                <div class="tag-wide">企画展</div>
+          </div>
+          <div class="titleLabel">
+          <h1 class="titleLabel__main"><span>生誕120年</span><br>三岸節子展</h1>
+          <p class="titleLabel__sub">2026年11月14日 (土) 〜 2026年12月20日 (日)</p>
+          <p class="titleLabel__sub">休館日	12月7日(月)</p>
+          </div>
+          <hr>
+          <ul class="Titlebox__menu">
+            <li><a href="#sub1">基本情報</a></li>
+            <li><a href="#subEvents">関連イベント</a></li>
+          </ul>
+        </div>
+	<div class="txt-middle">
+	<p>（説明文は省略）<br>（説明文は省略）<br></p>
+	</div>
+  <div class="l-row">
+    <div class="l-halfColumn">
+      <div>
+      </div>
+      <div class="Captionbox">
+          <span class="Captionbox__textL"><br></span></div>
+    </div>
+    <div class="l-halfColumn">
+      <div>
+      </div>
+      <div class="Captionbox">
+          <span class="Captionbox__textL"><br></span></div>
+    </div>
+  </div>
+  <div class="l-row">
+    <div class="l-triColumn">
+      <div class="Imgbox-fit">
+      </div>
+      <div class="Captionbox">
+          <span class="Captionbox__textL">三岸節子《自画像》</span>
+          <span class="Captionbox__textM">1925年、一宮市三岸節子記念美術館蔵</span>©MIGISHI</div>
+    </div>
+    <div class="l-triColumn">
+      <div class="Imgbox-fit">
+      </div>
+      <div class="Captionbox">
+          <span class="Captionbox__textL">三岸節子《室内》</span>
+          <span class="Captionbox__textM">1939年、一宮市三岸節子記念美術館蔵</span>©MIGISHI</div>
+    </div>
+    <div class="l-triColumn">
+      <div class="Imgbox-fit">
+      </div>
+      <div class="Captionbox">
+          <span class="Captionbox__textL">三岸節子《室内》</span>
+          <span class="Captionbox__textM">1941／1949年、横須賀美術館蔵</span>©MIGISHI</div>
+    </div>
+    <div class="l-triColumn">
+      <div class="Imgbox-fit">
+      </div>
+      <div class="Captionbox">
+          <span class="Captionbox__textL">三岸節子《ヴェネチア》</span>
+          <span class="Captionbox__textM">1972年、堀美術館蔵</span>©MIGISHI</div>
+    </div>
+    <div class="l-triColumn">
+      <div class="Imgbox-fit">
+      </div>
+      <div class="Captionbox">
+          <span class="Captionbox__textL">三岸節子《雷がくる》</span>
+          <span class="Captionbox__textM">1979年、名古屋市美術館蔵</span>©MIGISHI</div>
+    </div>
+    <div class="l-triColumn">
+      <div class="Imgbox-fit">
+      </div>
+      <div class="Captionbox">
+          <span class="Captionbox__textL">三岸節子《さいたさいたさくらがさいた》</span>
+          <span class="Captionbox__textM">1994～1998年 、一宮市三岸節子記念美術館蔵</span>©MIGISHI</div>
+    </div>
+  </div>
+<h3 id="sub1"  class="bgLabel-black">基本情報</h3>
+  <table>
+  <tbody>
+    <tr class="">
+      <th>会期</th><td>2026年11月14日（土）～12月20日（日）<br>開館時間　10:00～18:00&nbsp;<br></td></tr><tr class=""><th>休館日<br></th><td>12月７日（月）</td></tr><tr class=""><th>観覧料（税込）<br></th><td>一般 1,500（1,200）円、高校生・大学生・65歳以上 1,300（1,040）円、中学生以下無料 <br>＊所蔵品展および谷内六郎館も観覧できます。<br>
+＊( )内は20名以上の団体料金
+<br>＊高校生（市内在住または在学に限る）は無料
+<br>＊身体障害者手帳・療育手帳・精神障害者保健福祉手帳をお持ちの方と 付添1名様は無料<br>（説明文は省略）<br><span class="linkBlank"><a href="https://art-ap.passes.jp/user/e/migishi-setsuko/" target="_blank" class="">オンラインチケットはこちら(ART PASS公式サイト)</a><br>※オンラインチケット購入に関するお問い合わせ：ART PASS公式サイトのお問合せフォームへ</span></td></tr><tr class=""><th>主催<br></th><td>横須賀美術館、「生誕120年　三岸節子展」実行委員会</td></tr><tr class=""><th>監修</th><td>山田諭（美術史家、元・名古屋市美術館学芸課長）</td></tr><tr class=""><th>特別協力</th><td>名古屋市美術館・堀美術館</td></tr><tr class=""><th>助成</th><td>一般財団法人 地域創造　令和８年度公立美術館共同巡回展開催助成事業（単年度プログラム）</td></tr><tr class=""><th>お問い合わせ先</th><td>横須賀市コールセンター　<a href="tel:0468224000">046-822-4000</a>（月～金曜日：8:30～17:15、土日祝休日：8:30～16:00）</td></tr></tbody></table>
+  <span class="link pdf gray"><a target="_blank" class="" href="/static/file/exhibition/2026/migishi_list.pdf">出品目録<br></a></span>
+  <span class="link pdf gray"><a href="/static/file/exhibition/2026/migishi_reference.pdf" target="_blank" class="">図書室配架の関連図書</a></span>
+    <h3 id="subEvents" class="bgLabel-black">関連イベント</h3>
+          <a  href="/archive/event/2026/20261115-998.html" class="Eventblock__box">
+            <div class="Imgbox-fit">
+            </div>
+            <div class="Infobox">
+              <div class="tagbox">
+                  <div class="tag-wide">展覧会関連</div>
+                  <div class="tag-wide">トークイベント</div>
+              </div>
+              <h4 class="Infobox__title">講演会「日々の仕事としての絵画―三岸節子の芸術」</h4>
+              <div class="Infobox__date">
+                  <p>
+                      2026年11月15日 (日) 14:00〜
+                  </p>
+                <p>＜講師＞山田諭（美術史家、本展監修者）</p>
+              </div>
+              <div class="tagbox">
+                  <div class="tag-bggray">募集終了</div>
+              </div>
+            </div>
+          </a>
+          <a  href="/archive/event/2026/20261122-1007.html" class="Eventblock__box">
+            <div class="Imgbox-fit">
+            </div>
+            <div class="Infobox">
+              <div class="tagbox">
+                  <div class="tag-wide">トークイベント</div>
+              </div>
+              <h4 class="Infobox__title">共同開催各館担当学芸員によるクロストーク「三岸節子の魅力」</h4>
+              <div class="Infobox__date">
+                  <p>
+                      2026年11月22日 (日) 14:00〜
+                  </p>
+                <p>＜講師＞野田路子（一宮市三岸節子記念美術館 学芸員）、金井紀子（神戸市立小磯記念美術館 学芸員）、沓沢耕介（当館学芸員）</p>
+              </div>
+              <div class="tagbox">
+                  <div class="tag-bggray">募集終了</div>
+              </div>
+            </div>
+          </a>
+          <a  href="/archive/event/2026/20261205-999.html" class="Eventblock__box">
+            <div class="Imgbox-fit">
+            </div>
+            <div class="Infobox">
+              <div class="tagbox">
+                  <div class="tag-wide">展覧会関連</div>
+                  <div class="tag-wide">ワークショップ</div>
+              </div>
+              <h4 class="Infobox__title">ワークショップ「節子のふるさとの布でつくるコサージュ」</h4>
+              <div class="Infobox__date">
+                  <p>
+                      2026年12月5日 (土) 11:00〜
+                      、13:30〜
+                  </p>
+                <p>〈講師〉神林めい（アトリエ染花）</p>
+              </div>
+              <div class="tagbox">
+                  <div class="tag-bggray">募集終了</div>
+              </div>
+            </div>
+          </a>
+          <a  href="/archive/event/2026/20261212-1017.html" class="Eventblock__box">
+            <div class="Imgbox-fit">
+            </div>
+            <div class="Infobox">
+              <div class="tagbox">
+                  <div class="tag-wide">展覧会関連</div>
+                  <div class="tag-wide">トークイベント</div>
+              </div>
+              <h4 class="Infobox__title">「生誕120年　三岸節子展」学芸員によるギャラリートーク	</h4>
+              <div class="Infobox__date">
+                  <p>
+                      2026年12月12日 (土) 13:30〜
+                  </p>
+                <p>＜講師＞当館学芸員</p>
+              </div>
+              <div class="tagbox">
+                  <div class="tag-bgred">当日先着</div>
+              </div>
+            </div>
+          </a>
+      </div>
+    </div>
+  </div>
+  <footer class="Footer" id="footer">
+    <div class="Footer__above">
+    </div>
+    <div class="Footer__bottom">
+      <div id="pagetop"><a href="#top">ページの先頭へ</a></div>
+      <ul class="Footer__menu">
+        <li><a href="/">ホーム</a></li>
+        <li><a href="/sitemap.html">サイトマップ</a></li>
+        <li><a href="/link.html">外部リンク集</a></li>
+        <li><a href="/press.html">プレスルーム</a></li>
+        <li><a href="/contact.html">お問い合わせ</a></li>
+        <li><a href="/location.html">商業目的撮影のご案内</a></li>
+        <li><a href="/privacy.html">個人情報保護方針</a></li>
+        <li><a href="/sitepolicy.html">サイトポリシー</a></li>
+        <li><a href="/webaccessibility.html">ウェブアクセシビリティ</a></li>
+      </ul>
+      <ul class="Footer__sns">
+        <li><a href="https://twitter.com/yokosuka_moa?s=20" class="snscircle-twitter" target="_blank"
+              ><i class="fab fa-brand fa-x-twitter"></i></a></li>
+            <li><a href="https://www.facebook.com/yokosukamoa" class="snscircle-facebook" target="_blank"><i class="fab fa-facebook-f"></i></a></li>
+            <li><a href="https://www.instagram.com/yokosuka_moa/" class="snscircle-instagram" target="_blank"><i class="fab fa-instagram"></i></a></li>
+            <li><a href="https://www.youtube.com/channel/UC_QU5GbS13PzNVyvdnoNSGQ" class="snscircle-youtube" target="_blank"><i class="fab fa-youtube"></i></a></li>
+      </ul>
+      <div class="Footer__logo">
+        <a href="/">横須賀美術館</a>
+        <p>〒239-0813 神奈川県横須賀市鴨居4丁目1番地</p>
+      </div>
+      <p class="Footer__copy">Copyright&copy YOKOSUKA MUSEUM OF ART All Rights Reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>

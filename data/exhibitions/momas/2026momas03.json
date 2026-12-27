@@ -1,0 +1,29 @@
+{
+ "museum": "momas",
+ "id": "2026momas03",
+ "url": "https://pref.spec.ed.jp/momas/2026momas03",
+ "title": "MOMASコレクション モネ没後100年によせて－光を描く／雪月風花を愛でる ―大熊家コレクションから",
+ "category": "MOMASコレクション",
+ "start": "2026-12-05",
+ "end": "2027-02-28",
+ "end_note": null,
+ "parts": [
+  {
+   "label": "前期",
+   "start": "2026-12-05",
+   "end": "2027-01-17"
+  }
+ ],
+ "period_text": "2026年12月5日（土）－2027年2月28日（日）",
+ "venue": "埼玉県立近代美術館 1階展示室",
+ "closed": "月曜日（1月11日は開館）、年末年始（12月29日～1月3日）",
+ "hours": "10:00－17:30（展示室への入場は17:00まで）",
+ "fee": "一般200円（120円）、大高生100円（60円）",
+ "tentative": false,
+ "lastmod": null,
+ "first_seen": "2026-12-27",
+ "initial": true,
+ "detail_on": "2026-12-27",
+ "updated_on": "2026-12-27",
+ "history": []
+}

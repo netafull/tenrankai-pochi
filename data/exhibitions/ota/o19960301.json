@@ -1,0 +1,34 @@
+{
+ "museum": "ota",
+ "id": "o19960301",
+ "url": "https://www.ukiyoe-ota-muse.jp/exhibition/before2007",
+ "title": "歌川広重展 生誕200周年記念",
+ "category": null,
+ "start": "1996-03-01",
+ "end": "1996-04-26",
+ "end_note": null,
+ "parts": [
+  {
+   "label": "前期",
+   "start": "1996-03-01",
+   "end": "1996-03-26"
+  },
+  {
+   "label": "後期",
+   "start": "1996-04-02",
+   "end": "1996-04-26"
+  }
+ ],
+ "period_text": "前期：1996年3月1日～26日",
+ "venue": null,
+ "closed": null,
+ "hours": null,
+ "fee": null,
+ "tentative": false,
+ "lastmod": null,
+ "first_seen": "2026-12-27",
+ "initial": true,
+ "detail_on": null,
+ "updated_on": "2026-12-27",
+ "history": []
+}

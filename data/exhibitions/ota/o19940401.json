@@ -1,0 +1,34 @@
+{
+ "museum": "ota",
+ "id": "o19940401",
+ "url": "https://www.ukiyoe-ota-muse.jp/exhibition/before2007",
+ "title": "没後180年 歌川豊春とその時代",
+ "category": null,
+ "start": "1994-04-01",
+ "end": "1994-05-26",
+ "end_note": null,
+ "parts": [
+  {
+   "label": "前期",
+   "start": "1994-04-01",
+   "end": "1994-04-26"
+  },
+  {
+   "label": "後期",
+   "start": "1994-05-01",
+   "end": "1994-05-26"
+  }
+ ],
+ "period_text": "前期：1994年4月1日～26日",
+ "venue": null,
+ "closed": null,
+ "hours": null,
+ "fee": null,
+ "tentative": false,
+ "lastmod": null,
+ "first_seen": "2026-12-27",
+ "initial": true,
+ "detail_on": null,
+ "updated_on": "2026-12-27",
+ "history": []
+}

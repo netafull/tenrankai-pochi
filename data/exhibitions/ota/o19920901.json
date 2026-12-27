@@ -1,0 +1,34 @@
+{
+ "museum": "ota",
+ "id": "o19920901",
+ "url": "https://www.ukiyoe-ota-muse.jp/exhibition/before2007",
+ "title": "王舍城美術寳物館所蔵 中国年画展",
+ "category": null,
+ "start": "1992-09-01",
+ "end": "1992-10-25",
+ "end_note": null,
+ "parts": [
+  {
+   "label": "前期",
+   "start": "1992-09-01",
+   "end": "1992-09-27"
+  },
+  {
+   "label": "後期",
+   "start": "1992-10-01",
+   "end": "1992-10-25"
+  }
+ ],
+ "period_text": "前期：1992年9月1日～27日",
+ "venue": null,
+ "closed": null,
+ "hours": null,
+ "fee": null,
+ "tentative": false,
+ "lastmod": null,
+ "first_seen": "2026-12-27",
+ "initial": true,
+ "detail_on": null,
+ "updated_on": "2026-12-27",
+ "history": []
+}

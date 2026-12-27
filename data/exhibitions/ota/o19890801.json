@@ -1,0 +1,34 @@
+{
+ "museum": "ota",
+ "id": "o19890801",
+ "url": "https://www.ukiyoe-ota-muse.jp/exhibition/before2007",
+ "title": "初公開 向山コレクション 浮世絵優品展 －広重を中心として－",
+ "category": null,
+ "start": "1989-08-01",
+ "end": "1989-09-24",
+ "end_note": null,
+ "parts": [
+  {
+   "label": "前期",
+   "start": "1989-08-01",
+   "end": "1989-08-24"
+  },
+  {
+   "label": "後期",
+   "start": "1989-09-01",
+   "end": "1989-09-24"
+  }
+ ],
+ "period_text": "前期：1989年8月1日～24日",
+ "venue": null,
+ "closed": null,
+ "hours": null,
+ "fee": null,
+ "tentative": false,
+ "lastmod": null,
+ "first_seen": "2026-12-27",
+ "initial": true,
+ "detail_on": null,
+ "updated_on": "2026-12-27",
+ "history": []
+}

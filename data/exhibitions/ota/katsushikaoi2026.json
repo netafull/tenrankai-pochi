@@ -1,0 +1,34 @@
+{
+ "museum": "ota",
+ "id": "katsushikaoi2026",
+ "url": "https://www.ukiyoe-ota-muse.jp/katsushikaoi2026/",
+ "title": "葛飾応為「吉原格子先之図」 夜景の系譜",
+ "category": null,
+ "start": "2026-10-06",
+ "end": "2026-12-06",
+ "end_note": null,
+ "parts": [
+  {
+   "label": "前期",
+   "start": "2026-10-06",
+   "end": "2026-11-03"
+  },
+  {
+   "label": "後期",
+   "start": "2026-11-07",
+   "end": "2026-12-06"
+  }
+ ],
+ "period_text": "2026年10月6日（火）～12月6日（日）",
+ "venue": null,
+ "closed": null,
+ "hours": null,
+ "fee": "一般 1200円 大高生 800円 中学生（15歳）以下無料",
+ "tentative": false,
+ "lastmod": null,
+ "first_seen": "2026-12-27",
+ "initial": true,
+ "detail_on": null,
+ "updated_on": "2026-12-27",
+ "history": []
+}

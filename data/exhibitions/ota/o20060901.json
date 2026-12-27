@@ -1,0 +1,34 @@
+{
+ "museum": "ota",
+ "id": "o20060901",
+ "url": "https://www.ukiyoe-ota-muse.jp/exhibition/before2007",
+ "title": "歌麿と栄之 －歌麿没後200年・栄之生誕250年－",
+ "category": null,
+ "start": "2006-09-01",
+ "end": "2006-10-26",
+ "end_note": null,
+ "parts": [
+  {
+   "label": "前期",
+   "start": "2006-09-01",
+   "end": "2006-09-26"
+  },
+  {
+   "label": "後期",
+   "start": "2006-10-01",
+   "end": "2006-10-26"
+  }
+ ],
+ "period_text": "前期：2006年9月1日（金）～9月26日（火）",
+ "venue": null,
+ "closed": null,
+ "hours": null,
+ "fee": null,
+ "tentative": false,
+ "lastmod": null,
+ "first_seen": "2026-12-27",
+ "initial": true,
+ "detail_on": null,
+ "updated_on": "2026-12-27",
+ "history": []
+}

@@ -1,0 +1,29 @@
+{
+ "museum": "ota",
+ "id": "2009_otacollection",
+ "url": "https://www.ukiyoe-ota-muse.jp/exhibition/2009_otacollection",
+ "title": "『太田記念美術館 開館30周年記念 江戸の彩 珠玉の浮世絵コレクション』",
+ "category": "特別展",
+ "start": "2010-01-03",
+ "end": "2010-02-24",
+ "end_note": null,
+ "parts": [
+  {
+   "label": "前期",
+   "start": "2010-01-03",
+   "end": "2010-01-26"
+  }
+ ],
+ "period_text": "2010年1月3日（日）～2月24日（水）",
+ "venue": null,
+ "closed": null,
+ "hours": null,
+ "fee": null,
+ "tentative": false,
+ "lastmod": null,
+ "first_seen": "2026-12-27",
+ "initial": true,
+ "detail_on": null,
+ "updated_on": "2026-12-27",
+ "history": []
+}

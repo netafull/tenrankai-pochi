@@ -1,0 +1,34 @@
+{
+ "museum": "ota",
+ "id": "yukakubijutsu",
+ "url": "https://www.ukiyoe-ota-muse.jp/yukakubijutsu/",
+ "title": "遊廓の美術史",
+ "category": null,
+ "start": "2027-01-26",
+ "end": "2027-03-28",
+ "end_note": null,
+ "parts": [
+  {
+   "label": "前期",
+   "start": "2027-01-26",
+   "end": "2027-02-23"
+  },
+  {
+   "label": "後期",
+   "start": "2027-02-27",
+   "end": "2027-03-28"
+  }
+ ],
+ "period_text": "2027年1月26日（火）～3月28日（日）",
+ "venue": null,
+ "closed": "1月25日、2月1日、8日、15日、22日、24-26日、3月1日、8日、15日、23日は休館します。",
+ "hours": "10時30分～17時30分（入館は17時まで）",
+ "fee": "一般 1200円 / 大高生 800円 / 中学生（15歳）以下 無料",
+ "tentative": false,
+ "lastmod": null,
+ "first_seen": "2026-12-27",
+ "initial": true,
+ "detail_on": "2026-12-27",
+ "updated_on": "2026-12-27",
+ "history": []
+}

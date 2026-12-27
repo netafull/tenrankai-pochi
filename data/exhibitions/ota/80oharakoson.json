@@ -1,0 +1,34 @@
+{
+ "museum": "ota",
+ "id": "80oharakoson",
+ "url": "https://www.ukiyoe-ota-muse.jp/80oharakoson/",
+ "title": "没後80年 小原古邨 ―鳥たちの楽園",
+ "category": null,
+ "start": "2025-04-03",
+ "end": "2025-05-25",
+ "end_note": null,
+ "parts": [
+  {
+   "label": "前期",
+   "start": "2025-04-03",
+   "end": "2025-04-29"
+  },
+  {
+   "label": "後期",
+   "start": "2025-05-03",
+   "end": "2025-05-25"
+  }
+ ],
+ "period_text": "2025年4月3日（木）～5月25日（日）",
+ "venue": null,
+ "closed": null,
+ "hours": null,
+ "fee": "一般 1000円 大高生 700円 中学生（15歳）以下無料",
+ "tentative": false,
+ "lastmod": null,
+ "first_seen": "2026-12-27",
+ "initial": true,
+ "detail_on": null,
+ "updated_on": "2026-12-27",
+ "history": []
+}

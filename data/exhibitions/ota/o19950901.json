@@ -1,0 +1,34 @@
+{
+ "museum": "ota",
+ "id": "o19950901",
+ "url": "https://www.ukiyoe-ota-muse.jp/exhibition/before2007",
+ "title": "宮川長春とその系譜 宮川・勝川・葛飾派の流れ",
+ "category": null,
+ "start": "1995-09-01",
+ "end": "1995-10-26",
+ "end_note": null,
+ "parts": [
+  {
+   "label": "前期",
+   "start": "1995-09-01",
+   "end": "1995-09-26"
+  },
+  {
+   "label": "後期",
+   "start": "1995-10-01",
+   "end": "1995-10-26"
+  }
+ ],
+ "period_text": "前期：1995年9月1日～26日",
+ "venue": null,
+ "closed": null,
+ "hours": null,
+ "fee": null,
+ "tentative": false,
+ "lastmod": null,
+ "first_seen": "2026-12-27",
+ "initial": true,
+ "detail_on": null,
+ "updated_on": "2026-12-27",
+ "history": []
+}

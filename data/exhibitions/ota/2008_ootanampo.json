@@ -1,0 +1,34 @@
+{
+ "museum": "ota",
+ "id": "2008_ootanampo",
+ "url": "https://www.ukiyoe-ota-muse.jp/exhibition/2008_ootanampo",
+ "title": "『蜀山人 大田南畝 －大江戸マルチ文化人交遊録』",
+ "category": "特別展",
+ "start": "2008-05-01",
+ "end": "2008-06-26",
+ "end_note": null,
+ "parts": [
+  {
+   "label": "前期",
+   "start": "2008-05-01",
+   "end": "2008-05-25"
+  },
+  {
+   "label": "後期",
+   "start": "2008-06-01",
+   "end": "2008-06-26"
+  }
+ ],
+ "period_text": "2008年5月1日（木）～6月26日（木）",
+ "venue": null,
+ "closed": null,
+ "hours": null,
+ "fee": null,
+ "tentative": false,
+ "lastmod": null,
+ "first_seen": "2026-12-27",
+ "initial": true,
+ "detail_on": null,
+ "updated_on": "2026-12-27",
+ "history": []
+}

@@ -1,0 +1,34 @@
+{
+ "museum": "ota",
+ "id": "2013_hokusai-kyosai",
+ "url": "https://www.ukiyoe-ota-muse.jp/exhibition/2013_hokusai-kyosai",
+ "title": "『北斎と暁斎－奇想の漫画』",
+ "category": "特別展",
+ "start": "2013-04-27",
+ "end": "2013-06-26",
+ "end_note": null,
+ "parts": [
+  {
+   "label": "前期",
+   "start": "2013-04-27",
+   "end": "2013-05-26"
+  },
+  {
+   "label": "後期",
+   "start": "2013-05-31",
+   "end": "2013-06-26"
+  }
+ ],
+ "period_text": "2013年4月27日（土）～6月26日（水）",
+ "venue": null,
+ "closed": null,
+ "hours": null,
+ "fee": null,
+ "tentative": false,
+ "lastmod": null,
+ "first_seen": "2026-12-27",
+ "initial": true,
+ "detail_on": null,
+ "updated_on": "2026-12-27",
+ "history": []
+}

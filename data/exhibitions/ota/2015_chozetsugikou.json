@@ -1,0 +1,34 @@
+{
+ "museum": "ota",
+ "id": "2015_chozetsugikou",
+ "url": "https://www.ukiyoe-ota-muse.jp/exhibition/2015_chozetsugikou",
+ "title": "錦絵誕生250年記念 線と色の超絶技巧",
+ "category": "企画展",
+ "start": "2015-08-01",
+ "end": "2015-09-27",
+ "end_note": null,
+ "parts": [
+  {
+   "label": "前期",
+   "start": "2015-08-01",
+   "end": "2015-08-30"
+  },
+  {
+   "label": "後期",
+   "start": "2015-09-04",
+   "end": "2015-09-27"
+  }
+ ],
+ "period_text": "2015年8月1日（土）～9月27日（日）",
+ "venue": null,
+ "closed": null,
+ "hours": null,
+ "fee": null,
+ "tentative": false,
+ "lastmod": null,
+ "first_seen": "2026-12-27",
+ "initial": true,
+ "detail_on": null,
+ "updated_on": "2026-12-27",
+ "history": []
+}

@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+	<title>2025年 ｜ 展覧会アーカイブ ｜ 展覧会 ｜ 横須賀美術館</title>
+	<meta property="og:title" content="横須賀美術館">
+</head>
+<body  class="drawer drawer--right">
+  <header class="Header">
+    <div class="Header__main">
+      <a href="/index.html" class="Header__logo">
+        </picture>
+      </a>
+      <div class="Header__box">
+        <div class="Header__info">
+          <a href="/calendar/index.html" class="open">本日開館</a>
+        </div>
+        <div class="Header__font">
+          <p>文字サイズ</p>
+          <ul id="fontZoom">
+            <li class="active">標準</li>
+            <li>拡大</li>
+          </ul>
+        </div>
+        <div class="Header__color">
+          <p>背景色</p>
+          <ul id="background">
+            <li id="inverse-btn" class="active">白</li>
+            <li id="inverse-btn-black">黒</li>
+            <li id="inverse-btn-blue">青</li>
+          </ul>
+        </div>
+        <div class="Header__language Turnbox">
+        <nav>
+          <div class="Turnbox__inner">
+            <div class="search_box">
+            <form method="get" action="https://www.google.co.jp/search" target="_blank">
+              <input type="text" name="q" maxlength="255" value="">
+              <input type="image" name="submit" name="btng" src="/static/images/ico_search.svg"
+              width="15px">
+              <input type="hidden" name="hl" value="ja">
+              <input type="hidden" name="sitesearch" value="https://www.yokosuka-moa.jp/">
+              </form>
+            </div>
+            <div class="search"></div>
+            <ul class="list" id="languagelist">
+              <li id="japanese"><a href="/" class="hover"><span>JA</span><span>Japanese</span></a></li>
+              <li id="english"><a href="/en/"><span>EN</span><span>English</span></a></li>
+            <li id="otherlanguage">
+              <select class="gtranslate" onchange="doGTranslate(this);"><option value="" selected disabled>Select Language</option><option value="jw|zh-CN">Chinese (Simplified)</option><option value="jw|zh-TW">Chinese (Traditional)</option><option value="jw|en">English</option><option value="jw|ko">Korean</option></select><div id="google_translate_element2"></div>
+            </li>
+          </ul>
+          </div>
+        </nav>
+        </div>
+        <div class="Header__sns">
+          <ul>
+            <li><a href="https://twitter.com/yokosuka_moa?s=20" class="snscircle-twitter" target="_blank"
+              ><i class="fab fa-brand fa-x-twitter"></i></a></li>
+            <li><a href="https://www.facebook.com/yokosukamoa" class="snscircle-facebook" target="_blank"><i class="fab fa-facebook-f"></i></a></li>
+            <li><a href="https://www.instagram.com/yokosuka_moa/" class="snscircle-instagram" target="_blank"><i class="fab fa-instagram"></i></a></li>
+            <li><a href="https://www.youtube.com/channel/UC_QU5GbS13PzNVyvdnoNSGQ" class="snscircle-youtube" target="_blank"><i class="fab fa-youtube"></i></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="Header__nav">
+			<button type="button" class="drawer-toggle drawer-hamburger">
+				<span class="sr-only">toggle navigation</span>
+				<span class="drawer-hamburger-icon"></span>
+			</button>
+			<nav class="drawer-nav" role="navigation">
+				<ul class="Menu drawer-menu" id="gnav">
+	          <li class="Menu__list drawer-dropdown"><a class="Menu__link drawer-menu-item" href="/exhibition/">展覧会<span class="drawer-caret"></span></a>
+	            <ul class="drawer-dropdown-menu">
+			          <li><a href="/exhibition/index.html" class="drawer-dropdown-menu-item">開催中・予告</a></li>
+			          <li><a href="/exhibition/schedule_reading.html" class="drawer-dropdown-menu-item">年間スケジュール</a></li>
+			          <li><a href="/exhibition/archive" class="drawer-dropdown-menu-item">展覧会アーカイブ</a></li>
+	            </ul>
+	          </li>
+	          <li class="Menu__list drawer-dropdown"><a class="Menu__link drawer-menu-item" href="/event/">イベント<span class="drawer-caret"></span></a>
+	            <ul class="drawer-dropdown-menu">
+			          <li><a href="/event/index.html" class="drawer-dropdown-menu-item">開催中・予告</a></li>
+			          <li><a href="/event/archive" class="drawer-dropdown-menu-item">イベントアーカイブ</a></li>
+	            </ul>
+	          </li>
+	          <li class="Menu__list drawer-dropdown"><a class="Menu__link drawer-menu-item" href="/collection/">所蔵品<span class="drawer-caret"></span></a>
+	            <ul class="drawer-dropdown-menu">
+			          <li><a href="/collection/index.html" class="drawer-dropdown-menu-item">収集方針</a></li>
+			          <li><a href="/collection/asaikanemon.html" class="drawer-dropdown-menu-item">朝井閑右衛門</a></li>
+			          <li><a href="/collection/sculpture.html" class="drawer-dropdown-menu-item">屋外彫刻</a></li>
+			          <li><a href="/collection/collectionDB.html" class="drawer-dropdown-menu-item">所蔵品データベース</a></li>
+	            </ul>
+	          </li>
+	          <li class="Menu__list drawer-dropdown"><a class="Menu__link drawer-menu-item" href="/taniuchi/">谷内六郎館<span class="drawer-caret"></span></a>
+	            <ul class="drawer-dropdown-menu">
+			          <li><a href="/taniuchi/index.html" class="drawer-dropdown-menu-item">谷内六郎館</a></li>
+	            </ul>
+	          </li>
+	          <li class="Menu__list drawer-dropdown"><a class="Menu__link drawer-menu-item" href="/museum/">美術館について<span class="drawer-caret"></span></a>
+	            <ul class="drawer-dropdown-menu">
+			          <li><a href="/museum/index.html" class="drawer-dropdown-menu-item">美術館概要</a></li>
+			          <li><a href="/museum/history.html" class="drawer-dropdown-menu-item">沿革</a></li>
+			          <li><a href="/museum/architecture.html" class="drawer-dropdown-menu-item">建築について</a></li>
+			          <li><a href="/museum/hyoka" class="drawer-dropdown-menu-item">美術館評価制度</a></li>
+	            </ul>
+	          </li>
+	          <li class="Menu__list drawer-dropdown"><a class="Menu__link drawer-menu-item" href="/outline/">ご利用案内<span class="drawer-caret"></span></a>
+	            <ul class="drawer-dropdown-menu">
+			          <li><a href="/outline/index.html" class="drawer-dropdown-menu-item">開館時間・観覧料（User Guide）</a></li>
+			          <li><a href="/outline/access.html" class="drawer-dropdown-menu-item">アクセス・駐車場（Access）</a></li>
+			          <li><a href="/outline/faq.html" class="drawer-dropdown-menu-item">よくあるご質問（FAQ）</a></li>
+			          <li><a href="/outline/entry.html" class="drawer-dropdown-menu-item">ご入館にあたってのお願い（Museum Rules）</a></li>
+			          <li><a href="/outline/group.html" class="drawer-dropdown-menu-item">団体観覧について（Group Visits）</a></li>
+			          <li><a href="/outline/facility" class="drawer-dropdown-menu-item">施設のご案内（Facilities [Except Exhibition Rooms]）</a></li>
+			          <li><a href="/outline/barrierfree.html" class="drawer-dropdown-menu-item">バリアフリー情報</a></li>
+			          <li><a href="/outline/takuji.html" class="drawer-dropdown-menu-item">託児サービス</a></li>
+			          <li><a href="/outline/furusato.html" class="drawer-dropdown-menu-item">ご寄附のお願い(ふるさと納税)</a></li>
+	            </ul>
+	          </li>
+	          <li class="Menu__list drawer-dropdown"><a class="Menu__link drawer-menu-item" href="/education/">教育普及<span class="drawer-caret"></span></a>
+	            <ul class="drawer-dropdown-menu">
+			          <li><a href="/education/index.html" class="drawer-dropdown-menu-item">各種イベントについて</a></li>
+			          <li><a href="/education/artcard.html" class="drawer-dropdown-menu-item">学校連携・アートカード</a></li>
+			          <li><a href="/education/volunteer.html" class="drawer-dropdown-menu-item">ボランティア</a></li>
+			          <li><a href="/education/fukushi.html" class="drawer-dropdown-menu-item">福祉関連事業</a></li>
+			          <li><a href="/education/publication" class="drawer-dropdown-menu-item">当館発行の刊行物</a></li>
+			          <li><a href="/education/web" class="drawer-dropdown-menu-item">ウェブで楽しむ横須賀美術館</a></li>
+	            </ul>
+	          </li>
+	          <li class="Menu__list drawer-dropdown"><a class="Menu__link drawer-menu-item" href="/area/">周辺観光<span class="drawer-caret"></span></a>
+	            <ul class="drawer-dropdown-menu">
+			          <li><a href="/area/index.html" class="drawer-dropdown-menu-item">周辺観光</a></li>
+			          <li><a href="/area/kannonzaki.html" class="drawer-dropdown-menu-item">観音崎・馬堀海岸エリア</a></li>
+			          <li><a href="/area/uraga.html" class="drawer-dropdown-menu-item">浦賀エリア</a></li>
+			          <li><a href="/area/yokosukachuo.html" class="drawer-dropdown-menu-item">横須賀中央エリア</a></li>
+	            </ul>
+	          </li>
+				</ul>
+			</nav>
+    </div>
+  </header>
+  <div class="Wrapper" role="main" id="content">
+    <div class="l-base">
+      <ul class="l-pankuzu">
+        <li><a href="/index.html">トップ</a></li>
+            <li><a href="/exhibition/index.html">展覧会</a></li>
+            <li><a href="/exhibition/archive/index.html">展覧会アーカイブ</a></li>
+        <li>2025年</li>
+      </ul>
+      <div class="l-column">
+      <p class="pagetopLabel">展覧会</p>
+        <div class="titleLabel">
+          <h1 class="titleLabel__main">アーカイブ</h1>
+        </div>
+        <ul id="archive-nav">
+          <li><a href="/exhibition/archive/index.html" class="active">展覧会</a></li>
+          <li><a href="/event/archive/index.html"     >イベント</a></li>
+          <li><a href="/news/archive/index.html"      >NEWS</a></li>
+        </ul>
+        <div id="archive-box">
+          <div id="lnav">
+            <ul>
+              <li><a id="year2026"  href="/exhibition/archive/2026/index.html">2026年度</a></li>
+              <li><a id="year2025" class="active" href="/exhibition/archive/2025/index.html">2025年度</a></li>
+              <li><a id="year2024"  href="/exhibition/archive/2024/index.html">2024年度</a></li>
+              <li><a id="year2023"  href="/exhibition/archive/2023/index.html">2023年度</a></li>
+              <li><a id="year2022"  href="/exhibition/archive/2022/index.html">2022年度</a></li>
+              <li><a id="year2021"  href="/exhibition/archive/2021/index.html">2021年度</a></li>
+              <li><a id="year2020"  href="/exhibition/archive/2020/index.html">2020年度</a></li>
+              <li><a id="year2019"  href="/exhibition/archive/2019/index.html">2019年度</a></li>
+              <li><a id="year2018"  href="/exhibition/archive/2018/index.html">2018年度</a></li>
+              <li><a id="year2017"  href="/exhibition/archive/2017/index.html">2017年度</a></li>
+              <li><a id="year2016"  href="/exhibition/archive/2016/index.html">2016年度</a></li>
+              <li><a id="year2015"  href="/exhibition/archive/2015/index.html">2015年度</a></li>
+              <li><a id="year2014"  href="/exhibition/archive/2014/index.html">2014年度</a></li>
+              <li><a id="year2013"  href="/exhibition/archive/2013/index.html">2013年度</a></li>
+              <li><a id="year2012"  href="/exhibition/archive/2012/index.html">2012年度</a></li>
+              <li><a id="year2011"  href="/exhibition/archive/2011/index.html">2011年度</a></li>
+              <li><a id="year2010"  href="/exhibition/archive/2010/index.html">2010年度</a></li>
+              <li><a id="year2009"  href="/exhibition/archive/2009/index.html">2009年度</a></li>
+              <li><a id="year2008"  href="/exhibition/archive/2008/index.html">2008年度</a></li>
+              <li><a id="year2007"  href="/exhibition/archive/2007/index.html">2007年度</a></li>
+              <li><a id="year2006"  href="/exhibition/archive/2006/index.html">2006年度</a></li>
+              <li><a id="year2005"  href="/exhibition/archive/2005/index.html">2005年度</a></li>
+              <li><a id="year2004"  href="/exhibition/archive/2004/index.html">2004年度</a></li>
+              <li><a id="year2003"  href="/exhibition/archive/2003/index.html">2003年度</a></li>
+              <li><a id="year2002"  href="/exhibition/archive/2002/index.html">2002年度</a></li>
+              <li><a id="year2001"  href="/exhibition/archive/2001/index.html">2001年度</a></li>
+              <li><a id="year2000"  href="/exhibition/archive/2000/index.html">2000年度</a></li>
+            </ul>
+          </div>
+          <div class="selectLink">
+            <form name="link">
+              <select name="pagelink">
+                <option value="2026" >2026年度</option>
+                <option value="2025" selected>2025年度</option>
+                <option value="2024" >2024年度</option>
+                <option value="2023" >2023年度</option>
+                <option value="2022" >2022年度</option>
+                <option value="2021" >2021年度</option>
+                <option value="2020" >2020年度</option>
+                <option value="2019" >2019年度</option>
+                <option value="2018" >2018年度</option>
+                <option value="2017" >2017年度</option>
+                <option value="2016" >2016年度</option>
+                <option value="2015" >2015年度</option>
+                <option value="2014" >2014年度</option>
+                <option value="2013" >2013年度</option>
+                <option value="2012" >2012年度</option>
+                <option value="2011" >2011年度</option>
+                <option value="2010" >2010年度</option>
+                <option value="2009" >2009年度</option>
+                <option value="2008" >2008年度</option>
+                <option value="2007" >2007年度</option>
+                <option value="2006" >2006年度</option>
+                <option value="2005" >2005年度</option>
+                <option value="2004" >2004年度</option>
+                <option value="2003" >2003年度</option>
+                <option value="2002" >2002年度</option>
+                <option value="2001" >2001年度</option>
+                <option value="2000" >2000年度</option>
+              </select>
+            </form>
+          </div>
+          <div id="contentsR">
+    <a href="/archive/exhibition/2025/20250913-1004.html" class="archive__list-exhibition">
+    <dl>
+      <dt><div class="Imgbox-fit">
+      </div></dt>
+      <dd><div class="tagbox">
+          <div class="tag">企画展</div>
+      </div>
+      <div class="txt">
+        <h4>ブラチスラバからやってきた！ 世界の絵本パレード</h4>
+        <p>2025年9月13日 (土) 〜 11月3日 (月)</p>
+      </div>
+      </dd>
+    </dl>
+    </a>
+    <a href="/archive/exhibition/2025/20250719-935.html" class="archive__list-exhibition">
+    <dl>
+      <dt><div class="Imgbox-fit">
+      </div></dt>
+      <dd><div class="tagbox">
+          <div class="tag">谷内六郎館</div>
+      </div>
+      <div class="txt">
+        <h4>令和７年度第２期 谷内六郎〈週刊新潮 表紙絵〉展 <br>海と灯台</h4>
+        <p>2025年7月19日 (土) 〜 11月3日 (月)</p>
+      </div>
+      </dd>
+    </dl>
+    </a>
+    <a href="/archive/exhibition/2025/20250719-939.html" class="archive__list-exhibition">
+    <dl>
+      <dt><div class="Imgbox-fit">
+      </div></dt>
+      <dd><div class="tagbox">
+          <div class="tag">企画展</div>
+      </div>
+      <div class="txt">
+        <h4>山本理顕展<br>コミュニティーと建築</h4>
+        <p>2025年7月19日 (土) 〜 11月3日 (月)</p>
+      </div>
+      </dd>
+    </dl>
+    </a>
+    <a href="/archive/exhibition/2025/20250719-945.html" class="archive__list-exhibition">
+    <dl>
+      <dt><div class="Imgbox-fit">
+      </div></dt>
+      <dd><div class="tagbox">
+          <div class="tag">所蔵品展</div>
+      </div>
+      <div class="txt">
+        <h4>2階ギャラリー・所蔵品による<br>小特集：朝井閑右衛門が描いた街と人間</h4>
+        <p>2025年7月19日 (土) 〜 11月3日 (月)</p>
+      </div>
+      </dd>
+    </dl>
+    </a>
+    <a href="/archive/exhibition/2025/20250705-928.html" class="archive__list-exhibition">
+    <dl>
+      <dt><div class="Imgbox-fit">
+      </div></dt>
+      <dd><div class="tagbox">
+          <div class="tag">企画展</div>
+      </div>
+      <div class="txt">
+        <h4>住友洋画コレクション<br>―フランスと日本近代絵画名品選</h4>
+        <p>2025年7月5日 (土) 〜 8月31日 (日)</p>
+      </div>
+      </dd>
+    </dl>
+    </a>
+    <a href="/archive/exhibition/2025/20250517-918.html" class="archive__list-exhibition">
+    <dl>
+      <dt><div class="Imgbox-fit">
+      </div></dt>
+      <dd><div class="tagbox">
+          <div class="tag">所蔵品展</div>
+      </div>
+      <div class="txt">
+        <h4>令和７年度第１期所蔵品展　 <br>特集：須藤オルガン工房の半世紀：その音と形、新収蔵作品展</h4>
+        <p>2025年5月17日 (土) 〜 7月6日 (日)</p>
+      </div>
+      </dd>
+    </dl>
+    </a>
+    <a href="/archive/exhibition/2025/20250517-919.html" class="archive__list-exhibition">
+    <dl>
+      <dt><div class="Imgbox-fit">
+      </div></dt>
+      <dd><div class="tagbox">
+          <div class="tag">谷内六郎館</div>
+      </div>
+      <div class="txt">
+        <h4>令和７年度第１期 谷内六郎〈週刊新潮 表紙絵〉展 <br>いきものたちとの時間</h4>
+        <p>2025年5月17日 (土) 〜 7月6日 (日)</p>
+      </div>
+      </dd>
+    </dl>
+    </a>
+    <a href="/archive/exhibition/2025/20250419-915.html" class="archive__list-exhibition">
+    <dl>
+      <dt><div class="Imgbox-fit">
+      </div></dt>
+      <dd><div class="tagbox">
+          <div class="tag">企画展</div>
+      </div>
+      <div class="txt">
+        <h4>箱根－横須賀連携企画第3弾　アートでつなぐ山と海<br>箱根・芦ノ湖 成川美術館コレクション展<br>海辺のミュージアムで楽しむ日本画のきらめき</h4>
+        <p>2025年4月19日 (土) 〜 6月22日 (日)</p>
+      </div>
+      </dd>
+    </dl>
+    </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <footer class="Footer" id="footer">
+    <div class="Footer__above">
+    </div>
+    <div class="Footer__bottom">
+      <div id="pagetop"><a href="#top">ページの先頭へ</a></div>
+      <ul class="Footer__menu">
+        <li><a href="/">ホーム</a></li>
+        <li><a href="/sitemap.html">サイトマップ</a></li>
+        <li><a href="/link.html">外部リンク集</a></li>
+        <li><a href="/press.html">プレスルーム</a></li>
+        <li><a href="/contact.html">お問い合わせ</a></li>
+        <li><a href="/location.html">商業目的撮影のご案内</a></li>
+        <li><a href="/privacy.html">個人情報保護方針</a></li>
+        <li><a href="/sitepolicy.html">サイトポリシー</a></li>
+        <li><a href="/webaccessibility.html">ウェブアクセシビリティ</a></li>
+      </ul>
+      <ul class="Footer__sns">
+        <li><a href="https://twitter.com/yokosuka_moa?s=20" class="snscircle-twitter" target="_blank"
+              ><i class="fab fa-brand fa-x-twitter"></i></a></li>
+            <li><a href="https://www.facebook.com/yokosukamoa" class="snscircle-facebook" target="_blank"><i class="fab fa-facebook-f"></i></a></li>
+            <li><a href="https://www.instagram.com/yokosuka_moa/" class="snscircle-instagram" target="_blank"><i class="fab fa-instagram"></i></a></li>
+            <li><a href="https://www.youtube.com/channel/UC_QU5GbS13PzNVyvdnoNSGQ" class="snscircle-youtube" target="_blank"><i class="fab fa-youtube"></i></a></li>
+      </ul>
+      <div class="Footer__logo">
+        <a href="/">横須賀美術館</a>
+        <p>〒239-0813 神奈川県横須賀市鴨居4丁目1番地</p>
+      </div>
+      <p class="Footer__copy">Copyright&copy YOKOSUKA MUSEUM OF ART All Rights Reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>

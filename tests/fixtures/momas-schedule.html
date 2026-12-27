@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="ja" ng-app="NetCommonsApp">
+	<head>
+		<title>年間スケジュール - 埼玉県立近代美術館 The Museum of Modern Art, Saitama</title>
+	</head>
+	<body class=" body-nologgedin" ng-controller="NetCommons.base">
+<header id="nc-system-header" class="nc-system-header-nologgedin">
+	<nav class="navbar navbar-inverse navbar-fixed-top" role="navigation">
+		<div class="container clearfix text-nowrap">
+			<div class="navbar-header">
+				<button type="button" class="navbar-toggle">
+					<span class="sr-only">Toggle navigation</span>
+					<span class="icon-bar"></span>
+					<span class="icon-bar"></span>
+					<span class="icon-bar"></span>
+				</button>
+				<a href="/momas/" class="navbar-brand">埼玉県立近代美術館 The Museum of Modern Art, Saitama</a>			</div>
+			<div id="nc-system-header-navbar" class="navbar-collapse collapse">
+				<ul class="nav navbar-nav navbar-right">
+																	<li>
+							<a href="/momas/auth/login">ログイン</a>						</li>
+				</ul>
+			</div>
+		</div>
+	</nav>
+</header>
+<div id="loading" class="nc-loading" ng-show="sending" ng-cloak>
+	</div>
+		<main id="nc-container" class="container" ng-init="hashChange()">
+<header id="container-header">
+<div class="boxes-1">
+	<div id="box-17">
+<section class="frame panel-none nc-content-list plugin-announcements">
+	<div class="panel-body block">
+<div class="header_full">
+<div class="header_inner">
+<table class="pc">
+<tbody>
+<tr>
+<td><a href="https://pref.spec.ed.jp/momas/">  </a></td>
+<td>
+<div class="header_top_right"><a class="headerlink" title="利用案内 / 交通案内ページへのリンク" href="https://pref.spec.ed.jp/momas/%E5%88%A9%E7%94%A8%E6%A1%88%E5%86%85---%E4%BA%A4%E9%80%9A%E6%A1%88%E5%86%85">利用案内 / 交通案内</a> <a class="headerlink" title="リンク集ページへのリンク" href="https://pref.spec.ed.jp/momas/%E3%83%AA%E3%83%B3%E3%82%AF">リンク</a> <a class="headerlink" title="サイトマップページへのリンク" href="https://pref.spec.ed.jp/momas/%E3%82%B5%E3%82%A4%E3%83%88%E3%83%9E%E3%83%83%E3%83%97">サイトマップ</a> <a class="headerlink" lang="en" href="https://pref.spec.ed.jp/momas/English">Other Languages</a>
+<table class="header_sns">
+<tbody>
+<tr>
+<td><a title="Instagramへのリンク" href="https://www.instagram.com/momas_museum_art_saitama/" target="_blank" rel="noopener noreferrer">  </a></td>
+<td><a title="Xへのリンク" href="https://X.com/momas_kouhou" target="_blank" rel="noopener noreferrer">  </a></td>
+<td><a title="Facebookへのリンク" href="https://www.facebook.com/momaspr" target="_blank" rel="noopener noreferrer">  </a></td>
+<td><a title="YouTubeへのリンク" href="https://www.youtube.com/user/momasjp" target="_blank" rel="noopener noreferrer">  </a></td>
+</tr>
+</tbody>
+</table>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+<div class="sp_header_bar"><a class="sp_logo_link" href="https://pref.spec.ed.jp/momas/">  </a> <button class="sp_menu_btn" type="button"><span class="momas_menu_label">メニュー</span></button></div>
+<div class="sp_direct_nav"><a href="https://pref.spec.ed.jp/momas/%E5%B1%95%E8%A6%A7%E4%BC%9A">展覧会</a> <a href="https://pref.spec.ed.jp/momas/%E5%88%A9%E7%94%A8%E6%A1%88%E5%86%85---%E4%BA%A4%E9%80%9A%E6%A1%88%E5%86%85">利用案内・アクセス</a> <a href="https://pref.spec.ed.jp/momas/MOMAS%E3%81%AE%E3%81%A8%E3%81%B3%E3%82%89">MOMASのとびら</a> <a href="https://pref.spec.ed.jp/momas/#momas_sns_area">公式SNS</a></div>
+</div>
+</div>	</div>
+</section>
+<section class="frame panel-none nc-content-list plugin-menus">
+	<div class="panel-body block">
+<nav ng-controller="MenusController">
+<nav class="menu-header navbar-default">
+	<div class="clearfix">
+		<button type="button" class="btn btn-default visible-xs-block pull-right navbar-toggle"
+			 aria-expanded="false">
+			<span class="icon-bar"></span>
+			<span class="icon-bar"></span>
+			<span class="icon-bar"></span>
+		</button>
+	</div>
+	<div id="menus-1115" class="collapse navbar-collapse">
+		<div class="hidden-xs">
+			<ul class="list-group nav nav-tabs nav-justified menu-header-tabs" role="tablist">
+				<li role="presentation" class="dropdown"><a href="#" id="MenuFramesPageHeader111556" title="お知らせ" class="clearfix dropdown-toggle" href="" role="button" aria-haspopup="true" aria-expanded="false"><span>お知らせ</span> <span class="caret"></span></a><ul class="dropdown-menu"><li class="dropdown-header">お知らせ</li><li role="separator" class="divider"></li></li><li><a href="/momas/ニュース" id="MenuFramesPageHeader111530" class="clearfix menu-tree-0"><span class="pull-left">ニュース</span><span class="pull-right"></span></a></li><li><a href="/momas/zocalo" id="MenuFramesPageHeader111531" class="clearfix menu-tree-0"><span class="pull-left">美術館ニュース「ソカロ」</span><span class="pull-right"><span class="glyphicon glyphicon-menu-right"> </span> </span></a></li><li><a href="/momas/calendar" id="MenuFramesPageHeader1115502" class="clearfix menu-tree-0"><span class="pull-left">カレンダー</span><span class="pull-right"></span></a></li><li><a href="/momas/プレスリリース" id="MenuFramesPageHeader111562" class="clearfix menu-tree-0"><span class="pull-left">プレスリリース</span><span class="pull-right"></span></a></li><li><a href="/momas/スタッフ募集" id="MenuFramesPageHeader111564" class="clearfix menu-tree-0"><span class="pull-left">スタッフ募集</span><span class="pull-right"></span></a></li><li><a href="/momas/サイトマップ" id="MenuFramesPageHeader111554" class="clearfix menu-tree-0"><span class="pull-left">サイトマップ</span><span class="pull-right"></span></a></li><li><a href="/momas/English" id="MenuFramesPageHeader111555" class="clearfix menu-tree-0"><span class="pull-left">Other Languages</span><span class="pull-right"></span></a></li></ul></li><li role="presentation" class="dropdown"><a href="#" id="MenuFramesPageHeader111533" title="利用案内" class="clearfix dropdown-toggle" href="" role="button" aria-haspopup="true" aria-expanded="false"><span>利用案内</span> <span class="caret"></span></a><ul class="dropdown-menu"><li class="dropdown-header">利用案内</li><li role="separator" class="divider"></li></li><li><a href="/momas/利用案内---交通案内" id="MenuFramesPageHeader111571" class="clearfix menu-tree-0"><span class="pull-left">利用案内 / 交通案内</span><span class="pull-right"></span></a></li><li><a href="/momas/美術館概要" id="MenuFramesPageHeader111573" class="clearfix menu-tree-0"><span class="pull-left">美術館概要</span><span class="pull-right"></span></a></li><li><a href="/momas/フロアガイド" id="MenuFramesPageHeader111572" class="clearfix menu-tree-0"><span class="pull-left">フロアガイド</span><span class="pull-right"></span></a></li><li><a href="/momas/tokubetsuriyou" id="MenuFramesPageHeader1115440" class="clearfix menu-tree-0"><span class="pull-left">特別利用</span><span class="pull-right"></span></a></li><li><a href="/momas/一般展示室---講堂-1" id="MenuFramesPageHeader111574" class="clearfix menu-tree-0"><span class="pull-left">一般展示室 / 講堂</span><span class="pull-right"><span class="glyphicon glyphicon-menu-right"> </span> </span></a></li><li><a href="/momas/北浦和公園" id="MenuFramesPageHeader111548" class="clearfix menu-tree-0"><span class="pull-left">佐伯工務店アートパーク（北浦和公園）</span><span class="pull-right"><span class="glyphicon glyphicon-menu-right"> </span> </span></a></li><li><a href="/momas/博物館実習" id="MenuFramesPageHeader1115134" class="clearfix menu-tree-0"><span class="pull-left">博物館実習</span><span class="pull-right"></span></a></li></ul></li><li role="presentation" class="dropdown active"><a href="#" id="MenuFramesPageHeader111561" title="展覧会" class="clearfix dropdown-toggle" href="" role="button" aria-haspopup="true" aria-expanded="false"><span>展覧会</span> <span class="caret"></span></a><ul class="dropdown-menu"><li class="dropdown-header">展覧会</li><li role="separator" class="divider"></li></li><li><a href="/momas/企画展" id="MenuFramesPageHeader111534" class="clearfix menu-tree-0"><span class="pull-left">企画展</span><span class="pull-right"><span class="glyphicon glyphicon-menu-right"> </span> </span></a></li><li><a href="/momas/MOMASコレクション" id="MenuFramesPageHeader111535" class="clearfix menu-tree-0"><span class="pull-left">MOMASコレクション</span><span class="pull-right"><span class="glyphicon glyphicon-menu-right"> </span> </span></a></li><li><a href="/momas/アーティスト・プロジェクト2" id="MenuFramesPageHeader111566" class="clearfix menu-tree-0"><span class="pull-left">アーティスト・プロジェクト#2.0</span><span class="pull-right"><span class="glyphicon glyphicon-menu-right"> </span> </span></a></li><li class="active"><a href="/momas/年間スケジュール" id="MenuFramesPageHeader111536" class="clearfix menu-tree-0"><span class="pull-left">年間スケジュール</span><span class="pull-right"></span></a></li><li><a href="/momas/一般展示室　展覧会情報1" id="MenuFramesPageHeader111576" class="clearfix menu-tree-0"><span class="pull-left">一般展示室　展覧会情報</span><span class="pull-right"></span></a></li></ul></li><li role="presentation" class="dropdown"><a href="#" id="MenuFramesPageHeader111558" title="知る、学ぶ、体験する" class="clearfix dropdown-toggle" href="" role="button" aria-haspopup="true" aria-expanded="false"><span>知る、学ぶ、体験する</span> <span class="caret"></span></a><ul class="dropdown-menu"><li class="dropdown-header">知る、学ぶ、体験する</li><li role="separator" class="divider"></li></li><li><a href="/momas/MOMASのとびら" id="MenuFramesPageHeader111542" class="clearfix menu-tree-0"><span class="pull-left">アート体感ワークショップ「MOMASのとびら」</span><span class="pull-right"><span class="glyphicon glyphicon-menu-right"> </span> </span></a></li><li><a href="/momas/museum-lecture" id="MenuFramesPageHeader1115403" class="clearfix menu-tree-0"><span class="pull-left">ミュージアム・レクチャー</span><span class="pull-right"><span class="glyphicon glyphicon-menu-right"> </span> </span></a></li><li><a href="/momas/museum-theater" id="MenuFramesPageHeader1115413" class="clearfix menu-tree-0"><span class="pull-left">ミュージアム・シアター</span><span class="pull-right"><span class="glyphicon glyphicon-menu-right"> </span> </span></a></li><li><a href="/momas/art-concierge" id="MenuFramesPageHeader1115439" class="clearfix menu-tree-0"><span class="pull-left">一般団体案内</span><span class="pull-right"></span></a></li><li><a href="/momas/資料閲覧室" id="MenuFramesPageHeader111547" class="clearfix menu-tree-0"><span class="pull-left">資料閲覧室</span><span class="pull-right"></span></a></li><li><a href="/momas/収蔵品紹介" id="MenuFramesPageHeader111545" class="clearfix menu-tree-0"><span class="pull-left">収蔵品紹介</span><span class="pull-right"></span></a></li><li><a href="/momas/今日座れる椅子" id="MenuFramesPageHeader111546" class="clearfix menu-tree-0"><span class="pull-left">今日座れる椅子</span><span class="pull-right"></span></a></li><li><a href="/momas/supporter-guide" id="MenuFramesPageHeader1115412" class="clearfix menu-tree-0"><span class="pull-left">作品ガイド</span><span class="pull-right"></span></a></li><li><a href="/momas/support-staff" id="MenuFramesPageHeader1115406" class="clearfix menu-tree-0"><span class="pull-left">サポート・スタッフ</span><span class="pull-right"></span></a></li><li><a href="/momas/page_family" id="MenuFramesPageHeader1115479" class="clearfix menu-tree-0"><span class="pull-left">ファミリー鑑賞会</span><span class="pull-right"></span></a></li></ul></li><li role="presentation" class="dropdown"><a href="/momas/学校と美術館" id="MenuFramesPageHeader111543" title="学校と美術館" class="clearfix dropdown-toggle"><span>学校と美術館</span> <span class="caret"></span></a></li><li role="presentation" class="dropdown"><a href="#" id="MenuFramesPageHeader111559" title="もっと楽しもう" class="clearfix dropdown-toggle" href="" role="button" aria-haspopup="true" aria-expanded="false"><span>もっと楽しもう</span> <span class="caret"></span></a><ul class="dropdown-menu"><li class="dropdown-header">もっと楽しもう</li><li role="separator" class="divider"></li></li><li><a href="/momas/ファムス" id="MenuFramesPageHeader111550" class="clearfix menu-tree-0"><span class="pull-left">ファムス</span><span class="pull-right"></span></a></li><li><a href="/momas/ミュージアムショップ" id="MenuFramesPageHeader111551" class="clearfix menu-tree-0"><span class="pull-left">ミュージアムショップ</span><span class="pull-right"></span></a></li><li><a href="/momas/restaurant" id="MenuFramesPageHeader111552" class="clearfix menu-tree-0"><span class="pull-left">レストラン ミュゼ・ビストロやま</span><span class="pull-right"></span></a></li></ul></li>			</ul>
+		</div>
+		<div class="visible-xs-block">
+			<div class="list-group"><a href="#" id="MenuFramesPageMajor111556" ng-init="MenuFramesPageMajor111556Icon=0; initialize(&#039;MenuFramesPageMajor111556&#039;, [&quot;MenuFramesPageMajor111530&quot;,&quot;MenuFramesPageMajor111531&quot;,&quot;MenuFramesPageMajor1115496&quot;,&quot;MenuFramesPageMajor1115499&quot;,&quot;MenuFramesPageMajor1115500&quot;,&quot;MenuFramesPageMajor1115508&quot;,&quot;MenuFramesPageMajor1115512&quot;,&quot;MenuFramesPageMajor1115514&quot;,&quot;MenuFramesPageMajor1115515&quot;,&quot;MenuFramesPageMajor1115516&quot;,&quot;MenuFramesPageMajor111554&quot;,&quot;MenuFramesPageMajor111555&quot;,&quot;MenuFramesPageMajor1115150&quot;,&quot;MenuFramesPageMajor111562&quot;,&quot;MenuFramesPageMajor1115388&quot;,&quot;MenuFramesPageMajor111564&quot;,&quot;MenuFramesPageMajor1115392&quot;,&quot;MenuFramesPageMajor1115502&quot;,&quot;MenuFramesPageMajor1115513&quot;], 0)" ng-click="MenuFramesPageMajor111556Icon=!MenuFramesPageMajor111556Icon; switchOpenClose($event, &#039;MenuFramesPageMajor111556&#039;)" class="list-group-item clearfix menu-tree-0"><span class="pull-left">お知らせ</span><span class="pull-right"><span class="glyphicon glyphicon-menu-right" ng-class="{'glyphicon-menu-right': !MenuFramesPageMajor111556Icon, 'glyphicon-menu-down': MenuFramesPageMajor111556Icon}"> </span> </span></a><a href="/momas/ニュース" id="MenuFramesPageMajor111530" class="list-group-item clearfix menu-tree-1"><span class="pull-left">ニュース</span><span class="pull-right"></span></a><a href="/momas/zocalo" id="MenuFramesPageMajor111531" class="list-group-item clearfix menu-tree-1"><span class="pull-left">美術館ニュース「ソカロ」</span><span class="pull-right"><span class="glyphicon glyphicon-menu-right"> </span> </span></a><a href="/momas/calendar" id="MenuFramesPageMajor1115502" class="list-group-item clearfix menu-tree-1"><span class="pull-left">カレンダー</span><span class="pull-right"></span></a><a href="/momas/プレスリリース" id="MenuFramesPageMajor111562" class="list-group-item clearfix menu-tree-1"><span class="pull-left">プレスリリース</span><span class="pull-right"></span></a><a href="/momas/スタッフ募集" id="MenuFramesPageMajor111564" class="list-group-item clearfix menu-tree-1"><span class="pull-left">スタッフ募集</span><span class="pull-right"></span></a><a href="/momas/サイトマップ" id="MenuFramesPageMajor111554" class="list-group-item clearfix menu-tree-1"><span class="pull-left">サイトマップ</span><span class="pull-right"></span></a><a href="/momas/English" id="MenuFramesPageMajor111555" class="list-group-item clearfix menu-tree-1"><span class="pull-left">Other Languages</span><span class="pull-right"></span></a><a href="#" id="MenuFramesPageMajor111533" ng-init="MenuFramesPageMajor111533Icon=0; initialize(&#039;MenuFramesPageMajor111533&#039;, [&quot;MenuFramesPageMajor111548&quot;,&quot;MenuFramesPageMajor1115144&quot;,&quot;MenuFramesPageMajor1115145&quot;,&quot;MenuFramesPageMajor111571&quot;,&quot;MenuFramesPageMajor1115519&quot;,&quot;MenuFramesPageMajor111572&quot;,&quot;MenuFramesPageMajor111573&quot;,&quot;MenuFramesPageMajor111574&quot;,&quot;MenuFramesPageMajor111575&quot;,&quot;MenuFramesPageMajor111577&quot;,&quot;MenuFramesPageMajor1115134&quot;,&quot;MenuFramesPageMajor1115440&quot;], 0)" ng-click="MenuFramesPageMajor111533Icon=!MenuFramesPageMajor111533Icon; switchOpenClose($event, &#039;MenuFramesPageMajor111533&#039;)" class="list-group-item clearfix menu-tree-0"><span class="pull-left">利用案内</span><span class="pull-right"><span class="glyphicon glyphicon-menu-right" ng-class="{'glyphicon-menu-right': !MenuFramesPageMajor111533Icon, 'glyphicon-menu-down': MenuFramesPageMajor111533Icon}"> </span> </span></a><a href="/momas/利用案内---交通案内" id="MenuFramesPageMajor111571" class="list-group-item clearfix menu-tree-1"><span class="pull-left">利用案内 / 交通案内</span><span class="pull-right"></span></a><a href="/momas/美術館概要" id="MenuFramesPageMajor111573" class="list-group-item clearfix menu-tree-1"><span class="pull-left">美術館概要</span><span class="pull-right"></span></a><a href="/momas/フロアガイド" id="MenuFramesPageMajor111572" class="list-group-item clearfix menu-tree-1"><span class="pull-left">フロアガイド</span><span class="pull-right"></span></a><a href="/momas/tokubetsuriyou" id="MenuFramesPageMajor1115440" class="list-group-item clearfix menu-tree-1"><span class="pull-left">特別利用</span><span class="pull-right"></span></a><a href="/momas/一般展示室---講堂-1" id="MenuFramesPageMajor111574" class="list-group-item clearfix menu-tree-1"><span class="pull-left">一般展示室 / 講堂</span><span class="pull-right"><span class="glyphicon glyphicon-menu-right"> </span> </span></a><a href="/momas/北浦和公園" id="MenuFramesPageMajor111548" class="list-group-item clearfix menu-tree-1"><span class="pull-left">佐伯工務店アートパーク（北浦和公園）</span><span class="pull-right"><span class="glyphicon glyphicon-menu-right"> </span> </span></a><a href="/momas/博物館実習" id="MenuFramesPageMajor1115134" class="list-group-item clearfix menu-tree-1"><span class="pull-left">博物館実習</span><span class="pull-right"></span></a><a href="#" id="MenuFramesPageMajor111561" ng-init="MenuFramesPageMajor111561Icon=1; initialize(&#039;MenuFramesPageMajor111561&#039;, [&quot;MenuFramesPageMajor111534&quot;,&quot;MenuFramesPageMajor111578&quot;,&quot;MenuFramesPageMajor111579&quot;,&quot;MenuFramesPageMajor1115151&quot;,&quot;MenuFramesPageMajor1115152&quot;,&quot;MenuFramesPageMajor1115153&quot;,&quot;MenuFramesPageMajor1115154&quot;,&quot;MenuFramesPageMajor1115155&quot;,&quot;MenuFramesPageMajor1115156&quot;,&quot;MenuFramesPageMajor111580&quot;,&quot;MenuFramesPageMajor1115157&quot;,&quot;MenuFramesPageMajor1115158&quot;,&quot;MenuFramesPageMajor1115159&quot;,&quot;MenuFramesPageMajor1115160&quot;,&quot;MenuFramesPageMajor111581&quot;,&quot;MenuFramesPageMajor1115161&quot;,&quot;MenuFramesPageMajor1115162&quot;,&quot;MenuFramesPageMajor1115163&quot;,&quot;MenuFramesPageMajor111582&quot;,&quot;MenuFramesPageMajor1115164&quot;,&quot;MenuFramesPageMajor1115165&quot;,&quot;MenuFramesPageMajor1115166&quot;,&quot;MenuFramesPageMajor1115167&quot;,&quot;MenuFramesPageMajor1115168&quot;,&quot;MenuFramesPageMajor111583&quot;,&quot;MenuFramesPageMajor1115169&quot;,&quot;MenuFramesPageMajor1115170&quot;,&quot;MenuFramesPageMajor1115171&quot;,&quot;MenuFramesPageMajor1115172&quot;,&quot;MenuFramesPageMajor1115173&quot;,&quot;MenuFramesPageMajor111584&quot;,&quot;MenuFramesPageMajor1115174&quot;,&quot;MenuFramesPageMajor1115175&quot;,&quot;MenuFramesPageMajor1115176&quot;,&quot;MenuFramesPageMajor1115177&quot;,&quot;MenuFramesPageMajor1115178&quot;,&quot;MenuFramesPageMajor111585&quot;,&quot;MenuFramesPageMajor1115179&quot;,&quot;MenuFramesPageMajor1115180&quot;,&quot;MenuFramesPageMajor1115181&quot;,&quot;MenuFramesPageMajor1115182&quot;,&quot;MenuFramesPageMajor1115183&quot;,&quot;MenuFramesPageMajor111586&quot;,&quot;MenuFramesPageMajor1115184&quot;,&quot;MenuFramesPageMajor1115185&quot;,&quot;MenuFramesPageMajor1115186&quot;,&quot;MenuFramesPageMajor1115187&quot;,&quot;MenuFramesPageMajor1115188&quot;,&quot;MenuFramesPageMajor111587&quot;,&quot;MenuFramesPageMajor1115189&quot;,&quot;MenuFramesPageMajor1115190&quot;,&quot;MenuFramesPageMajor1115191&quot;,&quot;MenuFramesPageMajor1115192&quot;,&quot;MenuFramesPageMajor1115193&quot;,&quot;MenuFramesPageMajor111588&quot;,&quot;MenuFramesPageMajor1115194&quot;,&quot;MenuFramesPageMajor1115195&quot;,&quot;MenuFramesPageMajor1115196&quot;,&quot;MenuFramesPageMajor1115197&quot;,&quot;MenuFramesPageMajor1115198&quot;,&quot;MenuFramesPageMajor111589&quot;,&quot;MenuFramesPageMajor1115199&quot;,&quot;MenuFramesPageMajor1115200&quot;,&quot;MenuFramesPageMajor1115201&quot;,&quot;MenuFramesPageMajor1115202&quot;,&quot;MenuFramesPageMajor1115203&quot;,&quot;MenuFramesPageMajor111590&quot;,&quot;MenuFramesPageMajor1115204&quot;,&quot;MenuFramesPageMajor1115205&quot;,&quot;MenuFramesPageMajor1115206&quot;,&quot;MenuFramesPageMajor1115207&quot;,&quot;MenuFramesPageMajor1115208&quot;,&quot;MenuFramesPageMajor111591&quot;,&quot;MenuFramesPageMajor1115209&quot;,&quot;MenuFramesPageMajor1115210&quot;,&quot;MenuFramesPageMajor1115211&quot;,&quot;MenuFramesPageMajor1115212&quot;,&quot;MenuFramesPageMajor1115213&quot;,&quot;MenuFramesPageMajor111592&quot;,&quot;MenuFramesPageMajor1115214&quot;,&quot;MenuFramesPageMajor1115215&quot;,&quot;MenuFramesPageMajor1115216&quot;,&quot;MenuFramesPageMajor1115217&quot;,&quot;MenuFramesPageMajor1115218&quot;,&quot;MenuFramesPageMajor111593&quot;,&quot;MenuFramesPageMajor1115219&quot;,&quot;MenuFramesPageMajor1115220&quot;,&quot;MenuFramesPageMajor1115221&quot;,&quot;MenuFramesPageMajor111594&quot;,&quot;MenuFramesPageMajor111595&quot;,&quot;MenuFramesPageMajor1115280&quot;,&quot;MenuFramesPageMajor1115281&quot;,&quot;MenuFramesPageMajor1115282&quot;,&quot;MenuFramesPageMajor111596&quot;,&quot;MenuFramesPageMajor1115287&quot;,&quot;MenuFramesPageMajor1115288&quot;,&quot;MenuFramesPageMajor1115289&quot;,&quot;MenuFramesPageMajor1115290&quot;,&quot;MenuFramesPageMajor1115291&quot;,&quot;MenuFramesPageMajor111597&quot;,&quot;MenuFramesPageMajor1115296&quot;,&quot;MenuFramesPageMajor1115297&quot;,&quot;MenuFramesPageMajor1115298&quot;,&quot;MenuFramesPageMajor1115299&quot;,&quot;MenuFramesPageMajor1115300&quot;,&quot;MenuFramesPageMajor111598&quot;,&quot;MenuFramesPageMajor1115318&quot;,&quot;MenuFramesPageMajor1115319&quot;,&quot;MenuFramesPageMajor1115320&quot;,&quot;MenuFramesPageMajor1115321&quot;,&quot;MenuFramesPageMajor1115322&quot;,&quot;MenuFramesPageMajor1115323&quot;,&quot;MenuFramesPageMajor111599&quot;,&quot;MenuFramesPageMajor1115324&quot;,&quot;MenuFramesPageMajor1115325&quot;,&quot;MenuFramesPageMajor1115326&quot;,&quot;MenuFramesPageMajor1115327&quot;,&quot;MenuFramesPageMajor1115328&quot;,&quot;MenuFramesPageMajor1115100&quot;,&quot;MenuFramesPageMajor1115333&quot;,&quot;MenuFramesPageMajor1115334&quot;,&quot;MenuFramesPageMajor1115335&quot;,&quot;MenuFramesPageMajor1115336&quot;,&quot;MenuFramesPageMajor1115337&quot;,&quot;MenuFramesPageMajor1115349&quot;,&quot;MenuFramesPageMajor1115350&quot;,&quot;MenuFramesPageMajor1115370&quot;,&quot;MenuFramesPageMajor1115373&quot;,&quot;MenuFramesPageMajor1115375&quot;,&quot;MenuFramesPageMajor1115374&quot;,&quot;MenuFramesPageMajor1115382&quot;,&quot;MenuFramesPageMajor1115383&quot;,&quot;MenuFramesPageMajor1115384&quot;,&quot;MenuFramesPageMajor1115393&quot;,&quot;MenuFramesPageMajor1115385&quot;,&quot;MenuFramesPageMajor1115394&quot;,&quot;MenuFramesPageMajor1115404&quot;,&quot;MenuFramesPageMajor1115395&quot;,&quot;MenuFramesPageMajor1115410&quot;,&quot;MenuFramesPageMajor1115411&quot;,&quot;MenuFramesPageMajor1115419&quot;,&quot;MenuFramesPageMajor1115396&quot;,&quot;MenuFramesPageMajor1115417&quot;,&quot;MenuFramesPageMajor1115420&quot;,&quot;MenuFramesPageMajor1115432&quot;,&quot;MenuFramesPageMajor1115421&quot;,&quot;MenuFramesPageMajor1115433&quot;,&quot;MenuFramesPageMajor1115434&quot;,&quot;MenuFramesPageMajor1115452&quot;,&quot;MenuFramesPageMajor1115422&quot;,&quot;MenuFramesPageMajor1115451&quot;,&quot;MenuFramesPageMajor1115453&quot;,&quot;MenuFramesPageMajor1115454&quot;,&quot;MenuFramesPageMajor1115467&quot;,&quot;MenuFramesPageMajor1115455&quot;,&quot;MenuFramesPageMajor1115474&quot;,&quot;MenuFramesPageMajor1115475&quot;,&quot;MenuFramesPageMajor1115487&quot;,&quot;MenuFramesPageMajor1115476&quot;,&quot;MenuFramesPageMajor1115488&quot;,&quot;MenuFramesPageMajor1115503&quot;,&quot;MenuFramesPageMajor1115489&quot;,&quot;MenuFramesPageMajor1115518&quot;,&quot;MenuFramesPageMajor1115490&quot;,&quot;MenuFramesPageMajor111535&quot;,&quot;MenuFramesPageMajor1115101&quot;,&quot;MenuFramesPageMajor1115222&quot;,&quot;MenuFramesPageMajor1115223&quot;,&quot;MenuFramesPageMajor1115102&quot;,&quot;MenuFramesPageMajor1115224&quot;,&quot;MenuFramesPageMajor1115225&quot;,&quot;MenuFramesPageMajor1115226&quot;,&quot;MenuFramesPageMajor1115227&quot;,&quot;MenuFramesPageMajor1115103&quot;,&quot;MenuFramesPageMajor1115228&quot;,&quot;MenuFramesPageMajor1115229&quot;,&quot;MenuFramesPageMajor1115230&quot;,&quot;MenuFramesPageMajor1115104&quot;,&quot;MenuFramesPageMajor1115231&quot;,&quot;MenuFramesPageMajor1115232&quot;,&quot;MenuFramesPageMajor1115233&quot;,&quot;MenuFramesPageMajor1115234&quot;,&quot;MenuFramesPageMajor1115235&quot;,&quot;MenuFramesPageMajor1115105&quot;,&quot;MenuFramesPageMajor1115236&quot;,&quot;MenuFramesPageMajor1115237&quot;,&quot;MenuFramesPageMajor1115238&quot;,&quot;MenuFramesPageMajor1115239&quot;,&quot;MenuFramesPageMajor1115106&quot;,&quot;MenuFramesPageMajor1115240&quot;,&quot;MenuFramesPageMajor1115241&quot;,&quot;MenuFramesPageMajor1115242&quot;,&quot;MenuFramesPageMajor1115243&quot;,&quot;MenuFramesPageMajor1115107&quot;,&quot;MenuFramesPageMajor1115244&quot;,&quot;MenuFramesPageMajor1115245&quot;,&quot;MenuFramesPageMajor1115246&quot;,&quot;MenuFramesPageMajor1115247&quot;,&quot;MenuFramesPageMajor1115108&quot;,&quot;MenuFramesPageMajor1115248&quot;,&quot;MenuFramesPageMajor1115249&quot;,&quot;MenuFramesPageMajor1115250&quot;,&quot;MenuFramesPageMajor1115251&quot;,&quot;MenuFramesPageMajor1115109&quot;,&quot;MenuFramesPageMajor1115252&quot;,&quot;MenuFramesPageMajor1115253&quot;,&quot;MenuFramesPageMajor1115254&quot;,&quot;MenuFramesPageMajor1115255&quot;,&quot;MenuFramesPageMajor1115110&quot;,&quot;MenuFramesPageMajor1115256&quot;,&quot;MenuFramesPageMajor1115257&quot;,&quot;MenuFramesPageMajor1115258&quot;,&quot;MenuFramesPageMajor1115259&quot;,&quot;MenuFramesPageMajor1115111&quot;,&quot;MenuFramesPageMajor1115260&quot;,&quot;MenuFramesPageMajor1115261&quot;,&quot;MenuFramesPageMajor1115262&quot;,&quot;MenuFramesPageMajor1115263&quot;,&quot;MenuFramesPageMajor1115112&quot;,&quot;MenuFramesPageMajor1115264&quot;,&quot;MenuFramesPageMajor1115265&quot;,&quot;MenuFramesPageMajor1115266&quot;,&quot;MenuFramesPageMajor1115267&quot;,&quot;MenuFramesPageMajor1115113&quot;,&quot;MenuFramesPageMajor1115268&quot;,&quot;MenuFramesPageMajor1115269&quot;,&quot;MenuFramesPageMajor1115270&quot;,&quot;MenuFramesPageMajor1115271&quot;,&quot;MenuFramesPageMajor1115114&quot;,&quot;MenuFramesPageMajor1115272&quot;,&quot;MenuFramesPageMajor1115273&quot;,&quot;MenuFramesPageMajor1115274&quot;,&quot;MenuFramesPageMajor1115275&quot;,&quot;MenuFramesPageMajor1115115&quot;,&quot;MenuFramesPageMajor1115276&quot;,&quot;MenuFramesPageMajor1115277&quot;,&quot;MenuFramesPageMajor1115278&quot;,&quot;MenuFramesPageMajor1115279&quot;,&quot;MenuFramesPageMajor1115116&quot;,&quot;MenuFramesPageMajor1115283&quot;,&quot;MenuFramesPageMajor1115284&quot;,&quot;MenuFramesPageMajor1115285&quot;,&quot;MenuFramesPageMajor1115286&quot;,&quot;MenuFramesPageMajor1115117&quot;,&quot;MenuFramesPageMajor1115292&quot;,&quot;MenuFramesPageMajor1115293&quot;,&quot;MenuFramesPageMajor1115294&quot;,&quot;MenuFramesPageMajor1115295&quot;,&quot;MenuFramesPageMajor1115118&quot;,&quot;MenuFramesPageMajor1115301&quot;,&quot;MenuFramesPageMajor1115302&quot;,&quot;MenuFramesPageMajor1115303&quot;,&quot;MenuFramesPageMajor1115304&quot;,&quot;MenuFramesPageMajor1115119&quot;,&quot;MenuFramesPageMajor1115314&quot;,&quot;MenuFramesPageMajor1115315&quot;,&quot;MenuFramesPageMajor1115316&quot;,&quot;MenuFramesPageMajor1115317&quot;,&quot;MenuFramesPageMajor1115120&quot;,&quot;MenuFramesPageMajor1115329&quot;,&quot;MenuFramesPageMajor1115330&quot;,&quot;MenuFramesPageMajor1115331&quot;,&quot;MenuFramesPageMajor1115332&quot;,&quot;MenuFramesPageMajor1115121&quot;,&quot;MenuFramesPageMajor1115338&quot;,&quot;MenuFramesPageMajor1115339&quot;,&quot;MenuFramesPageMajor1115340&quot;,&quot;MenuFramesPageMajor1115341&quot;,&quot;MenuFramesPageMajor1115356&quot;,&quot;MenuFramesPageMajor1115357&quot;,&quot;MenuFramesPageMajor1115358&quot;,&quot;MenuFramesPageMajor1115359&quot;,&quot;MenuFramesPageMajor1115360&quot;,&quot;MenuFramesPageMajor1115377&quot;,&quot;MenuFramesPageMajor1115378&quot;,&quot;MenuFramesPageMajor1115379&quot;,&quot;MenuFramesPageMajor1115380&quot;,&quot;MenuFramesPageMajor1115381&quot;,&quot;MenuFramesPageMajor1115397&quot;,&quot;MenuFramesPageMajor1115398&quot;,&quot;MenuFramesPageMajor1115399&quot;,&quot;MenuFramesPageMajor1115400&quot;,&quot;MenuFramesPageMajor1115401&quot;,&quot;MenuFramesPageMajor1115423&quot;,&quot;MenuFramesPageMajor1115424&quot;,&quot;MenuFramesPageMajor1115425&quot;,&quot;MenuFramesPageMajor1115426&quot;,&quot;MenuFramesPageMajor1115427&quot;,&quot;MenuFramesPageMajor1115456&quot;,&quot;MenuFramesPageMajor1115457&quot;,&quot;MenuFramesPageMajor1115458&quot;,&quot;MenuFramesPageMajor1115459&quot;,&quot;MenuFramesPageMajor1115460&quot;,&quot;MenuFramesPageMajor1115468&quot;,&quot;MenuFramesPageMajor1115470&quot;,&quot;MenuFramesPageMajor1115471&quot;,&quot;MenuFramesPageMajor1115480&quot;,&quot;MenuFramesPageMajor1115472&quot;,&quot;MenuFramesPageMajor1115473&quot;,&quot;MenuFramesPageMajor1115482&quot;,&quot;MenuFramesPageMajor1115483&quot;,&quot;MenuFramesPageMajor1115484&quot;,&quot;MenuFramesPageMajor1115485&quot;,&quot;MenuFramesPageMajor1115486&quot;,&quot;MenuFramesPageMajor111536&quot;,&quot;MenuFramesPageMajor1115507&quot;,&quot;MenuFramesPageMajor111566&quot;,&quot;MenuFramesPageMajor1115305&quot;,&quot;MenuFramesPageMajor1115306&quot;,&quot;MenuFramesPageMajor1115307&quot;,&quot;MenuFramesPageMajor1115308&quot;,&quot;MenuFramesPageMajor1115372&quot;,&quot;MenuFramesPageMajor1115376&quot;,&quot;MenuFramesPageMajor1115402&quot;,&quot;MenuFramesPageMajor1115405&quot;,&quot;MenuFramesPageMajor1115428&quot;,&quot;MenuFramesPageMajor1115450&quot;,&quot;MenuFramesPageMajor1115469&quot;,&quot;MenuFramesPageMajor1115492&quot;,&quot;MenuFramesPageMajor111576&quot;], 1)" ng-click="MenuFramesPageMajor111561Icon=!MenuFramesPageMajor111561Icon; switchOpenClose($event, &#039;MenuFramesPageMajor111561&#039;)" class="list-group-item clearfix menu-tree-0"><span class="pull-left">展覧会</span><span class="pull-right"><span class="glyphicon glyphicon-menu-right" ng-class="{'glyphicon-menu-right': !MenuFramesPageMajor111561Icon, 'glyphicon-menu-down': MenuFramesPageMajor111561Icon}"> </span> </span></a><a href="/momas/企画展" id="MenuFramesPageMajor111534" class="list-group-item clearfix menu-tree-1"><span class="pull-left">企画展</span><span class="pull-right"><span class="glyphicon glyphicon-menu-right"> </span> </span></a><a href="/momas/MOMASコレクション" id="MenuFramesPageMajor111535" class="list-group-item clearfix menu-tree-1"><span class="pull-left">MOMASコレクション</span><span class="pull-right"><span class="glyphicon glyphicon-menu-right"> </span> </span></a><a href="/momas/アーティスト・プロジェクト2" id="MenuFramesPageMajor111566" class="list-group-item clearfix menu-tree-1"><span class="pull-left">アーティスト・プロジェクト#2.0</span><span class="pull-right"><span class="glyphicon glyphicon-menu-right"> </span> </span></a><a href="/momas/年間スケジュール" id="MenuFramesPageMajor111536" class="list-group-item clearfix menu-tree-1 active"><span class="pull-left">年間スケジュール</span><span class="pull-right"></span></a><a href="/momas/一般展示室　展覧会情報1" id="MenuFramesPageMajor111576" class="list-group-item clearfix menu-tree-1"><span class="pull-left">一般展示室　展覧会情報</span><span class="pull-right"></span></a><a href="#" id="MenuFramesPageMajor111558" ng-init="MenuFramesPageMajor111558Icon=0; initialize(&#039;MenuFramesPageMajor111558&#039;, [&quot;MenuFramesPageMajor111542&quot;,&quot;MenuFramesPageMajor1115125&quot;,&quot;MenuFramesPageMajor1115126&quot;,&quot;MenuFramesPageMajor1115127&quot;,&quot;MenuFramesPageMajor1115128&quot;,&quot;MenuFramesPageMajor111544&quot;,&quot;MenuFramesPageMajor1115138&quot;,&quot;MenuFramesPageMajor1115139&quot;,&quot;MenuFramesPageMajor1115140&quot;,&quot;MenuFramesPageMajor1115141&quot;,&quot;MenuFramesPageMajor1115142&quot;,&quot;MenuFramesPageMajor1115143&quot;,&quot;MenuFramesPageMajor111545&quot;,&quot;MenuFramesPageMajor111546&quot;,&quot;MenuFramesPageMajor111547&quot;,&quot;MenuFramesPageMajor111567&quot;,&quot;MenuFramesPageMajor1115309&quot;,&quot;MenuFramesPageMajor1115342&quot;,&quot;MenuFramesPageMajor1115343&quot;,&quot;MenuFramesPageMajor1115344&quot;,&quot;MenuFramesPageMajor1115345&quot;,&quot;MenuFramesPageMajor1115313&quot;,&quot;MenuFramesPageMajor1115310&quot;,&quot;MenuFramesPageMajor1115311&quot;,&quot;MenuFramesPageMajor1115312&quot;,&quot;MenuFramesPageMajor1115348&quot;,&quot;MenuFramesPageMajor1115403&quot;,&quot;MenuFramesPageMajor1115414&quot;,&quot;MenuFramesPageMajor1115415&quot;,&quot;MenuFramesPageMajor1115436&quot;,&quot;MenuFramesPageMajor1115466&quot;,&quot;MenuFramesPageMajor1115481&quot;,&quot;MenuFramesPageMajor1115406&quot;,&quot;MenuFramesPageMajor1115418&quot;,&quot;MenuFramesPageMajor1115412&quot;,&quot;MenuFramesPageMajor1115413&quot;,&quot;MenuFramesPageMajor1115416&quot;,&quot;MenuFramesPageMajor1115435&quot;,&quot;MenuFramesPageMajor1115465&quot;,&quot;MenuFramesPageMajor1115478&quot;,&quot;MenuFramesPageMajor1115517&quot;,&quot;MenuFramesPageMajor1115439&quot;,&quot;MenuFramesPageMajor1115479&quot;], 0)" ng-click="MenuFramesPageMajor111558Icon=!MenuFramesPageMajor111558Icon; switchOpenClose($event, &#039;MenuFramesPageMajor111558&#039;)" class="list-group-item clearfix menu-tree-0"><span class="pull-left">知る、学ぶ、体験する</span><span class="pull-right"><span class="glyphicon glyphicon-menu-right" ng-class="{'glyphicon-menu-right': !MenuFramesPageMajor111558Icon, 'glyphicon-menu-down': MenuFramesPageMajor111558Icon}"> </span> </span></a><a href="/momas/MOMASのとびら" id="MenuFramesPageMajor111542" class="list-group-item clearfix menu-tree-1"><span class="pull-left">アート体感ワークショップ「MOMASのとびら」</span><span class="pull-right"><span class="glyphicon glyphicon-menu-right"> </span> </span></a><a href="/momas/museum-lecture" id="MenuFramesPageMajor1115403" class="list-group-item clearfix menu-tree-1"><span class="pull-left">ミュージアム・レクチャー</span><span class="pull-right"><span class="glyphicon glyphicon-menu-right"> </span> </span></a><a href="/momas/museum-theater" id="MenuFramesPageMajor1115413" class="list-group-item clearfix menu-tree-1"><span class="pull-left">ミュージアム・シアター</span><span class="pull-right"><span class="glyphicon glyphicon-menu-right"> </span> </span></a><a href="/momas/art-concierge" id="MenuFramesPageMajor1115439" class="list-group-item clearfix menu-tree-1"><span class="pull-left">一般団体案内</span><span class="pull-right"></span></a><a href="/momas/資料閲覧室" id="MenuFramesPageMajor111547" class="list-group-item clearfix menu-tree-1"><span class="pull-left">資料閲覧室</span><span class="pull-right"></span></a><a href="/momas/収蔵品紹介" id="MenuFramesPageMajor111545" class="list-group-item clearfix menu-tree-1"><span class="pull-left">収蔵品紹介</span><span class="pull-right"></span></a><a href="/momas/今日座れる椅子" id="MenuFramesPageMajor111546" class="list-group-item clearfix menu-tree-1"><span class="pull-left">今日座れる椅子</span><span class="pull-right"></span></a><a href="/momas/supporter-guide" id="MenuFramesPageMajor1115412" class="list-group-item clearfix menu-tree-1"><span class="pull-left">作品ガイド</span><span class="pull-right"></span></a><a href="/momas/support-staff" id="MenuFramesPageMajor1115406" class="list-group-item clearfix menu-tree-1"><span class="pull-left">サポート・スタッフ</span><span class="pull-right"></span></a><a href="/momas/page_family" id="MenuFramesPageMajor1115479" class="list-group-item clearfix menu-tree-1"><span class="pull-left">ファミリー鑑賞会</span><span class="pull-right"></span></a><a href="/momas/学校と美術館" id="MenuFramesPageMajor111543" class="list-group-item clearfix menu-tree-0"><span class="pull-left">学校と美術館</span><span class="pull-right"><span class="glyphicon glyphicon-menu-right"> </span> </span></a><a href="#" id="MenuFramesPageMajor111559" ng-init="MenuFramesPageMajor111559Icon=0; initialize(&#039;MenuFramesPageMajor111559&#039;, [&quot;MenuFramesPageMajor111550&quot;,&quot;MenuFramesPageMajor1115146&quot;,&quot;MenuFramesPageMajor1115147&quot;,&quot;MenuFramesPageMajor1115148&quot;,&quot;MenuFramesPageMajor1115149&quot;,&quot;MenuFramesPageMajor111551&quot;,&quot;MenuFramesPageMajor111552&quot;], 0)" ng-click="MenuFramesPageMajor111559Icon=!MenuFramesPageMajor111559Icon; switchOpenClose($event, &#039;MenuFramesPageMajor111559&#039;)" class="list-group-item clearfix menu-tree-0"><span class="pull-left">もっと楽しもう</span><span class="pull-right"><span class="glyphicon glyphicon-menu-right" ng-class="{'glyphicon-menu-right': !MenuFramesPageMajor111559Icon, 'glyphicon-menu-down': MenuFramesPageMajor111559Icon}"> </span> </span></a><a href="/momas/ファムス" id="MenuFramesPageMajor111550" class="list-group-item clearfix menu-tree-1"><span class="pull-left">ファムス</span><span class="pull-right"></span></a><a href="/momas/ミュージアムショップ" id="MenuFramesPageMajor111551" class="list-group-item clearfix menu-tree-1"><span class="pull-left">ミュージアムショップ</span><span class="pull-right"></span></a><a href="/momas/restaurant" id="MenuFramesPageMajor111552" class="list-group-item clearfix menu-tree-1"><span class="pull-left">レストラン ミュゼ・ビストロやま</span><span class="pull-right"></span></a></div>		</div>
+	</div>
+</nav>
+</nav>
+	</div>
+</section>
+</div></div></header>
+			<div class="row">
+				<div id="container-main" role="main" class="col-md-12">
+<div class="boxes-3">
+	<div id="box-315">
+<section id="frame-1200" class="frame panel-none nc-content-list plugin-announcements">
+	<div class="panel-body block">
+<div id="momas-year-schedule" class="momas-year-schedule"><header class="ys-hero">
+<div class="ys-language-switch"><a lang="en" href="/momas/en/annual-schedule" hreflang="en">English</a></div>
+<p class="ys-hero__kicker">Annual Exhibition Schedule</p>
+<h1>年間スケジュール<span class="ys-hero__year">2026&ndash;27</span></h1>
+<p class="ys-hero__lead">企画展、MOMASコレクション、アーティスト・プロジェクト。<br />（説明文は省略）</p>
+</header>
+<section class="ys-overview">
+<div class="ys-overview__head">
+<h2 id="ys-overview-title">展覧会スケジュール</h2>
+<p class="ys-overview__note">表は横にスクロールしてご覧いただけます。</p>
+</div>
+<div class="ys-timeline-scroll" tabindex="0">
+<div class="ys-timeline">
+<div class="ys-timeline__months"><span class="ys-timeline__month">2月</span><span class="ys-timeline__month">3月</span><span class="ys-timeline__month">4月</span><span class="ys-timeline__month">5月</span> <span class="ys-timeline__month">6月</span><span class="ys-timeline__month">7月</span><span class="ys-timeline__month">8月</span><span class="ys-timeline__month">9月</span> <span class="ys-timeline__month">10月</span><span class="ys-timeline__month">11月</span><span class="ys-timeline__month">12月</span><span class="ys-timeline__month is-new-year">1月</span> <span class="ys-timeline__month">2月</span><span class="ys-timeline__month">3月</span><span class="ys-timeline__month">4月</span><span class="ys-timeline__month">5月</span></div>
+<div class="ys-timeline__row is-single">
+<div class="ys-timeline__label">企画展等</div>
+<div class="ys-timeline__track"><a class="ys-timeline__bar is-special pos-butaiura" href="#ys-butaiura"><span class="ys-timeline__bar-title">コレクションの舞台裏</span><span class="ys-timeline__bar-date">2.7&ndash;5.10</span></a> <a class="ys-timeline__bar is-kenten pos-kenten" href="#ys-kenten"><span class="ys-timeline__bar-title">県展</span><span class="ys-timeline__bar-date">5.28&ndash;6.18</span></a> <a class="ys-timeline__bar is-settai pos-settai" href="#ys-settai"><span class="ys-timeline__bar-title">小村雪岱</span><span class="ys-timeline__bar-date">7.11&ndash;9.23</span></a> <a class="ys-timeline__bar is-uchima pos-uchima" href="#ys-uchima"><span class="ys-timeline__bar-title">内間安瑆・俊子</span><span class="ys-timeline__bar-date">10.10&ndash;1.17</span></a> <a class="ys-timeline__bar is-isozaki pos-isozaki" href="#ys-isozaki"><span class="ys-timeline__bar-title">磯崎新の版画</span><span class="ys-timeline__bar-date">2.6&ndash;5.9</span></a></div>
+</div>
+<div class="ys-timeline__row is-single">
+<div class="ys-timeline__label">MOMAS<br />コレクション</div>
+<div class="ys-timeline__track"><a class="ys-timeline__bar is-collection pos-col1" href="#ys-col1"><span class="ys-timeline__bar-date">6.6&ndash;8.30</span></a> <a class="ys-timeline__bar is-collection pos-col2" href="#ys-col2"><span class="ys-timeline__bar-date">9.5&ndash;11.29</span></a> <a class="ys-timeline__bar is-collection pos-col3" href="#ys-col3"><span class="ys-timeline__bar-date">12.5&ndash;2.28</span></a> <a class="ys-timeline__bar is-collection pos-col4" href="#ys-col4"><span class="ys-timeline__bar-date">3.6&ndash;5.30</span></a></div>
+</div>
+<div class="ys-timeline__row is-single">
+<div class="ys-timeline__label">アーティスト・<br />プロジェクト</div>
+<div class="ys-timeline__track"><a class="ys-timeline__bar is-ap pos-ap1" href="#ys-ap209"><span class="ys-timeline__bar-title">江頭誠</span><span class="ys-timeline__bar-date">2.7&ndash;5.10</span></a> <a class="ys-timeline__bar is-ap pos-ap2" href="#ys-ap210"><span class="ys-timeline__bar-title">辻梨絵子</span><span class="ys-timeline__bar-date">2.6&ndash;5.9</span></a></div>
+</div>
+</div>
+</div>
+</section>
+<section id="ys-special" class="ys-section">
+<div class="ys-section__head">
+<h2 id="ys-special-title">企画展等</h2>
+<span class="ys-section__en">Special Exhibitions</span></div>
+<div class="ys-special-list">
+<article id="ys-butaiura" class="ys-exhibition-card is-backstage">
+<div class="ys-date-block"><span class="ys-date-block__year">2026</span>
+<div class="ys-date-block__range"><span class="ys-date-block__md">2.7</span><span class="ys-date-block__arrow">&rarr;</span><span class="ys-date-block__md">5.10</span></div>
+<span class="ys-date-block__weekday">土曜日－日曜日</span>
+<p class="ys-date-block__fee">一般 1,000円（800円）<br />大高生 800円（640円）</p>
+</div>
+<div class="ys-exhibition-card__body"><span class="ys-exhibition-card__category">企画展</span>
+<h3><a href="https://pref.spec.ed.jp/momas/2026butaiura">コレクションの舞台裏</a></h3>
+<p class="ys-exhibition-card__tagline">光をあてる、掘りおこす。収蔵品をめぐる7つの試み</p>
+<p class="ys-exhibition-card__text">（説明文は省略）</p>
+<a class="ys-card-link" href="https://pref.spec.ed.jp/momas/2026butaiura">展覧会ページ</a></div>
+</article>
+<article id="ys-kenten" class="ys-exhibition-card is-kenten">
+<div class="ys-date-block"><span class="ys-date-block__year">2026</span>
+<div class="ys-date-block__range"><span class="ys-date-block__md">5.28</span><span class="ys-date-block__arrow">&rarr;</span><span class="ys-date-block__md">6.18</span></div>
+<span class="ys-date-block__weekday">木曜日－木曜日</span>
+<p class="ys-date-block__fee">無料</p>
+</div>
+<div class="ys-exhibition-card__body"><span class="ys-exhibition-card__category">公募展</span>
+<h3><a href="https://www.pref.saitama.lg.jp/f2215/geibunsai/kenten.html" target="_blank" rel="noopener noreferrer">第74回埼玉県美術展覧会（県展）</a></h3>
+<p class="ys-exhibition-card__tagline">県内最大の公募美術展</p>
+<p class="ys-exhibition-card__text">（説明文は省略）</p>
+<p class="ys-exhibition-card__text">部門｜日本画、洋画、彫刻、工芸、書、写真<br /> 問合せ先｜埼玉県教育局生涯学習推進課　電話｜048-830-6925 <br /> ※県展開催中はMOMASコレクション観覧料が半額になります。</p>
+<a class="ys-card-link" href="https://www.pref.saitama.lg.jp/f2215/geibunsai/kenten.html" target="_blank" rel="noopener noreferrer">県展のページ</a></div>
+</article>
+<article id="ys-settai" class="ys-exhibition-card is-settai">
+<div class="ys-date-block"><span class="ys-date-block__year">2026</span>
+<div class="ys-date-block__range"><span class="ys-date-block__md">7.11</span><span class="ys-date-block__arrow">&rarr;</span><span class="ys-date-block__md">9.23</span></div>
+<span class="ys-date-block__weekday">土曜日－水曜日・祝日</span>
+<p class="ys-date-block__fee">一般 1,400円（1,120円）<br />大高生 1,120円（900円）</p>
+</div>
+<div class="ys-exhibition-card__body"><span class="ys-exhibition-card__category">企画展</span>
+<h3><a href="https://pref.spec.ed.jp/momas/2026settai">密やかな美 小村雪岱のすべて</a></h3>
+<p class="ys-exhibition-card__tagline">雪岱の全貌に迫る大規模展</p>
+<p class="ys-exhibition-card__text">（説明文は省略）</p>
+<a class="ys-card-link" href="https://pref.spec.ed.jp/momas/2026settai">展覧会ページ</a></div>
+</article>
+<article id="ys-uchima" class="ys-exhibition-card is-uchima">
+<div class="ys-date-block"><span class="ys-date-block__year">2026&ndash;27</span>
+<div class="ys-date-block__range"><span class="ys-date-block__md">10.10</span><span class="ys-date-block__arrow">&rarr;</span><span class="ys-date-block__md">1.17</span></div>
+<span class="ys-date-block__weekday">土曜日－日曜日</span>
+<p class="ys-date-block__fee">一般 1,400円（1,120円）<br />大高生 1,120円（900円）</p>
+</div>
+<div class="ys-exhibition-card__body"><span class="ys-exhibition-card__category">企画展</span>
+<h3><a href="https://pref.spec.ed.jp/momas/2026uchima">内間安瑆・俊子展 色を織り、記憶を紡ぐ</a></h3>
+<p class="ys-exhibition-card__tagline">東京とニューヨークをつないだ夫婦の軌跡</p>
+<p class="ys-exhibition-card__text">（説明文は省略）</p>
+<a class="ys-card-link" href="https://pref.spec.ed.jp/momas/2026uchima">展覧会ページ</a></div>
+</article>
+<article id="ys-isozaki" class="ys-exhibition-card is-isozaki">
+<div class="ys-date-block"><span class="ys-date-block__year">2027</span>
+<div class="ys-date-block__range"><span class="ys-date-block__md">2.6</span><span class="ys-date-block__arrow">&rarr;</span><span class="ys-date-block__md">5.9</span></div>
+<span class="ys-date-block__weekday">土曜日－日曜日</span>
+<p class="ys-date-block__fee">一般 1,400円（1,120円）<br />大高生 1,120円（900円）</p>
+</div>
+<div class="ys-exhibition-card__body"><span class="ys-exhibition-card__category">企画展</span>
+<h3><a href="https://pref.spec.ed.jp/momas/2027isozaki">磯崎新の版画</a></h3>
+<p class="ys-exhibition-card__tagline">建築家が版画をつくること</p>
+<p class="ys-exhibition-card__text">（説明文は省略）</p>
+<a class="ys-card-link" href="https://pref.spec.ed.jp/momas/2027isozaki">展覧会ページ</a></div>
+</article>
+</div>
+</section>
+<section id="ys-collection" class="ys-section">
+<div class="ys-section__head">
+<h2 id="ys-collection-title">MOMASコレクション</h2>
+<span class="ys-section__en">MOMAS Collection</span></div>
+<div class="ys-collection-grid">
+<article id="ys-col1" class="ys-collection-card">
+<h3 class="ys-collection-card__period"><a href="https://pref.spec.ed.jp/momas/2026momas01">2026年6月6日（土）－8月30日（日）</a></h3>
+<div class="ys-collection-program">
+<h3>セレクション</h3>
+<p>デルヴォーほか、MOMASコレクションの名品を紹介します。</p>
+</div>
+<div class="ys-collection-program">
+<h3>小村雪岱と谷崎潤一郎</h3>
+<p>企画展「密やかな美　小村雪岱のすべて」に関連した小特集です。</p>
+</div>
+<div class="ys-collection-program">
+<h3>現代のユーモア v2.0</h3>
+<p>（説明文は省略）</p>
+</div>
+</article>
+<article id="ys-col2" class="ys-collection-card">
+<h3 class="ys-collection-card__period"><a href="https://pref.spec.ed.jp/momas/2026momas02">2026年9月5日（土）－11月29日（日）</a></h3>
+<div class="ys-collection-program">
+<h3>セレクション</h3>
+<p>シャガールほか、MOMASコレクションの名品を紹介します。</p>
+</div>
+<div class="ys-collection-program">
+<h3>特集 堀浩哉：ゼロからの実践</h3>
+<p>（説明文は省略）</p>
+</div>
+</article>
+<article id="ys-col3" class="ys-collection-card">
+<h3 class="ys-collection-card__period"><a href="https://pref.spec.ed.jp/momas/2026momas03">2026年12月5日（土）－2027年2月28日（日）</a></h3>
+<div class="ys-collection-program">
+<h3>モネ没後100年によせて－光を描く</h3>
+<p>（説明文は省略）</p>
+</div>
+<div class="ys-collection-program">
+<h3>雪月風花を愛でる ―大熊家コレクションから</h3>
+<p>近代日本画のコレクションから、四季折々の自然美を描いた作品を中心にご紹介します。</p>
+</div>
+</article>
+<article id="ys-col4" class="ys-collection-card">
+<h3 class="ys-collection-card__period"><a href="https://pref.spec.ed.jp/momas/2026momas04">2027年3月6日（土）－5月30日（日）</a></h3>
+<div class="ys-collection-program">
+<h3>セレクション</h3>
+<p>ルオーほか、MOMASコレクションの名品を紹介します。</p>
+</div>
+<div class="ys-collection-program">
+<h3>木のかたち</h3>
+<p>（説明文は省略）</p>
+</div>
+<div class="ys-collection-program">
+<h3>さいきんのたまもの</h3>
+<p>近年新たに美術館のコレクションに仲間入りした作品をご紹介します。</p>
+</div>
+</article>
+</div>
+<div class="ys-related-box">
+<h3>MOMASコレクション関連事業</h3>
+<div class="ys-related-grid">
+<div class="ys-related-item">
+<h4>作品ガイド</h4>
+<p>展示作品について、14:00から美術館サポーター（ガイド・ボランティア）がご案内します。</p>
+<p>実施日は<a href="https://pref.spec.ed.jp/momas/calendar">カレンダー</a>をご確認ください。</p>
+</div>
+<div class="ys-related-item">
+<h4>コレクション・トーク</h4>
+<p>年に10回程度、展示中の作品について学芸員が解説します。</p>
+<p>詳細は各展覧会のページをご確認ください。</p>
+</div>
+</div>
+</div>
+</section>
+<section id="ys-artist-project" class="ys-section">
+<div class="ys-section__head">
+<h2 id="ys-ap-title">アーティスト・プロジェクト</h2>
+<span class="ys-section__en">Artist Project</span></div>
+<div class="ys-ap-grid">
+<article id="ys-ap209" class="ys-ap-card"><span class="ys-ap-card__number">ARTIST PROJECT #2.09</span>
+<h3><a href="https://pref.spec.ed.jp/momas/artist-project209">江頭誠 夢見る薔薇 ～Dreaming Rose～</a></h3>
+<p class="ys-ap-card__date">2026年2月7日（土）－5月10日（日）｜無料</p>
+<p class="ys-ap-card__text">（説明文は省略）</p>
+<a class="ys-card-link" href="https://pref.spec.ed.jp/momas/artist-project209">展覧会ページ</a></article>
+<article id="ys-ap210" class="ys-ap-card"><span class="ys-ap-card__number">ARTIST PROJECT #2.10</span>
+<h3><a href="https://pref.spec.ed.jp/momas/artist-project210">辻梨絵子</a></h3>
+<p class="ys-ap-card__date">2027年2月6日（土）－5月9日（日）｜無料</p>
+<p class="ys-ap-card__text">（説明文は省略）</p>
+<a class="ys-card-link" href="https://pref.spec.ed.jp/momas/artist-project210">展覧会ページ</a></article>
+</div>
+</section>
+<p class="ys-page-note">各展覧会の詳細は、展覧会名または「展覧会ページ」のリンクからご確認ください。</p>
+</div>	</div>
+</section>
+</div></div></div>
+							</div>
+<footer id="container-footer" role="contentinfo">
+<div class="boxes-5">
+	<div id="box-45">
+<section class="frame panel-none nc-content-list plugin-announcements">
+	<div class="panel-body block">
+<div class="momas_footer">
+<div class="momas_footer_inner">
+<div class="momas_footer_cols">
+<div class="momas_footer_logo_col"><a title="埼玉県立近代美術館トップページへのリンク" href="https://pref.spec.ed.jp/momas/">  </a></div>
+<div class="momas_footer_col">
+<div class="momas_footer_title">埼玉県立近代美術館</div>
+〒330-0061<br /> 埼玉県さいたま市浦和区常盤9-30-1<br /> TEL：048-824-0111<br /> FAX：048-824-0119<br /> MAIL：p240111@pref.saitama.lg.jp</div>
+<div class="momas_footer_col momas_footer_col--guide">
+<div class="momas_footer_title">利用案内</div>
+<a href="https://pref.spec.ed.jp/momas/%E5%88%A9%E7%94%A8%E6%A1%88%E5%86%85---%E4%BA%A4%E9%80%9A%E6%A1%88%E5%86%85"> 利用案内 / 交通案内 </a> <br /> <a class="momas_footer_park_link" href="https://pref.spec.ed.jp/momas/%E5%8C%97%E6%B5%A6%E5%92%8C%E5%85%AC%E5%9C%92">佐伯工務店アートパーク<br />（北浦和公園）</a> <br /> <a href="https://pref.spec.ed.jp/momas/%E3%83%95%E3%83%AD%E3%82%A2%E3%82%AC%E3%82%A4%E3%83%89"> フロアガイド </a> <br /> <a href="https://pref.spec.ed.jp/momas/%E4%B8%80%E8%88%AC%E5%B1%95%E7%A4%BA%E5%AE%A4---%E8%AC%9B%E5%A0%82-1"> 一般展示室 / 講堂 </a></div>
+<div class="momas_footer_col">
+<div class="momas_footer_title">展覧会・イベント</div>
+<a href="https://pref.spec.ed.jp/momas/%E4%BC%81%E7%94%BB%E5%B1%95"> 企画展 </a> <br /> <a href="https://pref.spec.ed.jp/momas/MOMAS%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3"> MOMASコレクション </a> <br /> <a href="https://pref.spec.ed.jp/momas/%E5%B9%B4%E9%96%93%E3%82%B9%E3%82%B1%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB"> 年間スケジュール </a> <br /> <a href="https://pref.spec.ed.jp/momas/MOMAS%E3%81%AE%E3%81%A8%E3%81%B3%E3%82%89"> MOMASのとびら </a></div>
+<div class="momas_footer_col">
+<div class="momas_footer_title">SNS</div>
+<div class="momas_footer_sns"><a href="https://www.instagram.com/momas_museum_art_saitama/" target="_blank" rel="noopener noreferrer">  </a> <a href="https://X.com/momas_kouhou" target="_blank" rel="noopener noreferrer">  </a> <a href="https://www.facebook.com/momaspr" target="_blank" rel="noopener noreferrer">  </a> <a href="https://www.youtube.com/user/momasjp" target="_blank" rel="noopener noreferrer">  </a></div>
+</div>
+</div>
+<nav class="momas_footer_utility">
+<ul>
+<li><a href="https://pref.spec.ed.jp/momas/%E3%83%AA%E3%83%B3%E3%82%AF"> リンク </a></li>
+<li><a href="https://pref.spec.ed.jp/momas/%E3%82%B5%E3%82%A4%E3%83%88%E3%83%9E%E3%83%83%E3%83%97"> サイトマップ </a></li>
+<li><a href="https://pref.spec.ed.jp/momas/accessibility"> ウェブアクセシビリティ </a></li>
+</ul>
+</nav>
+<div class="momas_footer_bottom">
+<div>&copy; The Museum of Modern Art, Saitama</div>
+<div><a class="momas_footer_login" href="https://pref.spec.ed.jp/momas/auth/login"> 管理用ログイン </a></div>
+</div>
+</div>
+</div>	</div>
+</section>
+</div></div></footer>
+		</main>
+		<footer id="nc-system-footer" role="contentinfo">
+	<div class="box-footer">
+		<div class="copyright">Powered by NetCommons</div>
+	</div>
+</footer>
+			</body>
+</html>

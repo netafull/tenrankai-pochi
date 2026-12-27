@@ -1,0 +1,1026 @@
+<!DOCTYPE html>
+<html lang="ja" ng-app="NetCommonsApp">
+	<head>
+		<title>企画展 - 埼玉県立近代美術館 The Museum of Modern Art, Saitama</title>
+	</head>
+	<body class=" body-nologgedin" ng-controller="NetCommons.base">
+<header id="nc-system-header" class="nc-system-header-nologgedin">
+	<nav class="navbar navbar-inverse navbar-fixed-top" role="navigation">
+		<div class="container clearfix text-nowrap">
+			<div class="navbar-header">
+				<button type="button" class="navbar-toggle">
+					<span class="sr-only">Toggle navigation</span>
+					<span class="icon-bar"></span>
+					<span class="icon-bar"></span>
+					<span class="icon-bar"></span>
+				</button>
+				<a href="/momas/" class="navbar-brand">埼玉県立近代美術館 The Museum of Modern Art, Saitama</a>			</div>
+			<div id="nc-system-header-navbar" class="navbar-collapse collapse">
+				<ul class="nav navbar-nav navbar-right">
+																	<li>
+							<a href="/momas/auth/login">ログイン</a>						</li>
+				</ul>
+			</div>
+		</div>
+	</nav>
+</header>
+<div id="loading" class="nc-loading" ng-show="sending" ng-cloak>
+	</div>
+		<main id="nc-container" class="container" ng-init="hashChange()">
+<header id="container-header">
+<div class="boxes-1">
+	<div id="box-17">
+<section class="frame panel-none nc-content-list plugin-announcements">
+	<div class="panel-body block">
+<div class="header_full">
+<div class="header_inner">
+<table class="pc">
+<tbody>
+<tr>
+<td><a href="https://pref.spec.ed.jp/momas/">  </a></td>
+<td>
+<div class="header_top_right"><a class="headerlink" title="利用案内 / 交通案内ページへのリンク" href="https://pref.spec.ed.jp/momas/%E5%88%A9%E7%94%A8%E6%A1%88%E5%86%85---%E4%BA%A4%E9%80%9A%E6%A1%88%E5%86%85">利用案内 / 交通案内</a> <a class="headerlink" title="リンク集ページへのリンク" href="https://pref.spec.ed.jp/momas/%E3%83%AA%E3%83%B3%E3%82%AF">リンク</a> <a class="headerlink" title="サイトマップページへのリンク" href="https://pref.spec.ed.jp/momas/%E3%82%B5%E3%82%A4%E3%83%88%E3%83%9E%E3%83%83%E3%83%97">サイトマップ</a> <a class="headerlink" lang="en" href="https://pref.spec.ed.jp/momas/English">Other Languages</a>
+<table class="header_sns">
+<tbody>
+<tr>
+<td><a title="Instagramへのリンク" href="https://www.instagram.com/momas_museum_art_saitama/" target="_blank" rel="noopener noreferrer">  </a></td>
+<td><a title="Xへのリンク" href="https://X.com/momas_kouhou" target="_blank" rel="noopener noreferrer">  </a></td>
+<td><a title="Facebookへのリンク" href="https://www.facebook.com/momaspr" target="_blank" rel="noopener noreferrer">  </a></td>
+<td><a title="YouTubeへのリンク" href="https://www.youtube.com/user/momasjp" target="_blank" rel="noopener noreferrer">  </a></td>
+</tr>
+</tbody>
+</table>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+<div class="sp_header_bar"><a class="sp_logo_link" href="https://pref.spec.ed.jp/momas/">  </a> <button class="sp_menu_btn" type="button"><span class="momas_menu_label">メニュー</span></button></div>
+<div class="sp_direct_nav"><a href="https://pref.spec.ed.jp/momas/%E5%B1%95%E8%A6%A7%E4%BC%9A">展覧会</a> <a href="https://pref.spec.ed.jp/momas/%E5%88%A9%E7%94%A8%E6%A1%88%E5%86%85---%E4%BA%A4%E9%80%9A%E6%A1%88%E5%86%85">利用案内・アクセス</a> <a href="https://pref.spec.ed.jp/momas/MOMAS%E3%81%AE%E3%81%A8%E3%81%B3%E3%82%89">MOMASのとびら</a> <a href="https://pref.spec.ed.jp/momas/#momas_sns_area">公式SNS</a></div>
+</div>
+</div>	</div>
+</section>
+<section class="frame panel-none nc-content-list plugin-menus">
+	<div class="panel-body block">
+<nav ng-controller="MenusController">
+<nav class="menu-header navbar-default">
+	<div class="clearfix">
+		<button type="button" class="btn btn-default visible-xs-block pull-right navbar-toggle"
+			 aria-expanded="false">
+			<span class="icon-bar"></span>
+			<span class="icon-bar"></span>
+			<span class="icon-bar"></span>
+		</button>
+	</div>
+	<div id="menus-1115" class="collapse navbar-collapse">
+		<div class="hidden-xs">
+			<ul class="list-group nav nav-tabs nav-justified menu-header-tabs" role="tablist">
+				<li role="presentation" class="dropdown"><a href="#" id="MenuFramesPageHeader111556" title="お知らせ" class="clearfix dropdown-toggle" href="" role="button" aria-haspopup="true" aria-expanded="false"><span>お知らせ</span> <span class="caret"></span></a><ul class="dropdown-menu"><li class="dropdown-header">お知らせ</li><li role="separator" class="divider"></li></li><li><a href="/momas/ニュース" id="MenuFramesPageHeader111530" class="clearfix menu-tree-0"><span class="pull-left">ニュース</span><span class="pull-right"></span></a></li><li><a href="/momas/zocalo" id="MenuFramesPageHeader111531" class="clearfix menu-tree-0"><span class="pull-left">美術館ニュース「ソカロ」</span><span class="pull-right"><span class="glyphicon glyphicon-menu-right"> </span> </span></a></li><li><a href="/momas/calendar" id="MenuFramesPageHeader1115502" class="clearfix menu-tree-0"><span class="pull-left">カレンダー</span><span class="pull-right"></span></a></li><li><a href="/momas/プレスリリース" id="MenuFramesPageHeader111562" class="clearfix menu-tree-0"><span class="pull-left">プレスリリース</span><span class="pull-right"></span></a></li><li><a href="/momas/スタッフ募集" id="MenuFramesPageHeader111564" class="clearfix menu-tree-0"><span class="pull-left">スタッフ募集</span><span class="pull-right"></span></a></li><li><a href="/momas/サイトマップ" id="MenuFramesPageHeader111554" class="clearfix menu-tree-0"><span class="pull-left">サイトマップ</span><span class="pull-right"></span></a></li><li><a href="/momas/English" id="MenuFramesPageHeader111555" class="clearfix menu-tree-0"><span class="pull-left">Other Languages</span><span class="pull-right"></span></a></li></ul></li><li role="presentation" class="dropdown"><a href="#" id="MenuFramesPageHeader111533" title="利用案内" class="clearfix dropdown-toggle" href="" role="button" aria-haspopup="true" aria-expanded="false"><span>利用案内</span> <span class="caret"></span></a><ul class="dropdown-menu"><li class="dropdown-header">利用案内</li><li role="separator" class="divider"></li></li><li><a href="/momas/利用案内---交通案内" id="MenuFramesPageHeader111571" class="clearfix menu-tree-0"><span class="pull-left">利用案内 / 交通案内</span><span class="pull-right"></span></a></li><li><a href="/momas/美術館概要" id="MenuFramesPageHeader111573" class="clearfix menu-tree-0"><span class="pull-left">美術館概要</span><span class="pull-right"></span></a></li><li><a href="/momas/フロアガイド" id="MenuFramesPageHeader111572" class="clearfix menu-tree-0"><span class="pull-left">フロアガイド</span><span class="pull-right"></span></a></li><li><a href="/momas/tokubetsuriyou" id="MenuFramesPageHeader1115440" class="clearfix menu-tree-0"><span class="pull-left">特別利用</span><span class="pull-right"></span></a></li><li><a href="/momas/一般展示室---講堂-1" id="MenuFramesPageHeader111574" class="clearfix menu-tree-0"><span class="pull-left">一般展示室 / 講堂</span><span class="pull-right"><span class="glyphicon glyphicon-menu-right"> </span> </span></a></li><li><a href="/momas/北浦和公園" id="MenuFramesPageHeader111548" class="clearfix menu-tree-0"><span class="pull-left">佐伯工務店アートパーク（北浦和公園）</span><span class="pull-right"><span class="glyphicon glyphicon-menu-right"> </span> </span></a></li><li><a href="/momas/博物館実習" id="MenuFramesPageHeader1115134" class="clearfix menu-tree-0"><span class="pull-left">博物館実習</span><span class="pull-right"></span></a></li></ul></li><li role="presentation" class="dropdown active"><a href="#" id="MenuFramesPageHeader111561" title="展覧会" class="clearfix dropdown-toggle" href="" role="button" aria-haspopup="true" aria-expanded="false"><span>展覧会</span> <span class="caret"></span></a><ul class="dropdown-menu"><li class="dropdown-header">展覧会</li><li role="separator" class="divider"></li></li><li class="active"><a href="/momas/企画展" id="MenuFramesPageHeader111534" class="clearfix menu-tree-0"><span class="pull-left">企画展</span><span class="pull-right"><span class="glyphicon glyphicon-menu-down"> </span> </span></a></li><li><a href="/momas/special_exhibitions_2026" id="MenuFramesPageHeader1115487" class="clearfix menu-tree-1"><span class="pull-left">企画展2026年度</span><span class="pull-right"><span class="glyphicon glyphicon-menu-right"> </span> </span></a></li><li><a href="/momas/図録販売リスト" id="MenuFramesPageHeader111578" class="clearfix menu-tree-1"><span class="pull-left">図録販売リスト</span><span class="pull-right"></span></a></li><li><a href="/momas/MOMASコレクション" id="MenuFramesPageHeader111535" class="clearfix menu-tree-0"><span class="pull-left">MOMASコレクション</span><span class="pull-right"><span class="glyphicon glyphicon-menu-right"> </span> </span></a></li><li><a href="/momas/アーティスト・プロジェクト2" id="MenuFramesPageHeader111566" class="clearfix menu-tree-0"><span class="pull-left">アーティスト・プロジェクト#2.0</span><span class="pull-right"><span class="glyphicon glyphicon-menu-right"> </span> </span></a></li><li><a href="/momas/年間スケジュール" id="MenuFramesPageHeader111536" class="clearfix menu-tree-0"><span class="pull-left">年間スケジュール</span><span class="pull-right"></span></a></li><li><a href="/momas/一般展示室　展覧会情報1" id="MenuFramesPageHeader111576" class="clearfix menu-tree-0"><span class="pull-left">一般展示室　展覧会情報</span><span class="pull-right"></span></a></li></ul></li><li role="presentation" class="dropdown"><a href="#" id="MenuFramesPageHeader111558" title="知る、学ぶ、体験する" class="clearfix dropdown-toggle" href="" role="button" aria-haspopup="true" aria-expanded="false"><span>知る、学ぶ、体験する</span> <span class="caret"></span></a><ul class="dropdown-menu"><li class="dropdown-header">知る、学ぶ、体験する</li><li role="separator" class="divider"></li></li><li><a href="/momas/MOMASのとびら" id="MenuFramesPageHeader111542" class="clearfix menu-tree-0"><span class="pull-left">アート体感ワークショップ「MOMASのとびら」</span><span class="pull-right"><span class="glyphicon glyphicon-menu-right"> </span> </span></a></li><li><a href="/momas/museum-lecture" id="MenuFramesPageHeader1115403" class="clearfix menu-tree-0"><span class="pull-left">ミュージアム・レクチャー</span><span class="pull-right"><span class="glyphicon glyphicon-menu-right"> </span> </span></a></li><li><a href="/momas/museum-theater" id="MenuFramesPageHeader1115413" class="clearfix menu-tree-0"><span class="pull-left">ミュージアム・シアター</span><span class="pull-right"><span class="glyphicon glyphicon-menu-right"> </span> </span></a></li><li><a href="/momas/art-concierge" id="MenuFramesPageHeader1115439" class="clearfix menu-tree-0"><span class="pull-left">一般団体案内</span><span class="pull-right"></span></a></li><li><a href="/momas/資料閲覧室" id="MenuFramesPageHeader111547" class="clearfix menu-tree-0"><span class="pull-left">資料閲覧室</span><span class="pull-right"></span></a></li><li><a href="/momas/収蔵品紹介" id="MenuFramesPageHeader111545" class="clearfix menu-tree-0"><span class="pull-left">収蔵品紹介</span><span class="pull-right"></span></a></li><li><a href="/momas/今日座れる椅子" id="MenuFramesPageHeader111546" class="clearfix menu-tree-0"><span class="pull-left">今日座れる椅子</span><span class="pull-right"></span></a></li><li><a href="/momas/supporter-guide" id="MenuFramesPageHeader1115412" class="clearfix menu-tree-0"><span class="pull-left">作品ガイド</span><span class="pull-right"></span></a></li><li><a href="/momas/support-staff" id="MenuFramesPageHeader1115406" class="clearfix menu-tree-0"><span class="pull-left">サポート・スタッフ</span><span class="pull-right"></span></a></li><li><a href="/momas/page_family" id="MenuFramesPageHeader1115479" class="clearfix menu-tree-0"><span class="pull-left">ファミリー鑑賞会</span><span class="pull-right"></span></a></li></ul></li><li role="presentation" class="dropdown"><a href="/momas/学校と美術館" id="MenuFramesPageHeader111543" title="学校と美術館" class="clearfix dropdown-toggle"><span>学校と美術館</span> <span class="caret"></span></a></li><li role="presentation" class="dropdown"><a href="#" id="MenuFramesPageHeader111559" title="もっと楽しもう" class="clearfix dropdown-toggle" href="" role="button" aria-haspopup="true" aria-expanded="false"><span>もっと楽しもう</span> <span class="caret"></span></a><ul class="dropdown-menu"><li class="dropdown-header">もっと楽しもう</li><li role="separator" class="divider"></li></li><li><a href="/momas/ファムス" id="MenuFramesPageHeader111550" class="clearfix menu-tree-0"><span class="pull-left">ファムス</span><span class="pull-right"></span></a></li><li><a href="/momas/ミュージアムショップ" id="MenuFramesPageHeader111551" class="clearfix menu-tree-0"><span class="pull-left">ミュージアムショップ</span><span class="pull-right"></span></a></li><li><a href="/momas/restaurant" id="MenuFramesPageHeader111552" class="clearfix menu-tree-0"><span class="pull-left">レストラン ミュゼ・ビストロやま</span><span class="pull-right"></span></a></li></ul></li>			</ul>
+		</div>
+		<div class="visible-xs-block">
+			<div class="list-group"><a href="#" id="MenuFramesPageMajor111556" ng-init="MenuFramesPageMajor111556Icon=0; initialize(&#039;MenuFramesPageMajor111556&#039;, [&quot;MenuFramesPageMajor111530&quot;,&quot;MenuFramesPageMajor111531&quot;,&quot;MenuFramesPageMajor1115496&quot;,&quot;MenuFramesPageMajor1115499&quot;,&quot;MenuFramesPageMajor1115500&quot;,&quot;MenuFramesPageMajor1115508&quot;,&quot;MenuFramesPageMajor1115512&quot;,&quot;MenuFramesPageMajor1115514&quot;,&quot;MenuFramesPageMajor1115515&quot;,&quot;MenuFramesPageMajor1115516&quot;,&quot;MenuFramesPageMajor111554&quot;,&quot;MenuFramesPageMajor111555&quot;,&quot;MenuFramesPageMajor1115150&quot;,&quot;MenuFramesPageMajor111562&quot;,&quot;MenuFramesPageMajor1115388&quot;,&quot;MenuFramesPageMajor111564&quot;,&quot;MenuFramesPageMajor1115392&quot;,&quot;MenuFramesPageMajor1115502&quot;,&quot;MenuFramesPageMajor1115513&quot;], 0)" ng-click="MenuFramesPageMajor111556Icon=!MenuFramesPageMajor111556Icon; switchOpenClose($event, &#039;MenuFramesPageMajor111556&#039;)" class="list-group-item clearfix menu-tree-0"><span class="pull-left">お知らせ</span><span class="pull-right"><span class="glyphicon glyphicon-menu-right" ng-class="{'glyphicon-menu-right': !MenuFramesPageMajor111556Icon, 'glyphicon-menu-down': MenuFramesPageMajor111556Icon}"> </span> </span></a><a href="/momas/ニュース" id="MenuFramesPageMajor111530" class="list-group-item clearfix menu-tree-1"><span class="pull-left">ニュース</span><span class="pull-right"></span></a><a href="/momas/zocalo" id="MenuFramesPageMajor111531" class="list-group-item clearfix menu-tree-1"><span class="pull-left">美術館ニュース「ソカロ」</span><span class="pull-right"><span class="glyphicon glyphicon-menu-right"> </span> </span></a><a href="/momas/calendar" id="MenuFramesPageMajor1115502" class="list-group-item clearfix menu-tree-1"><span class="pull-left">カレンダー</span><span class="pull-right"></span></a><a href="/momas/プレスリリース" id="MenuFramesPageMajor111562" class="list-group-item clearfix menu-tree-1"><span class="pull-left">プレスリリース</span><span class="pull-right"></span></a><a href="/momas/スタッフ募集" id="MenuFramesPageMajor111564" class="list-group-item clearfix menu-tree-1"><span class="pull-left">スタッフ募集</span><span class="pull-right"></span></a><a href="/momas/サイトマップ" id="MenuFramesPageMajor111554" class="list-group-item clearfix menu-tree-1"><span class="pull-left">サイトマップ</span><span class="pull-right"></span></a><a href="/momas/English" id="MenuFramesPageMajor111555" class="list-group-item clearfix menu-tree-1"><span class="pull-left">Other Languages</span><span class="pull-right"></span></a><a href="#" id="MenuFramesPageMajor111533" ng-init="MenuFramesPageMajor111533Icon=0; initialize(&#039;MenuFramesPageMajor111533&#039;, [&quot;MenuFramesPageMajor111548&quot;,&quot;MenuFramesPageMajor1115144&quot;,&quot;MenuFramesPageMajor1115145&quot;,&quot;MenuFramesPageMajor111571&quot;,&quot;MenuFramesPageMajor1115519&quot;,&quot;MenuFramesPageMajor111572&quot;,&quot;MenuFramesPageMajor111573&quot;,&quot;MenuFramesPageMajor111574&quot;,&quot;MenuFramesPageMajor111575&quot;,&quot;MenuFramesPageMajor111577&quot;,&quot;MenuFramesPageMajor1115134&quot;,&quot;MenuFramesPageMajor1115440&quot;], 0)" ng-click="MenuFramesPageMajor111533Icon=!MenuFramesPageMajor111533Icon; switchOpenClose($event, &#039;MenuFramesPageMajor111533&#039;)" class="list-group-item clearfix menu-tree-0"><span class="pull-left">利用案内</span><span class="pull-right"><span class="glyphicon glyphicon-menu-right" ng-class="{'glyphicon-menu-right': !MenuFramesPageMajor111533Icon, 'glyphicon-menu-down': MenuFramesPageMajor111533Icon}"> </span> </span></a><a href="/momas/利用案内---交通案内" id="MenuFramesPageMajor111571" class="list-group-item clearfix menu-tree-1"><span class="pull-left">利用案内 / 交通案内</span><span class="pull-right"></span></a><a href="/momas/美術館概要" id="MenuFramesPageMajor111573" class="list-group-item clearfix menu-tree-1"><span class="pull-left">美術館概要</span><span class="pull-right"></span></a><a href="/momas/フロアガイド" id="MenuFramesPageMajor111572" class="list-group-item clearfix menu-tree-1"><span class="pull-left">フロアガイド</span><span class="pull-right"></span></a><a href="/momas/tokubetsuriyou" id="MenuFramesPageMajor1115440" class="list-group-item clearfix menu-tree-1"><span class="pull-left">特別利用</span><span class="pull-right"></span></a><a href="/momas/一般展示室---講堂-1" id="MenuFramesPageMajor111574" class="list-group-item clearfix menu-tree-1"><span class="pull-left">一般展示室 / 講堂</span><span class="pull-right"><span class="glyphicon glyphicon-menu-right"> </span> </span></a><a href="/momas/北浦和公園" id="MenuFramesPageMajor111548" class="list-group-item clearfix menu-tree-1"><span class="pull-left">佐伯工務店アートパーク（北浦和公園）</span><span class="pull-right"><span class="glyphicon glyphicon-menu-right"> </span> </span></a><a href="/momas/博物館実習" id="MenuFramesPageMajor1115134" class="list-group-item clearfix menu-tree-1"><span class="pull-left">博物館実習</span><span class="pull-right"></span></a><a href="#" id="MenuFramesPageMajor111561" ng-init="MenuFramesPageMajor111561Icon=1; initialize(&#039;MenuFramesPageMajor111561&#039;, [&quot;MenuFramesPageMajor111534&quot;,&quot;MenuFramesPageMajor111578&quot;,&quot;MenuFramesPageMajor111579&quot;,&quot;MenuFramesPageMajor1115151&quot;,&quot;MenuFramesPageMajor1115152&quot;,&quot;MenuFramesPageMajor1115153&quot;,&quot;MenuFramesPageMajor1115154&quot;,&quot;MenuFramesPageMajor1115155&quot;,&quot;MenuFramesPageMajor1115156&quot;,&quot;MenuFramesPageMajor111580&quot;,&quot;MenuFramesPageMajor1115157&quot;,&quot;MenuFramesPageMajor1115158&quot;,&quot;MenuFramesPageMajor1115159&quot;,&quot;MenuFramesPageMajor1115160&quot;,&quot;MenuFramesPageMajor111581&quot;,&quot;MenuFramesPageMajor1115161&quot;,&quot;MenuFramesPageMajor1115162&quot;,&quot;MenuFramesPageMajor1115163&quot;,&quot;MenuFramesPageMajor111582&quot;,&quot;MenuFramesPageMajor1115164&quot;,&quot;MenuFramesPageMajor1115165&quot;,&quot;MenuFramesPageMajor1115166&quot;,&quot;MenuFramesPageMajor1115167&quot;,&quot;MenuFramesPageMajor1115168&quot;,&quot;MenuFramesPageMajor111583&quot;,&quot;MenuFramesPageMajor1115169&quot;,&quot;MenuFramesPageMajor1115170&quot;,&quot;MenuFramesPageMajor1115171&quot;,&quot;MenuFramesPageMajor1115172&quot;,&quot;MenuFramesPageMajor1115173&quot;,&quot;MenuFramesPageMajor111584&quot;,&quot;MenuFramesPageMajor1115174&quot;,&quot;MenuFramesPageMajor1115175&quot;,&quot;MenuFramesPageMajor1115176&quot;,&quot;MenuFramesPageMajor1115177&quot;,&quot;MenuFramesPageMajor1115178&quot;,&quot;MenuFramesPageMajor111585&quot;,&quot;MenuFramesPageMajor1115179&quot;,&quot;MenuFramesPageMajor1115180&quot;,&quot;MenuFramesPageMajor1115181&quot;,&quot;MenuFramesPageMajor1115182&quot;,&quot;MenuFramesPageMajor1115183&quot;,&quot;MenuFramesPageMajor111586&quot;,&quot;MenuFramesPageMajor1115184&quot;,&quot;MenuFramesPageMajor1115185&quot;,&quot;MenuFramesPageMajor1115186&quot;,&quot;MenuFramesPageMajor1115187&quot;,&quot;MenuFramesPageMajor1115188&quot;,&quot;MenuFramesPageMajor111587&quot;,&quot;MenuFramesPageMajor1115189&quot;,&quot;MenuFramesPageMajor1115190&quot;,&quot;MenuFramesPageMajor1115191&quot;,&quot;MenuFramesPageMajor1115192&quot;,&quot;MenuFramesPageMajor1115193&quot;,&quot;MenuFramesPageMajor111588&quot;,&quot;MenuFramesPageMajor1115194&quot;,&quot;MenuFramesPageMajor1115195&quot;,&quot;MenuFramesPageMajor1115196&quot;,&quot;MenuFramesPageMajor1115197&quot;,&quot;MenuFramesPageMajor1115198&quot;,&quot;MenuFramesPageMajor111589&quot;,&quot;MenuFramesPageMajor1115199&quot;,&quot;MenuFramesPageMajor1115200&quot;,&quot;MenuFramesPageMajor1115201&quot;,&quot;MenuFramesPageMajor1115202&quot;,&quot;MenuFramesPageMajor1115203&quot;,&quot;MenuFramesPageMajor111590&quot;,&quot;MenuFramesPageMajor1115204&quot;,&quot;MenuFramesPageMajor1115205&quot;,&quot;MenuFramesPageMajor1115206&quot;,&quot;MenuFramesPageMajor1115207&quot;,&quot;MenuFramesPageMajor1115208&quot;,&quot;MenuFramesPageMajor111591&quot;,&quot;MenuFramesPageMajor1115209&quot;,&quot;MenuFramesPageMajor1115210&quot;,&quot;MenuFramesPageMajor1115211&quot;,&quot;MenuFramesPageMajor1115212&quot;,&quot;MenuFramesPageMajor1115213&quot;,&quot;MenuFramesPageMajor111592&quot;,&quot;MenuFramesPageMajor1115214&quot;,&quot;MenuFramesPageMajor1115215&quot;,&quot;MenuFramesPageMajor1115216&quot;,&quot;MenuFramesPageMajor1115217&quot;,&quot;MenuFramesPageMajor1115218&quot;,&quot;MenuFramesPageMajor111593&quot;,&quot;MenuFramesPageMajor1115219&quot;,&quot;MenuFramesPageMajor1115220&quot;,&quot;MenuFramesPageMajor1115221&quot;,&quot;MenuFramesPageMajor111594&quot;,&quot;MenuFramesPageMajor111595&quot;,&quot;MenuFramesPageMajor1115280&quot;,&quot;MenuFramesPageMajor1115281&quot;,&quot;MenuFramesPageMajor1115282&quot;,&quot;MenuFramesPageMajor111596&quot;,&quot;MenuFramesPageMajor1115287&quot;,&quot;MenuFramesPageMajor1115288&quot;,&quot;MenuFramesPageMajor1115289&quot;,&quot;MenuFramesPageMajor1115290&quot;,&quot;MenuFramesPageMajor1115291&quot;,&quot;MenuFramesPageMajor111597&quot;,&quot;MenuFramesPageMajor1115296&quot;,&quot;MenuFramesPageMajor1115297&quot;,&quot;MenuFramesPageMajor1115298&quot;,&quot;MenuFramesPageMajor1115299&quot;,&quot;MenuFramesPageMajor1115300&quot;,&quot;MenuFramesPageMajor111598&quot;,&quot;MenuFramesPageMajor1115318&quot;,&quot;MenuFramesPageMajor1115319&quot;,&quot;MenuFramesPageMajor1115320&quot;,&quot;MenuFramesPageMajor1115321&quot;,&quot;MenuFramesPageMajor1115322&quot;,&quot;MenuFramesPageMajor1115323&quot;,&quot;MenuFramesPageMajor111599&quot;,&quot;MenuFramesPageMajor1115324&quot;,&quot;MenuFramesPageMajor1115325&quot;,&quot;MenuFramesPageMajor1115326&quot;,&quot;MenuFramesPageMajor1115327&quot;,&quot;MenuFramesPageMajor1115328&quot;,&quot;MenuFramesPageMajor1115100&quot;,&quot;MenuFramesPageMajor1115333&quot;,&quot;MenuFramesPageMajor1115334&quot;,&quot;MenuFramesPageMajor1115335&quot;,&quot;MenuFramesPageMajor1115336&quot;,&quot;MenuFramesPageMajor1115337&quot;,&quot;MenuFramesPageMajor1115349&quot;,&quot;MenuFramesPageMajor1115350&quot;,&quot;MenuFramesPageMajor1115370&quot;,&quot;MenuFramesPageMajor1115373&quot;,&quot;MenuFramesPageMajor1115375&quot;,&quot;MenuFramesPageMajor1115374&quot;,&quot;MenuFramesPageMajor1115382&quot;,&quot;MenuFramesPageMajor1115383&quot;,&quot;MenuFramesPageMajor1115384&quot;,&quot;MenuFramesPageMajor1115393&quot;,&quot;MenuFramesPageMajor1115385&quot;,&quot;MenuFramesPageMajor1115394&quot;,&quot;MenuFramesPageMajor1115404&quot;,&quot;MenuFramesPageMajor1115395&quot;,&quot;MenuFramesPageMajor1115410&quot;,&quot;MenuFramesPageMajor1115411&quot;,&quot;MenuFramesPageMajor1115419&quot;,&quot;MenuFramesPageMajor1115396&quot;,&quot;MenuFramesPageMajor1115417&quot;,&quot;MenuFramesPageMajor1115420&quot;,&quot;MenuFramesPageMajor1115432&quot;,&quot;MenuFramesPageMajor1115421&quot;,&quot;MenuFramesPageMajor1115433&quot;,&quot;MenuFramesPageMajor1115434&quot;,&quot;MenuFramesPageMajor1115452&quot;,&quot;MenuFramesPageMajor1115422&quot;,&quot;MenuFramesPageMajor1115451&quot;,&quot;MenuFramesPageMajor1115453&quot;,&quot;MenuFramesPageMajor1115454&quot;,&quot;MenuFramesPageMajor1115467&quot;,&quot;MenuFramesPageMajor1115455&quot;,&quot;MenuFramesPageMajor1115474&quot;,&quot;MenuFramesPageMajor1115475&quot;,&quot;MenuFramesPageMajor1115487&quot;,&quot;MenuFramesPageMajor1115476&quot;,&quot;MenuFramesPageMajor1115488&quot;,&quot;MenuFramesPageMajor1115503&quot;,&quot;MenuFramesPageMajor1115489&quot;,&quot;MenuFramesPageMajor1115518&quot;,&quot;MenuFramesPageMajor1115490&quot;,&quot;MenuFramesPageMajor111535&quot;,&quot;MenuFramesPageMajor1115101&quot;,&quot;MenuFramesPageMajor1115222&quot;,&quot;MenuFramesPageMajor1115223&quot;,&quot;MenuFramesPageMajor1115102&quot;,&quot;MenuFramesPageMajor1115224&quot;,&quot;MenuFramesPageMajor1115225&quot;,&quot;MenuFramesPageMajor1115226&quot;,&quot;MenuFramesPageMajor1115227&quot;,&quot;MenuFramesPageMajor1115103&quot;,&quot;MenuFramesPageMajor1115228&quot;,&quot;MenuFramesPageMajor1115229&quot;,&quot;MenuFramesPageMajor1115230&quot;,&quot;MenuFramesPageMajor1115104&quot;,&quot;MenuFramesPageMajor1115231&quot;,&quot;MenuFramesPageMajor1115232&quot;,&quot;MenuFramesPageMajor1115233&quot;,&quot;MenuFramesPageMajor1115234&quot;,&quot;MenuFramesPageMajor1115235&quot;,&quot;MenuFramesPageMajor1115105&quot;,&quot;MenuFramesPageMajor1115236&quot;,&quot;MenuFramesPageMajor1115237&quot;,&quot;MenuFramesPageMajor1115238&quot;,&quot;MenuFramesPageMajor1115239&quot;,&quot;MenuFramesPageMajor1115106&quot;,&quot;MenuFramesPageMajor1115240&quot;,&quot;MenuFramesPageMajor1115241&quot;,&quot;MenuFramesPageMajor1115242&quot;,&quot;MenuFramesPageMajor1115243&quot;,&quot;MenuFramesPageMajor1115107&quot;,&quot;MenuFramesPageMajor1115244&quot;,&quot;MenuFramesPageMajor1115245&quot;,&quot;MenuFramesPageMajor1115246&quot;,&quot;MenuFramesPageMajor1115247&quot;,&quot;MenuFramesPageMajor1115108&quot;,&quot;MenuFramesPageMajor1115248&quot;,&quot;MenuFramesPageMajor1115249&quot;,&quot;MenuFramesPageMajor1115250&quot;,&quot;MenuFramesPageMajor1115251&quot;,&quot;MenuFramesPageMajor1115109&quot;,&quot;MenuFramesPageMajor1115252&quot;,&quot;MenuFramesPageMajor1115253&quot;,&quot;MenuFramesPageMajor1115254&quot;,&quot;MenuFramesPageMajor1115255&quot;,&quot;MenuFramesPageMajor1115110&quot;,&quot;MenuFramesPageMajor1115256&quot;,&quot;MenuFramesPageMajor1115257&quot;,&quot;MenuFramesPageMajor1115258&quot;,&quot;MenuFramesPageMajor1115259&quot;,&quot;MenuFramesPageMajor1115111&quot;,&quot;MenuFramesPageMajor1115260&quot;,&quot;MenuFramesPageMajor1115261&quot;,&quot;MenuFramesPageMajor1115262&quot;,&quot;MenuFramesPageMajor1115263&quot;,&quot;MenuFramesPageMajor1115112&quot;,&quot;MenuFramesPageMajor1115264&quot;,&quot;MenuFramesPageMajor1115265&quot;,&quot;MenuFramesPageMajor1115266&quot;,&quot;MenuFramesPageMajor1115267&quot;,&quot;MenuFramesPageMajor1115113&quot;,&quot;MenuFramesPageMajor1115268&quot;,&quot;MenuFramesPageMajor1115269&quot;,&quot;MenuFramesPageMajor1115270&quot;,&quot;MenuFramesPageMajor1115271&quot;,&quot;MenuFramesPageMajor1115114&quot;,&quot;MenuFramesPageMajor1115272&quot;,&quot;MenuFramesPageMajor1115273&quot;,&quot;MenuFramesPageMajor1115274&quot;,&quot;MenuFramesPageMajor1115275&quot;,&quot;MenuFramesPageMajor1115115&quot;,&quot;MenuFramesPageMajor1115276&quot;,&quot;MenuFramesPageMajor1115277&quot;,&quot;MenuFramesPageMajor1115278&quot;,&quot;MenuFramesPageMajor1115279&quot;,&quot;MenuFramesPageMajor1115116&quot;,&quot;MenuFramesPageMajor1115283&quot;,&quot;MenuFramesPageMajor1115284&quot;,&quot;MenuFramesPageMajor1115285&quot;,&quot;MenuFramesPageMajor1115286&quot;,&quot;MenuFramesPageMajor1115117&quot;,&quot;MenuFramesPageMajor1115292&quot;,&quot;MenuFramesPageMajor1115293&quot;,&quot;MenuFramesPageMajor1115294&quot;,&quot;MenuFramesPageMajor1115295&quot;,&quot;MenuFramesPageMajor1115118&quot;,&quot;MenuFramesPageMajor1115301&quot;,&quot;MenuFramesPageMajor1115302&quot;,&quot;MenuFramesPageMajor1115303&quot;,&quot;MenuFramesPageMajor1115304&quot;,&quot;MenuFramesPageMajor1115119&quot;,&quot;MenuFramesPageMajor1115314&quot;,&quot;MenuFramesPageMajor1115315&quot;,&quot;MenuFramesPageMajor1115316&quot;,&quot;MenuFramesPageMajor1115317&quot;,&quot;MenuFramesPageMajor1115120&quot;,&quot;MenuFramesPageMajor1115329&quot;,&quot;MenuFramesPageMajor1115330&quot;,&quot;MenuFramesPageMajor1115331&quot;,&quot;MenuFramesPageMajor1115332&quot;,&quot;MenuFramesPageMajor1115121&quot;,&quot;MenuFramesPageMajor1115338&quot;,&quot;MenuFramesPageMajor1115339&quot;,&quot;MenuFramesPageMajor1115340&quot;,&quot;MenuFramesPageMajor1115341&quot;,&quot;MenuFramesPageMajor1115356&quot;,&quot;MenuFramesPageMajor1115357&quot;,&quot;MenuFramesPageMajor1115358&quot;,&quot;MenuFramesPageMajor1115359&quot;,&quot;MenuFramesPageMajor1115360&quot;,&quot;MenuFramesPageMajor1115377&quot;,&quot;MenuFramesPageMajor1115378&quot;,&quot;MenuFramesPageMajor1115379&quot;,&quot;MenuFramesPageMajor1115380&quot;,&quot;MenuFramesPageMajor1115381&quot;,&quot;MenuFramesPageMajor1115397&quot;,&quot;MenuFramesPageMajor1115398&quot;,&quot;MenuFramesPageMajor1115399&quot;,&quot;MenuFramesPageMajor1115400&quot;,&quot;MenuFramesPageMajor1115401&quot;,&quot;MenuFramesPageMajor1115423&quot;,&quot;MenuFramesPageMajor1115424&quot;,&quot;MenuFramesPageMajor1115425&quot;,&quot;MenuFramesPageMajor1115426&quot;,&quot;MenuFramesPageMajor1115427&quot;,&quot;MenuFramesPageMajor1115456&quot;,&quot;MenuFramesPageMajor1115457&quot;,&quot;MenuFramesPageMajor1115458&quot;,&quot;MenuFramesPageMajor1115459&quot;,&quot;MenuFramesPageMajor1115460&quot;,&quot;MenuFramesPageMajor1115468&quot;,&quot;MenuFramesPageMajor1115470&quot;,&quot;MenuFramesPageMajor1115471&quot;,&quot;MenuFramesPageMajor1115480&quot;,&quot;MenuFramesPageMajor1115472&quot;,&quot;MenuFramesPageMajor1115473&quot;,&quot;MenuFramesPageMajor1115482&quot;,&quot;MenuFramesPageMajor1115483&quot;,&quot;MenuFramesPageMajor1115484&quot;,&quot;MenuFramesPageMajor1115485&quot;,&quot;MenuFramesPageMajor1115486&quot;,&quot;MenuFramesPageMajor111536&quot;,&quot;MenuFramesPageMajor1115507&quot;,&quot;MenuFramesPageMajor111566&quot;,&quot;MenuFramesPageMajor1115305&quot;,&quot;MenuFramesPageMajor1115306&quot;,&quot;MenuFramesPageMajor1115307&quot;,&quot;MenuFramesPageMajor1115308&quot;,&quot;MenuFramesPageMajor1115372&quot;,&quot;MenuFramesPageMajor1115376&quot;,&quot;MenuFramesPageMajor1115402&quot;,&quot;MenuFramesPageMajor1115405&quot;,&quot;MenuFramesPageMajor1115428&quot;,&quot;MenuFramesPageMajor1115450&quot;,&quot;MenuFramesPageMajor1115469&quot;,&quot;MenuFramesPageMajor1115492&quot;,&quot;MenuFramesPageMajor111576&quot;], 1)" ng-click="MenuFramesPageMajor111561Icon=!MenuFramesPageMajor111561Icon; switchOpenClose($event, &#039;MenuFramesPageMajor111561&#039;)" class="list-group-item clearfix menu-tree-0"><span class="pull-left">展覧会</span><span class="pull-right"><span class="glyphicon glyphicon-menu-right" ng-class="{'glyphicon-menu-right': !MenuFramesPageMajor111561Icon, 'glyphicon-menu-down': MenuFramesPageMajor111561Icon}"> </span> </span></a><a href="/momas/企画展" id="MenuFramesPageMajor111534" class="list-group-item clearfix menu-tree-1 active"><span class="pull-left">企画展</span><span class="pull-right"><span class="glyphicon glyphicon-menu-down"> </span> </span></a><a href="/momas/special_exhibitions_2026" id="MenuFramesPageMajor1115487" class="list-group-item clearfix menu-tree-2"><span class="pull-left">企画展2026年度</span><span class="pull-right"><span class="glyphicon glyphicon-menu-right"> </span> </span></a><a href="/momas/図録販売リスト" id="MenuFramesPageMajor111578" class="list-group-item clearfix menu-tree-2"><span class="pull-left">図録販売リスト</span><span class="pull-right"></span></a><a href="/momas/MOMASコレクション" id="MenuFramesPageMajor111535" class="list-group-item clearfix menu-tree-1"><span class="pull-left">MOMASコレクション</span><span class="pull-right"><span class="glyphicon glyphicon-menu-right"> </span> </span></a><a href="/momas/アーティスト・プロジェクト2" id="MenuFramesPageMajor111566" class="list-group-item clearfix menu-tree-1"><span class="pull-left">アーティスト・プロジェクト#2.0</span><span class="pull-right"><span class="glyphicon glyphicon-menu-right"> </span> </span></a><a href="/momas/年間スケジュール" id="MenuFramesPageMajor111536" class="list-group-item clearfix menu-tree-1"><span class="pull-left">年間スケジュール</span><span class="pull-right"></span></a><a href="/momas/一般展示室　展覧会情報1" id="MenuFramesPageMajor111576" class="list-group-item clearfix menu-tree-1"><span class="pull-left">一般展示室　展覧会情報</span><span class="pull-right"></span></a><a href="#" id="MenuFramesPageMajor111558" ng-init="MenuFramesPageMajor111558Icon=0; initialize(&#039;MenuFramesPageMajor111558&#039;, [&quot;MenuFramesPageMajor111542&quot;,&quot;MenuFramesPageMajor1115125&quot;,&quot;MenuFramesPageMajor1115126&quot;,&quot;MenuFramesPageMajor1115127&quot;,&quot;MenuFramesPageMajor1115128&quot;,&quot;MenuFramesPageMajor111544&quot;,&quot;MenuFramesPageMajor1115138&quot;,&quot;MenuFramesPageMajor1115139&quot;,&quot;MenuFramesPageMajor1115140&quot;,&quot;MenuFramesPageMajor1115141&quot;,&quot;MenuFramesPageMajor1115142&quot;,&quot;MenuFramesPageMajor1115143&quot;,&quot;MenuFramesPageMajor111545&quot;,&quot;MenuFramesPageMajor111546&quot;,&quot;MenuFramesPageMajor111547&quot;,&quot;MenuFramesPageMajor111567&quot;,&quot;MenuFramesPageMajor1115309&quot;,&quot;MenuFramesPageMajor1115342&quot;,&quot;MenuFramesPageMajor1115343&quot;,&quot;MenuFramesPageMajor1115344&quot;,&quot;MenuFramesPageMajor1115345&quot;,&quot;MenuFramesPageMajor1115313&quot;,&quot;MenuFramesPageMajor1115310&quot;,&quot;MenuFramesPageMajor1115311&quot;,&quot;MenuFramesPageMajor1115312&quot;,&quot;MenuFramesPageMajor1115348&quot;,&quot;MenuFramesPageMajor1115403&quot;,&quot;MenuFramesPageMajor1115414&quot;,&quot;MenuFramesPageMajor1115415&quot;,&quot;MenuFramesPageMajor1115436&quot;,&quot;MenuFramesPageMajor1115466&quot;,&quot;MenuFramesPageMajor1115481&quot;,&quot;MenuFramesPageMajor1115406&quot;,&quot;MenuFramesPageMajor1115418&quot;,&quot;MenuFramesPageMajor1115412&quot;,&quot;MenuFramesPageMajor1115413&quot;,&quot;MenuFramesPageMajor1115416&quot;,&quot;MenuFramesPageMajor1115435&quot;,&quot;MenuFramesPageMajor1115465&quot;,&quot;MenuFramesPageMajor1115478&quot;,&quot;MenuFramesPageMajor1115517&quot;,&quot;MenuFramesPageMajor1115439&quot;,&quot;MenuFramesPageMajor1115479&quot;], 0)" ng-click="MenuFramesPageMajor111558Icon=!MenuFramesPageMajor111558Icon; switchOpenClose($event, &#039;MenuFramesPageMajor111558&#039;)" class="list-group-item clearfix menu-tree-0"><span class="pull-left">知る、学ぶ、体験する</span><span class="pull-right"><span class="glyphicon glyphicon-menu-right" ng-class="{'glyphicon-menu-right': !MenuFramesPageMajor111558Icon, 'glyphicon-menu-down': MenuFramesPageMajor111558Icon}"> </span> </span></a><a href="/momas/MOMASのとびら" id="MenuFramesPageMajor111542" class="list-group-item clearfix menu-tree-1"><span class="pull-left">アート体感ワークショップ「MOMASのとびら」</span><span class="pull-right"><span class="glyphicon glyphicon-menu-right"> </span> </span></a><a href="/momas/museum-lecture" id="MenuFramesPageMajor1115403" class="list-group-item clearfix menu-tree-1"><span class="pull-left">ミュージアム・レクチャー</span><span class="pull-right"><span class="glyphicon glyphicon-menu-right"> </span> </span></a><a href="/momas/museum-theater" id="MenuFramesPageMajor1115413" class="list-group-item clearfix menu-tree-1"><span class="pull-left">ミュージアム・シアター</span><span class="pull-right"><span class="glyphicon glyphicon-menu-right"> </span> </span></a><a href="/momas/art-concierge" id="MenuFramesPageMajor1115439" class="list-group-item clearfix menu-tree-1"><span class="pull-left">一般団体案内</span><span class="pull-right"></span></a><a href="/momas/資料閲覧室" id="MenuFramesPageMajor111547" class="list-group-item clearfix menu-tree-1"><span class="pull-left">資料閲覧室</span><span class="pull-right"></span></a><a href="/momas/収蔵品紹介" id="MenuFramesPageMajor111545" class="list-group-item clearfix menu-tree-1"><span class="pull-left">収蔵品紹介</span><span class="pull-right"></span></a><a href="/momas/今日座れる椅子" id="MenuFramesPageMajor111546" class="list-group-item clearfix menu-tree-1"><span class="pull-left">今日座れる椅子</span><span class="pull-right"></span></a><a href="/momas/supporter-guide" id="MenuFramesPageMajor1115412" class="list-group-item clearfix menu-tree-1"><span class="pull-left">作品ガイド</span><span class="pull-right"></span></a><a href="/momas/support-staff" id="MenuFramesPageMajor1115406" class="list-group-item clearfix menu-tree-1"><span class="pull-left">サポート・スタッフ</span><span class="pull-right"></span></a><a href="/momas/page_family" id="MenuFramesPageMajor1115479" class="list-group-item clearfix menu-tree-1"><span class="pull-left">ファミリー鑑賞会</span><span class="pull-right"></span></a><a href="/momas/学校と美術館" id="MenuFramesPageMajor111543" class="list-group-item clearfix menu-tree-0"><span class="pull-left">学校と美術館</span><span class="pull-right"><span class="glyphicon glyphicon-menu-right"> </span> </span></a><a href="#" id="MenuFramesPageMajor111559" ng-init="MenuFramesPageMajor111559Icon=0; initialize(&#039;MenuFramesPageMajor111559&#039;, [&quot;MenuFramesPageMajor111550&quot;,&quot;MenuFramesPageMajor1115146&quot;,&quot;MenuFramesPageMajor1115147&quot;,&quot;MenuFramesPageMajor1115148&quot;,&quot;MenuFramesPageMajor1115149&quot;,&quot;MenuFramesPageMajor111551&quot;,&quot;MenuFramesPageMajor111552&quot;], 0)" ng-click="MenuFramesPageMajor111559Icon=!MenuFramesPageMajor111559Icon; switchOpenClose($event, &#039;MenuFramesPageMajor111559&#039;)" class="list-group-item clearfix menu-tree-0"><span class="pull-left">もっと楽しもう</span><span class="pull-right"><span class="glyphicon glyphicon-menu-right" ng-class="{'glyphicon-menu-right': !MenuFramesPageMajor111559Icon, 'glyphicon-menu-down': MenuFramesPageMajor111559Icon}"> </span> </span></a><a href="/momas/ファムス" id="MenuFramesPageMajor111550" class="list-group-item clearfix menu-tree-1"><span class="pull-left">ファムス</span><span class="pull-right"></span></a><a href="/momas/ミュージアムショップ" id="MenuFramesPageMajor111551" class="list-group-item clearfix menu-tree-1"><span class="pull-left">ミュージアムショップ</span><span class="pull-right"></span></a><a href="/momas/restaurant" id="MenuFramesPageMajor111552" class="list-group-item clearfix menu-tree-1"><span class="pull-left">レストラン ミュゼ・ビストロやま</span><span class="pull-right"></span></a></div>		</div>
+	</div>
+</nav>
+</nav>
+	</div>
+</section>
+</div></div></header>
+			<div class="row">
+				<div id="container-main" role="main" class="col-md-12">
+<div class="boxes-3">
+	<div id="box-305">
+<section id="frame-564" class="frame panel-none nc-content-list plugin-announcements">
+	<div class="panel-body block">
+<div class="momas-exhibitions momas-exhibitions--part1"><header class="momas-ex-intro">
+<h1 class="momas-ex-page-title">企画展</h1>
+<p class="momas-ex-lead">埼玉県立近代美術館の企画展をご紹介します。<br /> 現在・今後の開催情報と、これまでに開催した企画展を年度別にご覧いただけます。</p>
+</header>
+<section class="momas-ex-current">
+<div class="momas-ex-section-head">
+<h2 id="momas-ex-current-title">企画展の開催情報</h2>
+</div>
+<div class="momas-ex-current-grid">
+<article class="momas-ex-current-item">
+<div class="momas-ex-current-inner">
+<div class="momas-ex-current-copy"><span class="momas-ex-current-label">開催中</span>
+<h3 class="momas-ex-current-title">内間安瑆・俊子展<br class="momas-ex-current-break-wide" /><span class="momas-ex-current-sep-narrow">　</span>色を織り、記憶を紡ぐ</h3>
+<p class="momas-ex-current-date"><time datetime="2026-10-10"><span class="momas-ex-date-year">2026年</span><span class="momas-ex-date-num">10</span><span class="momas-ex-date-unit">月</span><span class="momas-ex-date-num">10</span><span class="momas-ex-date-unit">日</span><span class="momas-ex-date-week">（土）</span></time> <span class="momas-ex-date-sep">―</span> <time datetime="2027-01-17"><span class="momas-ex-date-year">2027年</span><span class="momas-ex-date-num">1</span><span class="momas-ex-date-unit">月</span><span class="momas-ex-date-num">17</span><span class="momas-ex-date-unit">日</span><span class="momas-ex-date-week">（日）</span></time></p>
+</div>
+<div class="momas-ex-current-thumb"></div>
+</div>
+<a class="momas-ex-current-link" href="https://pref.spec.ed.jp/momas/2026uchima"><span class="momas-ex-sr-only">内間安瑆・俊子展　色を織り、記憶を紡ぐ</span></a></article>
+<article class="momas-ex-current-item">
+<div class="momas-ex-current-inner">
+<div class="momas-ex-current-copy"><span class="momas-ex-current-label momas-ex-current-label--next">次回</span>
+<h3 class="momas-ex-current-title">磯崎新の版画<br class="momas-ex-current-break-wide" />―建築家が版画をつくること</h3>
+<p class="momas-ex-current-date"><time datetime="2027-02-06"><span class="momas-ex-date-year">2027年</span><span class="momas-ex-date-num">2</span><span class="momas-ex-date-unit">月</span><span class="momas-ex-date-num">6</span><span class="momas-ex-date-unit">日</span><span class="momas-ex-date-week">（土）</span></time> <span class="momas-ex-date-sep">―</span> <time datetime="2027-05-09"><span class="momas-ex-date-year">2027年</span><span class="momas-ex-date-num">5</span><span class="momas-ex-date-unit">月</span><span class="momas-ex-date-num">9</span><span class="momas-ex-date-unit">日</span><span class="momas-ex-date-week">（日）</span></time></p>
+</div>
+<div class="momas-ex-current-thumb"></div>
+</div>
+<a class="momas-ex-current-link" href="https://pref.spec.ed.jp/momas/2027isozaki"><span class="momas-ex-sr-only">磯崎新の版画―建築家が版画をつくること</span></a></article>
+</div>
+</section>
+<div class="momas-ex-section-head momas-ex-archive-title">
+<h2>年度別の企画展</h2>
+</div>
+<section id="momas-ex-2026" class="momas-ex-year">
+<div class="momas-ex-year-head">
+<h2>2026年度</h2>
+</div>
+<div class="momas-ex-grid">
+<article class="momas-ex-card">
+<div class="momas-ex-poster"></div>
+<h3 class="momas-ex-card-title">密やかな美 小村雪岱のすべて</h3>
+<p class="momas-ex-card-date">2026.7.11 - 9.23</p>
+<a class="momas-ex-card-overlay" href="https://pref.spec.ed.jp/momas/2026settai"><span class="momas-ex-sr-only">密やかな美 小村雪岱のすべて</span></a></article>
+<article class="momas-ex-card">
+<div class="momas-ex-poster"></div>
+<h3 class="momas-ex-card-title">内間安瑆・俊子展　色を織り、記憶を紡ぐ</h3>
+<p class="momas-ex-card-date">2026.10.10 - 2027.1.17</p>
+<a class="momas-ex-card-overlay" href="https://pref.spec.ed.jp/momas/2026uchima"><span class="momas-ex-sr-only">内間安瑆・俊子展　色を織り、記憶を紡ぐ</span></a></article>
+<article class="momas-ex-card">
+<div class="momas-ex-poster"></div>
+<h3 class="momas-ex-card-title">磯崎新の版画―建築家が版画をつくること</h3>
+<p class="momas-ex-card-date">2027.2.6 - 5.9</p>
+<a class="momas-ex-card-overlay" href="https://pref.spec.ed.jp/momas/2027isozaki"><span class="momas-ex-sr-only">磯崎新の版画―建築家が版画をつくること</span></a></article>
+</div>
+</section>
+<section id="momas-ex-2025" class="momas-ex-year">
+<div class="momas-ex-year-head">
+<h2>2025年度</h2>
+</div>
+<div class="momas-ex-grid">
+<article class="momas-ex-card">
+<div class="momas-ex-poster"></div>
+<h3 class="momas-ex-card-title">Nerhol 種蒔きと烏 Misreading Righteousness</h3>
+<p class="momas-ex-card-date">2025.7.12 - 10.13</p>
+<a class="momas-ex-card-overlay" href="https://pref.spec.ed.jp/momas/2025nerhol"><span class="momas-ex-sr-only">Nerhol 種蒔きと烏 Misreading Righteousness</span></a></article>
+<article class="momas-ex-card">
+<div class="momas-ex-poster"></div>
+<h3 class="momas-ex-card-title">野島康三と斎藤与里 ―美を掴む手、美を興す眼</h3>
+<p class="momas-ex-card-date">2025.11.1 - 2026.1.18</p>
+<a class="momas-ex-card-overlay" href="https://pref.spec.ed.jp/momas/2025nojima_yori"><span class="momas-ex-sr-only">野島康三と斎藤与里 ―美を掴む手、美を興す眼</span></a></article>
+<article class="momas-ex-card">
+<div class="momas-ex-poster"></div>
+<h3 class="momas-ex-card-title">コレクションの舞台裏 ―光をあてる、掘りおこす。収蔵品をめぐる7つの試み</h3>
+<p class="momas-ex-card-date">2026.2.7 - 5.10</p>
+<a class="momas-ex-card-overlay" href="https://pref.spec.ed.jp/momas/2026butaiura"><span class="momas-ex-sr-only">コレクションの舞台裏 ―光をあてる、掘りおこす。収蔵品をめぐる7つの試み</span></a></article>
+</div>
+</section>
+<section id="momas-ex-2024" class="momas-ex-year">
+<div class="momas-ex-year-head">
+<h2>2024年度</h2>
+</div>
+<div class="momas-ex-grid">
+<article class="momas-ex-card">
+<div class="momas-ex-poster"></div>
+<h3 class="momas-ex-card-title">吉田克朗展 ―ものに、風景に、世界に触れる</h3>
+<p class="momas-ex-card-date">2024.7.13 - 9.23</p>
+<a class="momas-ex-card-overlay" href="https://pref.spec.ed.jp/momas/2024yoshida-katsuro"><span class="momas-ex-sr-only">吉田克朗展 ―ものに、風景に、世界に触れる</span></a></article>
+<article class="momas-ex-card">
+<div class="momas-ex-poster"></div>
+<h3 class="momas-ex-card-title">没後30年 木下佳通代</h3>
+<p class="momas-ex-card-date">2024.10.12 - 2025.1.13</p>
+<a class="momas-ex-card-overlay" href="https://pref.spec.ed.jp/momas/2024kinoshita-kazuyo"><span class="momas-ex-sr-only">没後30年 木下佳通代</span></a></article>
+<article class="momas-ex-card">
+<div class="momas-ex-poster"></div>
+<h3 class="momas-ex-card-title">メキシコへのまなざし</h3>
+<p class="momas-ex-card-date">2025.2.1 - 5.11</p>
+<a class="momas-ex-card-overlay" href="https://pref.spec.ed.jp/momas/2025eyes-on-mexico"><span class="momas-ex-sr-only">メキシコへのまなざし</span></a></article>
+</div>
+</section>
+<section id="momas-ex-2023" class="momas-ex-year">
+<div class="momas-ex-year-head">
+<h2>2023年度</h2>
+</div>
+<div class="momas-ex-grid">
+<article class="momas-ex-card">
+<div class="momas-ex-poster"></div>
+<h3 class="momas-ex-card-title">横尾龍彦 瞑想の彼方</h3>
+<p class="momas-ex-card-date">2023.7.15 - 9.24</p>
+<a class="momas-ex-card-overlay" href="https://pref.spec.ed.jp/momas/2023yokoo-tatsuhiko"><span class="momas-ex-sr-only">横尾龍彦 瞑想の彼方</span></a></article>
+<article class="momas-ex-card">
+<div class="momas-ex-poster"></div>
+<h3 class="momas-ex-card-title">イン・ビトウィーン</h3>
+<p class="momas-ex-card-date">2023.10.14 - 2024.1.28</p>
+<a class="momas-ex-card-overlay" href="https://pref.spec.ed.jp/momas/2023in-between"><span class="momas-ex-sr-only">イン・ビトウィーン</span></a></article>
+<article class="momas-ex-card">
+<div class="momas-ex-poster"></div>
+<h3 class="momas-ex-card-title">アブソリュート・チェアーズ</h3>
+<p class="momas-ex-card-date">2024.2.17 - 5.12</p>
+<a class="momas-ex-card-overlay" href="https://pref.spec.ed.jp/momas/2023absolute-chairs"><span class="momas-ex-sr-only">アブソリュート・チェアーズ</span></a></article>
+</div>
+</section>
+<section id="momas-ex-2022" class="momas-ex-year">
+<div class="momas-ex-year-head">
+<h2>2022年度</h2>
+</div>
+<div class="momas-ex-grid">
+<article class="momas-ex-card">
+<div class="momas-ex-poster"></div>
+<h3 class="momas-ex-card-title">シアトル&rarr;パリ 田中保とその時代</h3>
+<p class="momas-ex-card-date">2022.7.16 - 10.2</p>
+<a class="momas-ex-card-overlay" href="https://pref.spec.ed.jp/momas/2022tanaka-yasushi"><span class="momas-ex-sr-only">シアトル&rarr;パリ 田中保とその時代</span></a></article>
+<article class="momas-ex-card">
+<div class="momas-ex-poster"></div>
+<h3 class="momas-ex-card-title">桃源郷通行許可証</h3>
+<p class="momas-ex-card-date">2022.10.22 - 2023.1.29</p>
+<a class="momas-ex-card-overlay" href="https://pref.spec.ed.jp/momas/2022tougenkyo"><span class="momas-ex-sr-only">桃源郷通行許可証</span></a></article>
+<article class="momas-ex-card">
+<div class="momas-ex-poster"></div>
+<h3 class="momas-ex-card-title">戸谷成雄 彫刻</h3>
+<p class="momas-ex-card-date">2023.2.25 - 5.14</p>
+<a class="momas-ex-card-overlay" href="https://pref.spec.ed.jp/momas/2022toya-shigeo"><span class="momas-ex-sr-only">戸谷成雄 彫刻</span></a></article>
+</div>
+</section>
+<section id="momas-ex-2021" class="momas-ex-year">
+<div class="momas-ex-year-head">
+<h2>2021年度</h2>
+</div>
+<div class="momas-ex-grid">
+<article class="momas-ex-card">
+<div class="momas-ex-poster"></div>
+<h3 class="momas-ex-card-title">ボイス＋パレルモ</h3>
+<p class="momas-ex-card-date">2021.7.10 - 9.5</p>
+<a class="momas-ex-card-overlay" href="https://pref.spec.ed.jp/momas/beuys-palermo"><span class="momas-ex-sr-only">ボイス＋パレルモ</span></a></article>
+<article class="momas-ex-card">
+<div class="momas-ex-poster"></div>
+<h3 class="momas-ex-card-title">美男におわす</h3>
+<p class="momas-ex-card-date">2021.9.23 - 11.3</p>
+<a class="momas-ex-card-overlay" href="https://pref.spec.ed.jp/momas/handsome-men-they-are"><span class="momas-ex-sr-only">美男におわす</span></a></article>
+<article class="momas-ex-card">
+<div class="momas-ex-poster"></div>
+<h3 class="momas-ex-card-title">大・タイガー立石展 世界を描きつくせ！</h3>
+<p class="momas-ex-card-date">2021.11.16 - 2022.1.16</p>
+<a class="momas-ex-card-overlay" href="https://pref.spec.ed.jp/momas/great-tiger-tateishi"><span class="momas-ex-sr-only">大・タイガー立石展 世界を描きつくせ！</span></a></article>
+<article class="momas-ex-card">
+<div class="momas-ex-poster"></div>
+<h3 class="momas-ex-card-title">開館40周年記念展 扉は開いているか―美術館とコレクション1982-2022</h3>
+<p class="momas-ex-card-date">2022.2.5 - 5.15</p>
+<a class="momas-ex-card-overlay" href="https://pref.spec.ed.jp/momas/is-the-door-open"><span class="momas-ex-sr-only">開館40周年記念展 扉は開いているか―美術館とコレクション1982-2022</span></a></article>
+</div>
+</section>
+<section id="momas-ex-2020" class="momas-ex-year">
+<div class="momas-ex-year-head">
+<h2>2020年度</h2>
+</div>
+<div class="momas-ex-grid">
+<article class="momas-ex-card">
+<div class="momas-ex-poster"></div>
+<h3 class="momas-ex-card-title">New Photographic Objects：写真と映像の物質性</h3>
+<p class="momas-ex-card-date">2020.6.2 - 9.6</p>
+<a class="momas-ex-card-overlay" href="https://pref.spec.ed.jp/momas/page_20200305063201"><span class="momas-ex-sr-only">New Photographic Objects：写真と映像の物質性</span></a></article>
+<article class="momas-ex-card">
+<div class="momas-ex-poster"></div>
+<h3 class="momas-ex-card-title">MEDE SUWARU &minus; 今日みられる椅子</h3>
+<p class="momas-ex-card-date">2020.9.26 - 11.3</p>
+<a class="momas-ex-card-overlay" href="https://pref.spec.ed.jp/momas/MEDE_SUWARU_kyoumirareruisu"><span class="momas-ex-sr-only">MEDE SUWARU &minus; 今日みられる椅子</span></a></article>
+<article class="momas-ex-card">
+<div class="momas-ex-poster"></div>
+<h3 class="momas-ex-card-title">上田 薫</h3>
+<p class="momas-ex-card-date">2020.11.14 - 2021.1.11</p>
+<a class="momas-ex-card-overlay" href="https://pref.spec.ed.jp/momas/ueda_kaoru"><span class="momas-ex-sr-only">上田 薫</span></a></article>
+<article class="momas-ex-card">
+<div class="momas-ex-poster"></div>
+<h3 class="momas-ex-card-title">コレクション ４つの水紋</h3>
+<p class="momas-ex-card-date">2021.3.23 - 5.16</p>
+<a class="momas-ex-card-overlay" href="https://pref.spec.ed.jp/momas/4waterpatterns"><span class="momas-ex-sr-only">コレクション ４つの水紋</span></a></article>
+</div>
+</section>
+<section id="momas-ex-2019" class="momas-ex-year">
+<div class="momas-ex-year-head">
+<h2>2019年度</h2>
+</div>
+<div class="momas-ex-grid">
+<article class="momas-ex-card">
+<div class="momas-ex-poster"></div>
+<h3 class="momas-ex-card-title">ブラジル先住民の椅子</h3>
+<p class="momas-ex-card-date">2019.4.6 - 5.19</p>
+<a class="momas-ex-card-overlay" href="https://pref.spec.ed.jp/momas/2019.4.6-5.19---%E3%83%96%E3%83%A9%E3%82%B8%E3%83%AB%E5%85%88%E4%BD%8F%E6%B0%91%E3%81%AE%E6%A4%85%E5%AD%90"><span class="momas-ex-sr-only">ブラジル先住民の椅子</span></a></article>
+<article class="momas-ex-card">
+<div class="momas-ex-poster"></div>
+<h3 class="momas-ex-card-title">May I Start? 計良宏文の越境するヘアメイク</h3>
+<p class="momas-ex-card-date">2019.7.6 - 9.1</p>
+<a class="momas-ex-card-overlay" href="https://pref.spec.ed.jp/momas/2019.7.6-9.1---May-I-Start--%E8%A8%88%E8%89%AF%E5%AE%8F%E6%96%87%E3%81%AE%E8%B6%8A%E5%A2%83%E3%81%99%E3%82%8B%E3%83%98%E3%82%A2%E3%83%A1%E3%82%A4%E3%82%AF"><span class="momas-ex-sr-only">May I Start? 計良宏文の越境するヘアメイク</span></a></article>
+<article class="momas-ex-card">
+<div class="momas-ex-poster"></div>
+<h3 class="momas-ex-card-title">DECODE/出来事と記録 －ポスト工業化社会の美術</h3>
+<p class="momas-ex-card-date">2019.9.14 - 11.4</p>
+<a class="momas-ex-card-overlay" href="https://pref.spec.ed.jp/momas/2019.9.14-11.4--DECODE-%E5%87%BA%E6%9D%A5%E4%BA%8B%E3%81%A8%E8%A8%98%E9%8C%B2-%EF%BC%8D%E3%83%9D%E3%82%B9%E3%83%88%E5%B7%A5%E6%A5%AD%E5%8C%96%E7%A4%BE%E4%BC%9A%E3%81%AE%E7%BE%8E%E8%A1%93"><span class="momas-ex-sr-only">DECODE/出来事と記録 －ポスト工業化社会の美術</span></a></article>
+<article class="momas-ex-card">
+<div class="momas-ex-poster"></div>
+<h3 class="momas-ex-card-title">ニューヨーク・アートシーン</h3>
+<p class="momas-ex-card-date">2019.11.14 - 2020.1.19</p>
+<a class="momas-ex-card-overlay" href="https://pref.spec.ed.jp/momas/2019.11.14-2020.1.19-%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%A8%E3%83%BC%E3%82%AF%E3%83%BB%E3%82%A2%E3%83%BC%E3%83%88%E3%82%B7%E3%83%BC%E3%83%B3-"><span class="momas-ex-sr-only">ニューヨーク・アートシーン</span></a></article>
+<article class="momas-ex-card">
+<div class="momas-ex-poster"></div>
+<h3 class="momas-ex-card-title">森田恒友展</h3>
+<p class="momas-ex-card-date">2020.2.1 - 3.22</p>
+<a class="momas-ex-card-overlay" href="https://pref.spec.ed.jp/momas/2020.2.1-3.22--%E6%A3%AE%E7%94%B0%E6%81%92%E5%8F%8B%E5%B1%95"><span class="momas-ex-sr-only">森田恒友展</span></a></article>
+</div>
+</section>
+<section id="momas-ex-2018" class="momas-ex-year">
+<div class="momas-ex-year-head">
+<h2>2018年度</h2>
+</div>
+<div class="momas-ex-grid">
+<article class="momas-ex-card">
+<div class="momas-ex-poster"></div>
+<h3 class="momas-ex-card-title">モダンアート再訪 福岡市美術館コレクション展</h3>
+<p class="momas-ex-card-date">2018.4.7 - 5.20</p>
+<a class="momas-ex-card-overlay" href="https://pref.spec.ed.jp/momas/2018.4.7---5.20%E3%80%80%E3%83%A2%E3%83%80%E3%83%B3%E3%82%A2%E3%83%BC%E3%83%88%E5%86%8D%E8%A8%AA%E3%80%80%E7%A6%8F%E5%B2%A1%E5%B8%82%E7%BE%8E%E8%A1%93%E9%A4%A8%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E5%B1%95"><span class="momas-ex-sr-only">モダンアート再訪 福岡市美術館コレクション展</span></a></article>
+<article class="momas-ex-card">
+<div class="momas-ex-poster"></div>
+<h3 class="momas-ex-card-title">浦沢直樹展 描いて描いて描きまくる</h3>
+<p class="momas-ex-card-date">2018.7.7 - 9.2</p>
+<a class="momas-ex-card-overlay" href="https://pref.spec.ed.jp/momas/2018.7.7---9.2%E3%80%80%E6%B5%A6%E6%B2%A2%E7%9B%B4%E6%A8%B9%E5%B1%95%E3%80%80%E6%8F%8F%E3%81%84%E3%81%A6%E6%8F%8F%E3%81%84%E3%81%A6%E6%8F%8F%E3%81%8D%E3%81%BE%E3%81%8F%E3%82%8B"><span class="momas-ex-sr-only">浦沢直樹展 描いて描いて描きまくる</span></a></article>
+<article class="momas-ex-card">
+<div class="momas-ex-poster"></div>
+<h3 class="momas-ex-card-title">阿部展也ーあくなき越境者</h3>
+<p class="momas-ex-card-date">2018.9.15 - 11.4</p>
+<a class="momas-ex-card-overlay" href="https://pref.spec.ed.jp/momas/2018.9.15---11.4%E3%80%80%E9%98%BF%E9%83%A8%E5%B1%95%E4%B9%9F%E3%83%BC%E3%81%82%E3%81%8F%E3%81%AA%E3%81%8D%E8%B6%8A%E5%A2%83%E8%80%85"><span class="momas-ex-sr-only">阿部展也ーあくなき越境者</span></a></article>
+<article class="momas-ex-card">
+<div class="momas-ex-poster"></div>
+<h3 class="momas-ex-card-title">辰野登恵子展</h3>
+<p class="momas-ex-card-date">2018.11.14 - 2019.1.20</p>
+<a class="momas-ex-card-overlay" href="https://pref.spec.ed.jp/momas/2018.11.14---2019.1.20%E3%80%80%E8%BE%B0%E9%87%8E%E7%99%BB%E6%81%B5%E5%AD%90%E5%B1%95"><span class="momas-ex-sr-only">辰野登恵子展</span></a></article>
+<article class="momas-ex-card">
+<div class="momas-ex-poster"></div>
+<h3 class="momas-ex-card-title">インポッシブル・アーキテクチャー</h3>
+<p class="momas-ex-card-date">2019.2.2 - 3.24</p>
+<a class="momas-ex-card-overlay" href="https://pref.spec.ed.jp/momas/2019.2.2---3.24%E3%80%80%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%83%E3%82%B7%E3%83%96%E3%83%AB%E3%83%BB%E3%82%A2%E3%83%BC%E3%82%AD%E3%83%86%E3%82%AF%E3%83%81%E3%83%A3%E3%83%BC"><span class="momas-ex-sr-only">インポッシブル・アーキテクチャー</span></a></article>
+</div>
+</section>
+<section id="momas-ex-2017" class="momas-ex-year">
+<div class="momas-ex-year-head">
+<h2>2017年度</h2>
+</div>
+<div class="momas-ex-grid">
+<article class="momas-ex-card">
+<div class="momas-ex-poster"></div>
+<h3 class="momas-ex-card-title">ロシア科学アカデミー図書館所蔵 川原慶賀の植物図譜</h3>
+<p class="momas-ex-card-date">2017.4.8 - 5.21</p>
+<a class="momas-ex-card-overlay" href="https://pref.spec.ed.jp/momas/2017.4.8---5.21%E3%80%80%E3%83%AD%E3%82%B7%E3%82%A2%E7%A7%91%E5%AD%A6%E3%82%A2%E3%82%AB%E3%83%87%E3%83%9F%E3%83%BC%E5%9B%B3%E6%9B%B8%E9%A4%A8%E6%89%80%E8%94%B5%E3%80%80%E5%B7%9D%E5%8E%9F%E6%85%B6%E8%B3%80%E3%81%AE%E6%A4%8D%E7%89%A9%E5%9B%B3%E8%AD%9C"><span class="momas-ex-sr-only">ロシア科学アカデミー図書館所蔵 川原慶賀の植物図譜</span></a></article>
+<article class="momas-ex-card">
+<div class="momas-ex-poster"></div>
+<h3 class="momas-ex-card-title">遠藤利克展&mdash;聖性の考古学</h3>
+<p class="momas-ex-card-date">2017.7.15 - 8.31</p>
+<a class="momas-ex-card-overlay" href="https://pref.spec.ed.jp/momas/2017.7.15---8.31%E3%80%80%E9%81%A0%E8%97%A4%E5%88%A9%E5%85%8B%E5%B1%95%E2%80%94%E8%81%96%E6%80%A7%E3%81%AE%E8%80%83%E5%8F%A4%E5%AD%A6"><span class="momas-ex-sr-only">遠藤利克展&mdash;聖性の考古学</span></a></article>
+<article class="momas-ex-card">
+<div class="momas-ex-poster"></div>
+<h3 class="momas-ex-card-title">駒井哲郎 夢の散策者</h3>
+<p class="momas-ex-card-date">2017.9.12 - 10.9</p>
+<a class="momas-ex-card-overlay" href="https://pref.spec.ed.jp/momas/2017.9.12---10.9%E3%80%80%E9%A7%92%E4%BA%95%E5%93%B2%E9%83%8E%E3%80%80%E5%A4%A2%E3%81%AE%E6%95%A3%E7%AD%96%E8%80%85"><span class="momas-ex-sr-only">駒井哲郎 夢の散策者</span></a></article>
+<article class="momas-ex-card">
+<div class="momas-ex-poster"></div>
+<h3 class="momas-ex-card-title">開館35周年記念展 ディエゴ・リベラの時代</h3>
+<p class="momas-ex-card-date">2017.10.21 - 12.10</p>
+<a class="momas-ex-card-overlay" href="https://pref.spec.ed.jp/momas/2017.10.21---12.10%E3%80%80%E9%96%8B%E9%A4%A835%E5%91%A8%E5%B9%B4%E8%A8%98%E5%BF%B5%E5%B1%95%E3%80%80%E3%83%87%E3%82%A3%E3%82%A8%E3%82%B4%E3%83%BB%E3%83%AA%E3%83%99%E3%83%A9%E3%81%AE%E6%99%82%E4%BB%A3"><span class="momas-ex-sr-only">開館35周年記念展 ディエゴ・リベラの時代</span></a></article>
+<article class="momas-ex-card">
+<div class="momas-ex-poster"></div>
+<h3 class="momas-ex-card-title">版画の景色 現代版画センターの軌跡</h3>
+<p class="momas-ex-card-date">2018.1.16 - 3.25</p>
+<a class="momas-ex-card-overlay" href="https://pref.spec.ed.jp/momas/2018.1.16---3.25%E3%80%80%E7%89%88%E7%94%BB%E3%81%AE%E6%99%AF%E8%89%B2%E3%80%80%E7%8F%BE%E4%BB%A3%E7%89%88%E7%94%BB%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E3%81%AE%E8%BB%8C%E8%B7%A1"><span class="momas-ex-sr-only">版画の景色 現代版画センターの軌跡</span></a></article>
+</div>
+</section>
+<section id="momas-ex-past" class="momas-ex-past">
+<h2 class="momas-ex-past-title">過去の企画展</h2>
+<p class="momas-ex-past-lead">2016年度以前の企画展は、年代ごとに開いてご覧いただけます。<br /> <span class="momas-ex-past-note">詳細ページが残っていない展覧会は、展覧会名と会期のみ掲載しています。</span></p>
+<details class="momas-ex-details"> <summary>2016〜2010年度</summary>
+<div class="momas-ex-details-body">
+<section class="momas-ex-past-year">
+<div class="momas-ex-past-year-head">
+<h3>2016年度</h3>
+</div>
+<ul class="momas-ex-old-list">
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2016.4.5---5.22%E3%80%80%E3%82%B8%E3%83%A3%E3%83%83%E3%82%AF%EF%BC%9D%E3%82%A2%E3%83%B3%E3%83%AA%E3%83%BB%E3%83%A9%E3%83%AB%E3%83%86%E3%82%A3%E3%83%BC%E3%82%B0-%E5%B9%B8%E3%81%9B%E3%81%AE%E7%9E%AC%E9%96%93%E3%82%92%E3%81%A4%E3%81%8B%E3%81%BE%E3%81%88%E3%81%A6"> <span class="momas-ex-old-title">ジャック＝アンリ・ラルティーグ 幸せの瞬間をつかまえて</span> <span class="momas-ex-old-date">2016.4.5 - 5.22</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2016.7.9---9.4%E3%80%80%E7%AB%B9%E5%B2%A1%E9%9B%84%E4%BA%8C-%E5%8F%B0%E5%BA%A7%E3%81%8B%E3%82%89%E7%A9%BA%E9%96%93%E3%81%B8"> <span class="momas-ex-old-title">竹岡雄二 台座から空間へ</span> <span class="momas-ex-old-date">2016.7.9 - 9.4</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2016.9.17---11.14%E3%80%80NEW-VISION-SAITAMA-5%E3%80%80%E8%BF%AB%E3%82%8A%E5%87%BA%E3%81%99%E8%BA%AB%E4%BD%93"> <span class="momas-ex-old-title">NEW VISION SAITAMA 5 迫り出す身体</span> <span class="momas-ex-old-date">2016.9.17 - 11.14</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2016.11.23---2017.1.29%E3%80%80%E6%97%A5%E6%9C%AC%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E3%82%AD%E3%83%A5%E3%83%93%E3%82%B9%E3%83%A0%EF%BC%8D%E3%83%94%E3%82%AB%E3%82%BD%E3%83%BB%E3%82%A4%E3%83%B3%E3%83%91%E3%82%AF%E3%83%88"> <span class="momas-ex-old-title">日本におけるキュビスム－ピカソ・インパクト</span> <span class="momas-ex-old-date">2016.11.23 - 2017.1.29</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2017.2.11---3.26%E3%80%80%E3%82%AB%E3%83%83%E3%82%B5%E3%83%B3%E3%83%89%E3%83%AB%E3%83%BB%E3%83%9D%E3%82%B9%E3%82%BF%E3%83%BC%E5%B1%95-%E3%82%B0%E3%83%A9%E3%83%95%E3%82%A3%E3%82%BA%E3%83%A0%E3%81%AE%E9%9D%A9%E5%91%BD"> <span class="momas-ex-old-title">カッサンドル・ポスター展 グラフィズムの革命</span> <span class="momas-ex-old-date">2017.2.11 - 3.26</span> </a></li>
+</ul>
+</section>
+<section class="momas-ex-past-year">
+<div class="momas-ex-past-year-head">
+<h3>2015年度</h3>
+</div>
+<ul class="momas-ex-old-list">
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2015.4.11---5.24%E3%80%80private--private%EF%BC%8D%E3%82%8F%E3%81%9F%E3%81%97%E3%82%92%E3%81%B2%E3%82%89%E3%81%8F%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3"> <span class="momas-ex-old-title">private, private－わたしをひらくコレクション</span> <span class="momas-ex-old-date">2015.4.11 - 5.24</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2015.7.4---9.6%E3%80%80%E5%8B%95%E3%81%8F%E3%80%81%E5%85%89%E3%82%8B%E3%80%81%E7%9B%AE%E3%81%8C%E3%81%BE%E3%82%8F%E3%82%8B%EF%BC%81%E3%82%AD%E3%83%8D%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%83%BB%E3%82%A2%E3%83%BC%E3%83%88"> <span class="momas-ex-old-title">動く、光る、目がまわる！キネティック・アート</span> <span class="momas-ex-old-date">2015.7.4 - 9.6</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2015.9.19---11.3%E3%80%80%E3%81%99%E3%81%94%E3%81%84%E3%81%9E%E3%80%81%E3%81%93%E3%82%8C%E3%81%AF%EF%BC%81"> <span class="momas-ex-old-title">すごいぞ、これは！</span> <span class="momas-ex-old-date">2015.9.19 - 11.3</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2015.11.14---2016.1.31%E3%80%80%E6%97%85%E3%81%A8%E8%8A%B8%E8%A1%93%EF%BC%8D%E7%99%BA%E8%A6%8B%E3%83%BB%E9%A9%9A%E7%95%B0%E3%83%BB%E5%A4%A2%E6%83%B3"> <span class="momas-ex-old-title">旅と芸術－発見・驚異・夢想</span> <span class="momas-ex-old-date">2015.11.14 - 2016.1.31</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2016.2.11---3.27%E3%80%80%E5%8E%9F%E7%94%B0%E7%9B%B4%E6%AC%A1%E9%83%8E%E5%B1%95%EF%BC%8D%E8%A5%BF%E6%B4%8B%E7%94%BB%E3%81%AF%E7%9B%8A%E3%80%85%E5%A5%A8%E5%8A%B1%E3%81%99%E3%81%B9%E3%81%97"> <span class="momas-ex-old-title">原田直次郎展－西洋画は益々奨励すべし</span> <span class="momas-ex-old-date">2016.2.11 - 3.27</span> </a></li>
+</ul>
+</section>
+<section class="momas-ex-past-year">
+<div class="momas-ex-past-year-head">
+<h3>2014年度</h3>
+</div>
+<ul class="momas-ex-old-list">
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2014-4-5---5-18%E3%80%80%E3%83%94%E3%82%AB%E3%82%BD%E3%81%AE%E9%99%B6%E8%8A%B8"> <span class="momas-ex-old-title">ピカソの陶芸&mdash;地中海にはぐくまれて</span> <span class="momas-ex-old-date">2014.4.5 - 5.18</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2014.7.5---8.31%E3%80%80%E6%88%A6%E5%BE%8C%E6%97%A5%E6%9C%AC%E4%BD%8F%E5%AE%85%E4%BC%9D%E8%AA%AC%E2%80%94%E6%8C%91%E7%99%BA%E3%81%99%E3%82%8B%E5%AE%B6%E3%83%BB%E5%86%85%E7%9C%81%E3%81%99%E3%82%8B%E5%AE%B6"> <span class="momas-ex-old-title">戦後日本住宅伝説&mdash;挑発する家・内省する家</span> <span class="momas-ex-old-date">2014.7.5 - 8.31</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2014.12.23---2015.1.8%E3%80%80%E5%9F%BC%E7%8E%89%E7%9C%8C%E7%AB%8B%E8%BF%91%E4%BB%A3%E7%BE%8E%E8%A1%93%E9%A4%A8%E3%81%AE%E3%83%9D%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%BB%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3%E5%B1%95"> <span class="momas-ex-old-title">埼玉県立近代美術館のポスター・デザイン展</span> <span class="momas-ex-old-date">2014.12.23 - 2015.1.8</span> </a></li>
+</ul>
+</section>
+<section class="momas-ex-past-year">
+<div class="momas-ex-past-year-head">
+<h3>2013年度</h3>
+</div>
+<ul class="momas-ex-old-list">
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2013-4-4---5-19%E3%80%80%E3%81%9F%E3%81%BE%E3%82%82%E3%81%AE-%E5%9F%BC%E7%8E%89%E7%9C%8C%E7%AB%8B%E8%BF%91%E4%BB%A3%E7%BE%8E%E8%A1%93%E9%A4%A8%E5%A4%A7%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E5%B1%95"> <span class="momas-ex-old-title">たまもの 埼玉県立近代美術館大コレクション展</span> <span class="momas-ex-old-date">2013.4.4 - 5.19</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2013-7-6---9-1%E3%80%80%E6%B5%AE%E9%81%8A%E3%81%99%E3%82%8B%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3-%E3%83%BC-%E5%80%89%E4%BF%A3%E5%8F%B2%E6%9C%97%E3%81%A8%E3%81%A8%E3%82%82%E3%81%AB"> <span class="momas-ex-old-title">浮遊するデザイン 倉俣史朗とともに</span> <span class="momas-ex-old-date">2013.7.6 - 9.1</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2013-9-25---10-20%E3%80%80%E5%9F%BC%E7%8E%89%E7%9C%8C%E7%AB%8B%E8%BF%91%E4%BB%A3%E7%BE%8E%E8%A1%93%E9%A4%A8%E3%81%AE%E3%83%9D%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%BB%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3"> <span class="momas-ex-old-title">埼玉県立近代美術館のポスター・デザイン</span> <span class="momas-ex-old-date">2013.9.25 - 10.20</span> </a></li>
+</ul>
+</section>
+<section class="momas-ex-past-year">
+<div class="momas-ex-past-year-head">
+<h3>2012年度</h3>
+</div>
+<ul class="momas-ex-old-list">
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2012-4-14---5-20%E3%80%80%E8%8D%89%E9%96%93%E5%BD%8C%E7%94%9F-%E6%B0%B8%E9%81%A0%E3%81%AE%E6%B0%B8%E9%81%A0%E3%81%AE%E6%B0%B8%E9%81%A0"> <span class="momas-ex-old-title">草間彌生 永遠の永遠の永遠</span> <span class="momas-ex-old-date">2012.4.14 - 5.20</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2012-9-15-%EF%BC%BB%E5%9C%9F%EF%BC%BD---11-11-%EF%BC%BB%E6%97%A5%EF%BC%BD%E9%96%8B%E9%A4%A830%E5%91%A8%E5%B9%B4%E8%A8%98%E5%BF%B5%E5%B1%95%E3%80%80%E6%97%A5%E6%9C%AC%E3%81%AE70%E5%B9%B4%E4%BB%A3-1968-1982-1"> <span class="momas-ex-old-title">ウルトラマン・アート！ 時代と創造</span> <span class="momas-ex-old-date">2012.7.7 - 9.2</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2012-9-15---11-11%E3%80%80%E9%96%8B%E9%A4%A830%E5%91%A8%E5%B9%B4%E8%A8%98%E5%BF%B5%E5%B1%95-%E6%97%A5%E6%9C%AC%E3%81%AE70%E5%B9%B4%E4%BB%A3-1968-1982"> <span class="momas-ex-old-title">開館30周年記念展 日本の70年代 1968-1982</span> <span class="momas-ex-old-date">2012.9.15 - 11.11</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2012-11-17---2013-1-14%E3%80%80%E4%B8%B8%E6%B2%BC%E8%8A%B8%E8%A1%93%E3%81%AE%E6%A3%AE%E6%89%80%E8%94%B5-%E3%83%99%E3%83%B3%E3%83%BB%E3%82%B7%E3%83%A3%E3%83%BC%E3%83%B3%E5%B1%95"> <span class="momas-ex-old-title">丸沼芸術の森所蔵 ベン・シャーン展</span> <span class="momas-ex-old-date">2012.11.17 - 2013.1.14</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2013-1-22---3-25%E3%80%80%E3%83%9D%E3%83%BC%E3%83%AB%E3%83%BB%E3%83%87%E3%83%AB%E3%83%B4%E3%82%A9%E3%83%BC%E5%B1%95-%E5%A4%A2%E3%82%92%E3%82%81%E3%81%90%E3%82%8B%E6%97%85"> <span class="momas-ex-old-title">ポール・デルヴォー展 夢をめぐる旅</span> <span class="momas-ex-old-date">2013.1.22 - 3.24</span> </a></li>
+</ul>
+</section>
+<section class="momas-ex-past-year">
+<div class="momas-ex-past-year-head">
+<h3>2011年度</h3>
+</div>
+<ul class="momas-ex-old-list">
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2011-4-9---5-15%E3%80%80%E3%82%A2%E3%83%BC%E3%83%AB%E3%83%BB%E3%83%96%E3%83%AA%E3%83%A5%E3%83%83%E3%83%88%E3%83%BB%E3%82%B8%E3%83%A3%E3%83%9D%E3%83%8D%E5%B1%95"> <span class="momas-ex-old-title">アール・ブリュット・ジャポネ展</span> <span class="momas-ex-old-date">2011.4.9 - 5.15</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2011-7-2---8-28%E3%80%80%E5%BD%AB%E5%88%BB%E5%AE%B6%E3%82%A8%E3%83%AB%E3%83%BB%E3%82%A2%E3%83%8A%E3%83%84%E3%82%A4%E3%81%AE%E3%82%A2%E3%83%95%E3%83%AA%E3%82%AB"> <span class="momas-ex-old-title">彫刻家エル・アナツイのアフリカ</span> <span class="momas-ex-old-date">2011.7.2 - 8.28</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2011-9-10---11-6%E3%80%80%E7%94%9F%E8%AA%95100%E5%B9%B4%E8%A8%98%E5%BF%B5-%E7%91%9B%E4%B9%9D%E5%B1%95"> <span class="momas-ex-old-title">生誕100年記念 瑛九展</span> <span class="momas-ex-old-date">2011.9.10 - 11.6</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2011-11-12---2012-2-5%E3%80%80%E3%82%A2%E3%83%B3%E3%83%AA%E3%83%BB%E3%83%AB%E3%83%BB%E3%82%B7%E3%83%80%E3%83%8D%E3%83%AB%E5%B1%95"> <span class="momas-ex-old-title">アンリ・ル・シダネル展</span> <span class="momas-ex-old-date">2011.11.12 - 2012.2.5</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2012-2-11---3-24%E3%80%80%E6%B8%85%E6%B0%B4%E6%99%83%E3%83%BB%E5%90%89%E9%87%8E%E8%BE%B0%E6%B5%B7-%E6%BC%86%E9%BB%92%E3%81%AE%E5%BD%BC%E6%96%B9-%E7%8A%AC%E3%81%AE%E8%A1%8C%E6%96%B9"> <span class="momas-ex-old-title">清水晃・吉野辰海 漆黒の彼方/犬の行方</span> <span class="momas-ex-old-date">2012.2.11 - 3.25</span> </a></li>
+</ul>
+</section>
+<section class="momas-ex-past-year">
+<div class="momas-ex-past-year-head">
+<h3>2010年度</h3>
+</div>
+<ul class="momas-ex-old-list">
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/202010-4-7---5-16%E3%80%80%E5%B1%B1%E6%9C%AC%E5%AE%B9%E5%AD%90%E3%81%AE%E3%83%AF%E3%83%B3%E3%83%80%E3%83%BC%E3%83%A9%E3%83%B3%E3%83%89"> <span class="momas-ex-old-title">山本容子のワンダーランド</span> <span class="momas-ex-old-date">2010.4.7 - 5.16</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2010-7-10---9-12%E3%80%80%E3%82%B9%E3%82%A6%E3%82%A3%E3%83%B3%E3%82%AE%E3%83%B3%E3%83%BB%E3%83%AD%E3%83%B3%E3%83%89%E3%83%B3-50%E2%80%99s%E2%80%9560%E2%80%99s"> <span class="momas-ex-old-title">スウィンギン・ロンドン 50&rsquo;s―60&rsquo;s</span> <span class="momas-ex-old-date">2010.7.10 - 9.12</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/202010-9-25---12-12%E3%80%80%E4%B8%B8%E6%B2%BC%E8%8A%B8%E8%A1%93%E3%81%AE%E6%A3%AE%E6%89%80%E8%94%B5-%E3%82%A2%E3%83%B3%E3%83%89%E3%83%AA%E3%83%A5%E3%83%BC%E3%83%BB%E3%83%AF%E3%82%A4%E3%82%A8%E3%82%B9%E5%B1%95"> <span class="momas-ex-old-title">丸沼芸術の森所蔵 アンドリュー・ワイエス展</span> <span class="momas-ex-old-date">2010.9.25 - 12.12</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2010-12-18---2011-1-23%E3%80%80%E6%A4%8D%E7%94%B0%E6%AD%A3%E6%B2%BB%E5%86%99%E7%9C%9F%E5%B1%95"> <span class="momas-ex-old-title">植田正治写真展</span> <span class="momas-ex-old-date">2010.12.18 - 2011.1.23</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2011-1-29---3-21%E3%80%80New-Vision-Saitama-4-%EF%BC%8D%E9%9D%99%E8%A6%B3%E3%81%99%E3%82%8B%E3%82%A4%E3%83%A1%E3%83%BC%E3%82%B8%EF%BC%8D"> <span class="momas-ex-old-title">New Vision Saitama 4 －静観するイメージ－</span> <span class="momas-ex-old-date">2011.1.29 - 3.21</span> </a></li>
+</ul>
+</section>
+</div>
+</details></section>
+</div>	</div>
+</section>
+<section id="frame-341" class="frame panel-none nc-content-list plugin-announcements">
+	<div class="panel-body block">
+	<div class="momas-exhibitions momas-exhibitions--part2"><details class="momas-ex-details"> <summary>2009〜2000年度</summary>
+<div class="momas-ex-details-body">
+<section class="momas-ex-past-year">
+<div class="momas-ex-past-year-head">
+<h3>2009年度</h3>
+</div>
+<ul class="momas-ex-old-list">
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2009-4-4---5-17%E3%80%80%E7%BE%8E%E8%A1%93%E9%A4%A8%E3%81%AB%E8%A1%8C%E3%81%93%E3%81%86%EF%BC%81-%E3%83%87%E3%82%A3%E3%83%83%E3%82%AF%E3%83%BB%E3%83%96%E3%83%AB%E3%83%BC%E3%83%8A%E3%81%AB%E5%AD%A6%E3%81%B6"> <span class="momas-ex-old-title">美術館に行こう！ディック・ブルーナに学ぶモダンアートの楽しみ方</span> <span class="momas-ex-old-date">2009.4.4 - 5.17</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2009-7-18---9-23%E3%80%80%E9%95%B7%E6%BE%A4%E8%8B%B1%E4%BF%8A%E5%B1%95-%EF%BC%8D%E3%82%AA%E3%83%BC%E3%83%AD%E3%83%A9%E3%81%AE%E5%90%91%E3%81%8B%E3%81%86%E6%89%80"> <span class="momas-ex-old-title">長澤英俊展 －オーロラの向かう所</span> <span class="momas-ex-old-date">2009.7.18 - 9.23</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2009-10-10---12-6%E3%80%80%E3%83%AD%E3%82%B7%E3%82%A2%E3%81%AE%E5%A4%A2-1917-1937"> <span class="momas-ex-old-title">ロシアの夢 1917-1937 革命から生活へ－ロシア・アヴァンギャルドのデザイン</span> <span class="momas-ex-old-date">2009.10.10 - 12.6</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2009-12-15---2010-2-14%E3%80%80%E5%B0%8F%E6%9D%91%E9%9B%AA%E5%B2%B1%E3%81%A8%E3%81%9D%E3%81%AE%E6%99%82%E4%BB%A3"> <span class="momas-ex-old-title">小村雪岱とその時代－粋でモダンで繊細で－</span> <span class="momas-ex-old-date">2009.12.15 - 2010.2.14</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2010-2-20---3-28%E3%80%80%E7%89%88%E7%94%BB%E3%81%AB%E8%A6%8B%E3%82%8B%E5%8D%B0%E8%B1%A1%E6%B4%BE-%E9%99%BD%E3%81%AE%E3%81%82%E3%81%9F%E3%82%8B%E5%8D%88%E5%BE%8C%E3%80%81%E5%A4%A9%E4%BD%BF%E3%81%AE%E6%8C%87%E3%81%8C%E3%81%9D%E3%81%A3%E3%81%A8"> <span class="momas-ex-old-title">版画に見る印象派 陽のあたる午後、天使の指がそっと</span> <span class="momas-ex-old-date">2010.2.20 - 3.28</span> </a></li>
+</ul>
+</section>
+<section class="momas-ex-past-year">
+<div class="momas-ex-past-year-head">
+<h3>2008年度</h3>
+</div>
+<ul class="momas-ex-old-list">
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2008-4-5---5-18%E3%80%80%E3%81%84%E3%81%A8%E3%82%82%E7%BE%8E%E3%81%97%E3%81%8D%E8%A5%BF%E6%B4%8B%E7%89%88%E7%94%BB%E3%81%AE%E4%B8%96%E7%95%8C"> <span class="momas-ex-old-title">いとも美しき西洋版画の世界</span> <span class="momas-ex-old-date">2008.4.5 - 5.18</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2008-7-5---8-31%E3%80%80%E4%B8%B8%E6%9C%A8%E3%82%B9%E3%83%9E%E5%B1%95-%EF%BC%8D%E6%A8%B9%E3%83%BB%E8%8A%B1%E3%83%BB%E7%94%9F%E3%81%8D%E3%82%82%E3%81%AE%E3%82%92%E8%AC%B3%E3%81%86%EF%BC%8D"> <span class="momas-ex-old-title">丸木スマ展 －樹・花・生きものを謳う－</span> <span class="momas-ex-old-date">2008.7.5 - 8.31</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2008-9-13---11-3%E3%80%80%E3%82%A2%E3%83%BC%E3%83%84%E3%83%BB%E3%82%A2%E3%83%B3%E3%83%89%E3%83%BB%E3%82%AF%E3%83%A9%E3%83%95%E3%83%84%E3%80%88%E3%82%A4%E3%82%AE%E3%83%AA%E3%82%B9%E3%83%BB%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB%E3%80%89%E5%B1%95"> <span class="momas-ex-old-title">アーツ・アンド・クラフツ〈イギリス・アメリカ〉展</span> <span class="momas-ex-old-date">2008.9.13 - 11.3</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2008-11-14---2009-1-25%E3%80%80%E9%83%BD%E5%B8%82%E3%82%92%E5%89%B5%E3%82%8B%E5%BB%BA%E7%AF%89%E3%81%B8%E3%81%AE%E6%8C%91%E6%88%A6"> <span class="momas-ex-old-title">都市を創る建築への挑戦</span> <span class="momas-ex-old-date">2008.11.14 - 2009.1.25</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2009.2.7---3.22%E3%80%80%E9%9D%92%E6%98%A5%E3%81%AE%E3%83%AD%E3%82%B7%E3%82%A2%E3%83%BB%E3%82%A2%E3%83%B4%E3%82%A1%E3%83%B3%E3%82%AE%E3%83%A3%E3%83%AB%E3%83%89"> <span class="momas-ex-old-title">青春のロシア・アヴァンギャルド</span> <span class="momas-ex-old-date">2009.2.7 - 3.22</span> </a></li>
+</ul>
+</section>
+<section class="momas-ex-past-year">
+<div class="momas-ex-past-year-head">
+<h3>2007年度</h3>
+</div>
+<ul class="momas-ex-old-list">
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2007-4-7---5-20%E3%80%80%E6%BE%81%E6%BE%A4%E9%BE%8D%E5%BD%A6-%E3%83%BC%E5%B9%BB%E6%83%B3%E7%BE%8E%E8%A1%93%E9%A4%A8%E3%83%BC"> <span class="momas-ex-old-title">澁澤龍彦 ー幻想美術館ー</span> <span class="momas-ex-old-date">2007.4.7 - 5.20</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2007-7-14---10-8%E3%80%80%E5%8B%85%E4%BD%BF%E6%B2%B3%E5%8E%9F%E5%AE%8F%E5%B1%95"> <span class="momas-ex-old-title">勅使河原宏展―限りなき越境の軌跡―</span> <span class="momas-ex-old-date">2007.7.14 - 10.8</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2007-10-27---12-16%E3%80%80%E9%96%8B%E9%A4%A825%E5%91%A8%E5%B9%B4%E8%A8%98%E5%BF%B5%E5%B1%95-%E7%94%B0%E5%9C%92%E8%AE%83%E6%AD%8C"> <span class="momas-ex-old-title">開館25周年記念展 田園讃歌－近代絵画に見る自然と人間</span> <span class="momas-ex-old-date">2007.10.27 - 12.16</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2007-12-26---2008-1-14%E3%80%80New-Vision-Saitama-3-%EF%BC%8D7%E3%81%A4%E3%81%AE%E7%9C%BC-%C3%97-7%E3%81%A4%E3%81%AE%E4%BD%9C%E6%B3%95%E3%83%BC"> <span class="momas-ex-old-title">New Vision Saitama 3 －7つの眼 &times; 7つの作法－</span> <span class="momas-ex-old-date">2007.12.26 - 2008.1.27</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2008-2-2---3-23%E3%80%80%E6%B2%A1%E5%BE%8C30%E5%B9%B4-%E7%86%8A%E8%B0%B7%E5%AE%88%E4%B8%80%E5%B1%95-%E3%83%BC%E5%A4%A9%E4%B8%8E%E3%81%AE%E8%89%B2%E5%BD%A9-%E7%A9%B6%E6%A5%B5%E3%81%AE%E3%81%8B%E3%81%9F%E3%81%A1%E3%83%BC"> <span class="momas-ex-old-title">没後30年 熊谷守一展－天与の色彩 究極のかたち－</span> <span class="momas-ex-old-date">2008.2.2 - 3.23</span> </a></li>
+</ul>
+</section>
+<section class="momas-ex-past-year">
+<div class="momas-ex-past-year-head">
+<h3>2006年度</h3>
+</div>
+<ul class="momas-ex-old-list">
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2006-4-5---5-21%E3%80%80%E3%83%9B%E3%83%AB%E3%82%B9%E3%83%88%E3%83%BB%E3%83%A4%E3%83%B3%E3%82%BB%E3%83%B3%E5%B1%95-%EF%BC%8D%E5%8C%97%E6%96%8E%E3%81%B8%E3%81%AE%E3%81%BE%E3%81%AA%E3%81%96%E3%81%97%EF%BC%8D"> <span class="momas-ex-old-title">ホルスト・ヤンセン展－北斎へのまなざし－</span> <span class="momas-ex-old-date">2006.4.5 - 5.21</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2006-7-8---9-24%E3%80%80%E3%83%9E%E3%83%B3%E3%83%80%E3%83%A9%E5%B1%95-%EF%BC%8D%E3%83%81%E3%83%99%E3%83%83%E3%83%88%E3%83%BB%E3%83%8D%E3%83%91%E3%83%BC%E3%83%AB%E3%81%AE%E4%BB%8F%E3%81%9F%E3%81%A1%EF%BC%8D"> <span class="momas-ex-old-title">マンダラ展─チベット・ネパールの仏たち─</span> <span class="momas-ex-old-date">2006.7.8 - 9.24</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2006-10-7---12-24%E3%80%80%E7%BE%8E%E8%A1%93%E9%A4%A8%E3%81%AF%E7%99%BD%E4%BA%9C%E7%B4%80%E3%81%AE%E5%A4%A2%E3%82%92%E8%A6%8B%E3%82%8B"> <span class="momas-ex-old-title">美術館は白亜紀の夢を見る</span> <span class="momas-ex-old-date">2006.10.7 - 12.24</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2007-1-6---2-12%E3%80%80%E5%B7%B4%E9%87%8C%E6%86%A7%E6%86%AC-%EF%BC%8D%E3%82%A8%E3%82%B3%E3%83%BC%E3%83%AB%E3%83%BB%E3%83%89%E3%83%BB%E3%83%91%E3%83%AA%E3%81%A8%E6%97%A5%E6%9C%AC%E3%81%AE%E7%94%BB%E5%AE%B6%E3%81%9F%E3%81%A1"> <span class="momas-ex-old-title">巴里憧憬－エコール・ド・パリと日本の画家たち－</span> <span class="momas-ex-old-date">2007.1.6 - 2.12</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2007-2-21---3-25%E3%80%80%E3%82%B7%E3%83%A5%E3%83%AB%E3%83%AC%E3%82%A2%E3%83%AA%E3%82%B9%E3%83%A0%E5%B1%95-%EF%BC%8D%E8%AC%8E%E3%82%92%E3%82%81%E3%81%90%E3%82%8B%E4%B8%8D%E6%80%9D%E8%AD%B0%E3%81%AA%E6%97%85%EF%BC%8D"> <span class="momas-ex-old-title">シュルレアリスム展－謎をめぐる不思議な旅－</span> <span class="momas-ex-old-date">2007.2.21 - 3.25</span> </a></li>
+</ul>
+</section>
+<section class="momas-ex-past-year">
+<div class="momas-ex-past-year-head">
+<h3>2005年度</h3>
+</div>
+<ul class="momas-ex-old-list">
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2005-4-2---5-22%E3%80%80%EF%BC%8D%E6%9F%B3%E5%AE%97%E6%82%A6%E3%81%AE%E5%BF%83%E3%81%A8%E7%9C%BC%EF%BC%8D-%E6%9F%B3%E5%AE%97%E6%82%A6%E3%81%AE%E6%B0%91%E8%97%9D%E3%81%A8%E5%B7%A8%E5%8C%A0%E3%81%9F%E3%81%A1%E5%B1%95"> <span class="momas-ex-old-title">柳宗悦の民藝と巨匠たち展</span> <span class="momas-ex-old-date">2005.4.2 - 5.22</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2005-7-16---10-10%E3%80%80%E3%80%8C300%EF%BC%85%E3%82%B9%E3%83%91%E3%83%8B%E3%83%83%E3%82%B7%E3%83%A5%E3%83%BB%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3%E3%80%8D%EF%BC%88%E5%90%8C%E6%99%82%E9%96%8B%E5%82%AC%E6%9C%89%EF%BC%89"> <span class="momas-ex-old-title">「300％スパニッシュ・デザイン」「ファッションとスペインの文化」（同時開催）</span> <span class="momas-ex-old-date">2005.7.16 - 10.10</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2005-10-29---12-25%E3%80%80%E3%82%B2%E3%83%B3%E3%83%88%E7%BE%8E%E8%A1%93%E9%A4%A8%E5%90%8D%E5%93%81%E5%B1%95-%E8%A5%BF%E6%B4%8B%E8%BF%91%E4%BB%A3%E7%BE%8E%E8%A1%93%E3%81%AE%E3%81%AA%E3%81%8B%E3%81%AE%E3%83%99%E3%83%AB%E3%82%AE%E3%83%BC"> <span class="momas-ex-old-title">ゲント美術館名品展 西洋近代美術のなかのベルギー</span> <span class="momas-ex-old-date">2005.10.29 - 12.25</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2006-1-7---2-5%E3%80%80%E6%9C%A8%E6%9D%91%E7%9B%B4%E9%81%93%EF%BC%8B%E9%81%8A%E3%81%B3%E3%81%AE%E7%BE%8E%E8%A1%93"> <span class="momas-ex-old-title">木村直道＋遊びの美術</span> <span class="momas-ex-old-date">2006.1.7 - 2.5</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2006-2-11---3-26%E3%80%80%E3%83%99%E3%83%B3%E3%83%BB%E3%82%B7%E3%83%A3%E3%83%BC%E3%83%B3%E5%B1%95"> <span class="momas-ex-old-title">ベン・シャーン展</span> <span class="momas-ex-old-date">2006.2.11 - 3.26</span> </a></li>
+</ul>
+</section>
+<section class="momas-ex-past-year">
+<div class="momas-ex-past-year-head">
+<h3>2004年度</h3>
+</div>
+<ul class="momas-ex-old-list">
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2004-4-6---5-5%E3%80%8045%E6%AD%B3%E4%BB%A5%E4%B8%8B%E3%81%AE%E5%BB%BA%E7%AF%89%E5%AE%B645%E4%BA%BA%E5%B1%95"> <span class="momas-ex-old-title">45歳以下の建築家45人展</span> <span class="momas-ex-old-date">2004.4.6 - 5.5</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2004-6-26---8-29%E3%80%80%E7%94%9F%E8%AA%95100%E5%91%A8%E5%B9%B4%E8%A8%98%E5%BF%B5-%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E4%BD%9C%E5%AE%B6-%E5%AE%AE%E8%84%87%E7%B6%BE%E5%AD%90%E3%81%AE%E4%B8%96%E7%95%8C"> <span class="momas-ex-old-title">宮脇綾子の世界</span> <span class="momas-ex-old-date">2004.6.26 - 8.29</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2004-9-11---10-27%E3%80%80%E3%83%9E%E3%83%B3%E3%83%BB%E3%83%AC%E3%82%A4%E5%B1%95-%EF%BC%8D%E3%80%8C%E7%A7%81%E3%81%AF%E8%AC%8E%E3%81%A0%E3%80%82%E3%80%8D%EF%BC%8D"> <span class="momas-ex-old-title">マン・レイ展：私は謎だ。</span> <span class="momas-ex-old-date">2004.9.11 - 10.27</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2004-11-3---2005-1-16%E3%80%80%E5%80%89%E7%94%B0%E7%99%BD%E7%BE%8A%E5%B1%95"> <span class="momas-ex-old-title">倉田白羊展</span> <span class="momas-ex-old-date">2004.11.3 - 2005.1.16</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2005-1-29---3-27%E3%80%80%E6%A4%85%E5%AD%90%E3%81%AE%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3-%EF%BC%8D%E6%97%A5%E6%9C%AC%E3%81%AE%E3%80%88%E5%BA%A7%E3%80%89%E3%81%AE%E8%AA%95%E7%94%9F%E3%81%8B%E3%82%89%E6%9C%AA%E6%9D%A5%E3%81%B8%EF%BC%8D"> <span class="momas-ex-old-title">椅子のデザイン：日本の〈座〉の誕生から未来へ</span> <span class="momas-ex-old-date">2005.1.29 - 3.27</span> </a></li>
+</ul>
+</section>
+<section class="momas-ex-past-year">
+<div class="momas-ex-past-year-head">
+<h3>2003年度</h3>
+</div>
+<ul class="momas-ex-old-list">
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2003-4-1---5-5%E3%80%80%E3%83%94%E3%82%AB%E3%82%BD%E3%81%A8%E3%83%9E%E3%83%81%E3%82%B9-1930-40%E5%B9%B4%E4%BB%A3%E3%81%AE%E7%89%88%E7%94%BB%E3%82%92%E4%B8%AD%E5%BF%83%E3%81%AB"> <span class="momas-ex-old-title">ピカソとマチス：1930-40年代の版画を中心に</span> <span class="momas-ex-old-date">2003.4.1 - 5.5</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2003-6-20---8-31%E3%80%80%E3%83%88%E3%83%AB%E3%82%B3%E7%BE%8E%E8%A1%93%E3%81%AE%E7%8F%BE%E5%9C%A8-%E3%81%A9%E3%81%93%E3%81%AB%EF%BC%9F-%E3%81%93%E3%81%93%E3%81%AB%EF%BC%9F"> <span class="momas-ex-old-title">トルコ美術の現在：どこに？ここに？</span> <span class="momas-ex-old-date">2003.6.20 - 8.31</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2003-9-1---11-3%E3%80%80%E3%83%95%E3%82%A7%E3%82%A2%E3%83%AA%E3%83%BC%E3%83%BB%E3%83%86%E3%82%A4%E3%83%AB-%E3%83%BC%E5%A6%96%E7%B2%BE%E3%81%9F%E3%81%A1%E3%81%AE%E7%89%A9%E8%AA%9E%E3%83%BC"> <span class="momas-ex-old-title">フェアリー・テイル／妖精たちの物語：19世紀英国ヴィクトリア朝の絵画</span> <span class="momas-ex-old-date">2003.9.13 - 11.3</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2003-11-15---2004-1-12%E3%80%80%E4%B8%8A%E6%9D%91%E6%AC%A1%E6%95%8F%E3%83%BB%E4%BA%94%E6%9C%88%E5%A5%B3%E5%B9%B8%E9%9B%84-%E3%83%BC%E8%BF%B7%E5%AE%AE%E3%81%A8%E5%B9%BB%E5%BD%B1%E3%83%BC"> <span class="momas-ex-old-title">五月女幸雄・上村次敏：迷宮と幻影</span> <span class="momas-ex-old-date">2003.11.15 - 2004.1.12</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2004-1-24---3-21%E3%80%80%E5%AF%8C%E5%B2%A1%E9%89%84%E6%96%8E%E5%B1%95-%EF%BC%8D%E3%81%82%E3%82%8B%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%BF%E3%83%BC%E3%81%8C%E8%A6%8B%E3%81%9F%E7%94%BB%E6%A5%AD%E4%B8%83%E5%8D%81%E5%B9%B4%EF%BC%8D"> <span class="momas-ex-old-title">富岡鉄斎展：あるコレクターが見た画業70年</span> <span class="momas-ex-old-date">2004.1.24 - 3.21</span> </a></li>
+</ul>
+</section>
+<section class="momas-ex-past-year">
+<div class="momas-ex-past-year-head">
+<h3>2002年度</h3>
+</div>
+<ul class="momas-ex-old-list">
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2002-6-25---7-28%E3%80%80%E4%BA%BA%EF%BC%88%E3%82%B5%E3%83%A9%E3%83%A0%EF%BC%89%E3%83%BB%E9%A2%A8%EF%BC%88%E3%83%91%E3%83%A9%E3%83%A0%EF%BC%89%EF%BC%8D%E9%9F%93%E5%9B%BD%E7%8F%BE%E4%BB%A3-%E5%86%99%E7%9C%9F%E3%81%AE%E5%9C%B0%E5%B9%B3"> <span class="momas-ex-old-title">人（サラム）・風（パラム）－韓国現代写真の地平</span> <span class="momas-ex-old-date">2002.6.25 - 7.28</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2002-8-10---9-29%E3%80%80%E6%97%A5%E6%9C%AC%E8%BF%91%E4%BB%A3%E6%B4%8B%E7%94%BB%E3%81%B8%E3%81%AE%E9%81%93-%E3%83%BC%E5%B1%B1%E5%B2%A1%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%92%E4%B8%AD%E5%BF%83%E3%81%AB"> <span class="momas-ex-old-title">日本近代洋画への道 ー山岡コレクションを中心に</span> <span class="momas-ex-old-date">2002.8.10 - 9.29</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2002-10-12---11-24%E3%80%80%E3%83%A2%E3%83%8D%E3%81%8B%E3%82%89%E3%82%BB%E3%82%B6%E3%83%B3%E3%83%8C%E3%81%B8-%EF%BC%8D%E5%8D%B0%E8%B1%A1%E6%B4%BE%E3%81%A8%E3%81%9D%E3%81%AE%E6%99%82%E4%BB%A3-%E9%96%8B%E9%A4%A820%E5%91%A8%E5%B9%B4%E8%A8%98%E5%BF%B5%E5%B1%95"> <span class="momas-ex-old-title">開館20周年記念展 モネからセザンヌへ －印象派とその時代</span> <span class="momas-ex-old-date">2002.10.12 - 11.24</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2002-12-7---2003-1-13%E3%80%80%E9%A7%92%E4%BA%95%E5%93%B2%E9%83%8E%E3%81%AE%E4%B8%96%E7%95%8C-%EF%BC%8D%E9%BB%92%E3%81%A8%E7%99%BD%E3%81%AE%E8%A9%A9%E6%83%85"> <span class="momas-ex-old-title">駒井哲郎の世界 －黒と白の詩情</span> <span class="momas-ex-old-date">2002.12.7 - 2003.1.13</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2003-1-25---3-23%E3%80%80%E7%9B%B8%E5%8E%9F%E6%B1%82%E4%B8%80%E6%9C%97%E3%83%BB%E9%AB%98%E6%A9%8B%E4%B9%85%E9%9B%84-%EF%BC%8D%E3%81%B2%E3%81%A8%E3%81%99%E3%81%98%E3%81%AE%E9%81%93%EF%BC%8D"> <span class="momas-ex-old-title">相原求一朗・高橋久雄 －ひとすじの道－</span> <span class="momas-ex-old-date">2003.1.25 - 3.23</span> </a></li>
+</ul>
+</section>
+<section class="momas-ex-past-year">
+<div class="momas-ex-past-year-head">
+<h3>2001年度</h3>
+</div>
+<ul class="momas-ex-old-list">
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2001-4-3---5-6%E3%80%80%E4%BA%BA%E9%96%93%E3%83%BB%E5%83%8F-%E3%83%BC%E5%AF%BA%E5%86%85%E8%90%AC%E6%B2%BB%E9%83%8E%E3%81%A8%E7%94%B0%E4%B8%AD%E4%BF%9D%E3%82%92%E4%B8%AD%E5%BF%83%E3%81%AB%E3%83%BC"> <span class="momas-ex-old-title">人間・像：寺内萬治郎と田中保を中心に</span> <span class="momas-ex-old-date">2001.4.3 - 5.6</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2001-6-19---9-9%E3%80%80%E5%AD%90%E4%BE%9B%E3%81%A8%E6%A5%BD%E3%81%97%E3%82%80%E3%83%A2%E3%83%80%E3%83%B3%E3%83%BB%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3"> <span class="momas-ex-old-title">子供と楽しむモダン・デザイン：宇都宮美術館の収蔵品を中心に</span> <span class="momas-ex-old-date">2001.6.19 - 9.9</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2002-3-12---5-6%E3%80%80%E7%BE%8E%E8%A1%93%E9%A4%A8%E7%89%A9%E8%AA%9E"> <span class="momas-ex-old-title">美術館物語：埼玉県立近代美術館20年の歩み</span> <span class="momas-ex-old-date">2002.3.12 - 5.6</span> </a></li>
+</ul>
+</section>
+<section class="momas-ex-past-year">
+<div class="momas-ex-past-year-head">
+<h3>2000年度</h3>
+</div>
+<ul class="momas-ex-old-list">
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2000-7-4---8-6%E3%80%80%E7%8F%BE%E4%BB%A3%E4%B8%AD%E5%9B%BD%E3%81%AE%E7%BE%8E%E8%A1%93"> <span class="momas-ex-old-title">現代中国の美術展</span> <span class="momas-ex-old-date">2000.7.4 - 8.6</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2000-8-19---9-24%E3%80%80%E9%BB%92%E5%B7%9D%E7%B4%80%E7%AB%A0%E5%9B%9E%E9%A1%A7%E5%B1%95"> <span class="momas-ex-old-title">黒川紀章回顧展 共生の思想</span> <span class="momas-ex-old-date">2000.8.19 - 9.24</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2000-10-7---12-10%E3%80%80%E3%83%97%E3%83%A9%E3%82%B9%E3%83%81%E3%83%83%E3%82%AF%E3%81%AE%E6%99%82%E4%BB%A3"> <span class="momas-ex-old-title">プラスチックの時代&mdash;美術とデザイン&mdash;</span> <span class="momas-ex-old-date">2000.10.7 - 12.10</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2001-1-20---3-20%E3%80%80%E6%96%B0%E5%8D%83%E5%B9%B4%E7%B4%80%E3%81%B8%E3%81%AE%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8-%E2%94%80%E3%82%A4%E3%82%B9%E3%83%A9%E3%82%A8%E3%83%AB%E7%BE%8E%E8%A1%93%E3%81%AE%E7%8F%BE%E5%9C%A8"> <span class="momas-ex-old-title">新千年紀へのメッセージ イスラエル美術の現在</span> <span class="momas-ex-old-date">2001.1.20 - 3.20</span> </a></li>
+</ul>
+</section>
+</div>
+</details> <details class="momas-ex-details"> <summary>1999〜1990年度</summary>
+<div class="momas-ex-details-body">
+<section class="momas-ex-past-year">
+<div class="momas-ex-past-year-head">
+<h3>1999年度</h3>
+</div>
+<ul class="momas-ex-old-list">
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">自然を読む：アナタノ自然ハドコニアル</span> <span class="momas-ex-old-date">1999.4.3 - 5.5</span></div>
+</li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/1999-6-22---8-8%E3%80%80%E5%91%BC%E5%90%B8%E3%81%99%E3%82%8B%E9%A2%A8%E6%99%AF-%E3%83%BC%E9%95%B7%E6%B2%A2%E7%A7%80%E4%B9%8B%E3%83%BB%E4%BD%90%E8%97%A4%E6%99%82%E5%95%93%E3%83%BB%E5%B9%B3%E7%94%B0%E4%BA%94%E9%83%8E%E3%83%BC"> <span class="momas-ex-old-title">呼吸する風景：長沢秀之・佐藤時啓・平田五郎</span> <span class="momas-ex-old-date">1999.6.22 - 8.8</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/1999-8-21---10-11%E3%80%80%E3%83%87%E3%83%A2%E3%82%AF%E3%83%A9%E3%83%BC%E3%83%881951-1957-%E3%83%BC%E9%96%8B%E6%94%BE%E3%81%95%E3%82%8C%E3%81%9F%E6%88%A6%E5%BE%8C%E7%BE%8E%E8%A1%93%E3%83%BC"> <span class="momas-ex-old-title">デモクラート 1951-1957：開放された戦後美術</span> <span class="momas-ex-old-date">1999.8.21 - 10.11</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/1999-10-23---12-12%E3%80%80%E3%83%95%E3%83%B3%E3%83%87%E3%83%AB%E3%83%88%E3%83%AF%E3%83%83%E3%82%B5%E3%83%BC%E5%B1%95-%E6%A5%BD%E5%9C%92%E3%82%92%E6%B1%82%E3%82%81%E3%81%A6-%EF%BC%8D%E7%B5%B5%E7%94%BB%E3%81%8B%E3%82%89%E5%BB%BA%E7%AF%89%E3%81%B8"> <span class="momas-ex-old-title">フンデルトワッサー展：楽園を求めて／絵画から建築へ</span> <span class="momas-ex-old-date">1999.10.23 - 12.12</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2000-1-22---3-20%E3%80%80%E3%83%9E%E3%83%AB%E3%82%AF%E3%83%BB%E3%82%B7%E3%83%A3%E3%82%AC%E3%83%BC%E3%83%AB%E5%B1%95"> <span class="momas-ex-old-title">マルク・シャガール展</span> <span class="momas-ex-old-date">2000.1.22 - 3.20</span> </a></li>
+<li><a class="momas-ex-old-link" href="https://pref.spec.ed.jp/momas/2000-3-28---5-7%E3%80%80%E3%83%87%E3%83%AB%E3%83%B4%E3%82%A9%E3%83%BC%E3%81%A8%E3%83%99%E3%83%AB%E3%82%AE%E3%83%BC%E3%81%AE%E7%BE%8E%E8%A1%93%E3%80%80"> <span class="momas-ex-old-title">デルヴォーとベルギーの美術：姫路市立美術館の収蔵品を中心に</span> <span class="momas-ex-old-date">2000.3.28 - 5.7</span> </a></li>
+</ul>
+</section>
+<section class="momas-ex-past-year">
+<div class="momas-ex-past-year-head">
+<h3>1998年度</h3>
+</div>
+<ul class="momas-ex-old-list">
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">いす・100のかたち&mdash;ヴィトラ・デザイン・ミュージアムの名品&mdash;</span> <span class="momas-ex-old-date">1998.4.4 - 5.5</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">スピリチュアル ルネッサンス・日本 小村雪岱・須田剋太展</span> <span class="momas-ex-old-date">1998.6.12 - 7.12</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">わくわく！どきどき！サマー・ミュージアム！！</span> <span class="momas-ex-old-date">1998.7.22 - 9.15</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">ニュー・ヴィジョン・サイタマ&mdash;黒田克正・稲憲一郎・小山穂太郎</span> <span class="momas-ex-old-date">1998.10.3 - 12.6</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">ドナルド・ジャッド 1960-1991</span> <span class="momas-ex-old-date">1999.1.23 - 3.22</span></div>
+</li>
+</ul>
+</section>
+<section class="momas-ex-past-year">
+<div class="momas-ex-past-year-head">
+<h3>1997年度</h3>
+</div>
+<ul class="momas-ex-old-list">
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">風刺の猛毒 ジェイムズ・ギルレイ展</span> <span class="momas-ex-old-date">1997.4.5 - 5.5</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">光の化石&mdash;瑛九とフォトグラムの世界&mdash;</span> <span class="momas-ex-old-date">1997.6.14 - 7.27</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">画家 タナカ・ヤスシ&mdash;シアトルとパリにかけた夢&mdash;</span> <span class="momas-ex-old-date">1997.8.9 - 9.21</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">ジェームズ・タレル展&mdash;夢のなかの光はどこからくるのか？&mdash;</span> <span class="momas-ex-old-date">1997.10.10 - 12.7</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">メキシコ現代版画と日本／日系二世の画家「ルイス・ニシザワ展」</span> <span class="momas-ex-old-date">1998.2.7 - 3.22</span></div>
+</li>
+</ul>
+</section>
+<section class="momas-ex-past-year">
+<div class="momas-ex-past-year-head">
+<h3>1996年度</h3>
+</div>
+<ul class="momas-ex-old-list">
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">フィリップス・コレクションによるアメリカン・モダンの騎手たち</span> <span class="momas-ex-old-date">1996.6.11 - 7.14</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">夏休みの美術館&mdash;コレクション料理の13コース&mdash;</span> <span class="momas-ex-old-date">1996.7.27 - 9.23</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">火の起源と神話&mdash;日中韓のニューアート&mdash;</span> <span class="momas-ex-old-date">1996.10.12 - 12.8</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">ユルゲン・クラウケ展 幻影の戯れ</span> <span class="momas-ex-old-date">1997.2.8 - 3.23</span></div>
+</li>
+</ul>
+</section>
+<section class="momas-ex-past-year">
+<div class="momas-ex-past-year-head">
+<h3>1995年度</h3>
+</div>
+<ul class="momas-ex-old-list">
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">デイヴィッド・ナッシュ&mdash;音威子府の森&mdash;</span> <span class="momas-ex-old-date">1995.4.4 - 5.5</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">やわらかく 重く&mdash;現代日本美術の場と空間</span> <span class="momas-ex-old-date">1995.6.10 - 7.30</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">李王朝時代の刺繍と布&mdash;希いをぬう 喜びをつなぐ&mdash;</span> <span class="momas-ex-old-date">1995.8.12 - 9.24</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">1970年&mdash;物質と知覚 もの派と根源を問う作家たち</span> <span class="momas-ex-old-date">1995.10.7 - 12.17</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">印象派から現代へ&mdash;埼玉県立近代美術館所蔵名品展&mdash;</span> <span class="momas-ex-old-date">1996.2.10 - 5.6</span></div>
+</li>
+</ul>
+</section>
+<section class="momas-ex-past-year">
+<div class="momas-ex-past-year-head">
+<h3>1994年度</h3>
+</div>
+<ul class="momas-ex-old-list">
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">ヴィクトリア＆アルバート美術館展 英国のモダン・デザイン&mdash;インテリアにみる伝統と革新&mdash;</span> <span class="momas-ex-old-date">1994.4.5 - 5.5</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">果実の受胎&mdash;駒井哲郎と現代版画家群像</span> <span class="momas-ex-old-date">1994.6.14 - 7.31</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">「うつすこと」と「見ること」&mdash;意識拡大装置</span> <span class="momas-ex-old-date">1994.8.12 - 9.25</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">読解された風景&mdash;現代アメリカ美術の一断面</span> <span class="momas-ex-old-date">1994.10.15 - 1995.1.22</span></div>
+</li>
+</ul>
+</section>
+<section class="momas-ex-past-year">
+<div class="momas-ex-past-year-head">
+<h3>1993年度</h3>
+</div>
+<ul class="momas-ex-old-list">
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">1970年・南仏&mdash;パリ シュポール／シュルファス展</span> <span class="momas-ex-old-date">1993.4.3 - 5.5</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">ニッポンの風刺</span> <span class="momas-ex-old-date">1993.6.12 - 7.25</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">ベルギー現代美術展</span> <span class="momas-ex-old-date">1993.8.21 - 9.19</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">視線はいつも暮らしの角度で&mdash;現代陶芸うつわ考</span> <span class="momas-ex-old-date">1993.10.2 - 12.5</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">矩形の森 思考するグリッド</span> <span class="momas-ex-old-date">1994.2.5 - 3.21</span></div>
+</li>
+</ul>
+</section>
+<section class="momas-ex-past-year">
+<div class="momas-ex-past-year-head">
+<h3>1992年度</h3>
+</div>
+<ul class="momas-ex-old-list">
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">ほとばしる生命・画業50年 須田剋太展</span> <span class="momas-ex-old-date">1992.4.7 - 5.5</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">宇宙樹を探せ&mdash;アジア現代美術への旅</span> <span class="momas-ex-old-date">1992.6.20 - 8.2</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">なぜか気になる人間像〜ピカソ、ダリ、ホックニー、など〜徳島県立近代美術館所蔵名品展</span> <span class="momas-ex-old-date">1992.8.12 - 9.27</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">開館10周年記念展 アダムとイヴ</span> <span class="momas-ex-old-date">1992.10.10 - 12.6</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">ニュー・ヴィジョン・サイタマ&mdash;手わざと現代</span> <span class="momas-ex-old-date">1993.2.6 - 3.21</span></div>
+</li>
+</ul>
+</section>
+<section class="momas-ex-past-year">
+<div class="momas-ex-past-year-head">
+<h3>1991年度</h3>
+</div>
+<ul class="momas-ex-old-list">
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">現代の美術 アメリカと日本&mdash;滋賀県立近代美術館所蔵名品展</span> <span class="momas-ex-old-date">1991.4.6 - 5.6</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">チャドウィックの彫刻</span> <span class="momas-ex-old-date">1991.6.15 - 7.28</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">線の表現&mdash;眼と手のゆくえ&mdash;</span> <span class="momas-ex-old-date">1991.9.10 - 10.20</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">森田恒友とその時代 セザンヌから浴衣がけの絵画へ</span> <span class="momas-ex-old-date">1991.11.2 - 12.15</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">風刺の毒</span> <span class="momas-ex-old-date">1992.2.1 - 3.22</span></div>
+</li>
+</ul>
+</section>
+<section class="momas-ex-past-year">
+<div class="momas-ex-past-year-head">
+<h3>1990年度</h3>
+</div>
+<ul class="momas-ex-old-list">
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">日本画・雨と余情</span> <span class="momas-ex-old-date">1990.4.6 - 5.8</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">視覚の魔術師 ラファエル・ソト展</span> <span class="momas-ex-old-date">1990.6.16 - 8.9</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">近代洋画の旗手 斎藤与里とその時代</span> <span class="momas-ex-old-date">1990.8.18 - 10.18</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">ワイエス展 ヘルガ</span> <span class="momas-ex-old-date">1990.10.27 - 12.16</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">大きな井上有一展 こんな人がいて、こんなものを書いて、いった。</span> <span class="momas-ex-old-date">1991.2.2 - 3.24</span></div>
+</li>
+</ul>
+</section>
+</div>
+</details> <details class="momas-ex-details"> <summary>1989〜1982年度</summary>
+<div class="momas-ex-details-body">
+<section class="momas-ex-past-year">
+<div class="momas-ex-past-year-head">
+<h3>1989年度</h3>
+</div>
+<ul class="momas-ex-old-list">
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">竹久夢二展 河村幸次郎コレクション</span> <span class="momas-ex-old-date">1989.4.6 - 5.5</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">アート・エキサイティング'89&mdash;現在を超えて&mdash;</span> <span class="momas-ex-old-date">1989.6.17 - 7.23</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">日常の小さな幸せ&mdash;アンティミストの世界&mdash;</span> <span class="momas-ex-old-date">1989.8.5 - 10.20</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">カーンワイラー・コレクション展</span> <span class="momas-ex-old-date">1989.10.28 - 12.17</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">香月泰男〈シベリア・シリーズ〉展 マイナス35度の黙示録</span> <span class="momas-ex-old-date">1990.2.10 - 3.28</span></div>
+</li>
+</ul>
+</section>
+<section class="momas-ex-past-year">
+<div class="momas-ex-past-year-head">
+<h3>1988年度</h3>
+</div>
+<ul class="momas-ex-old-list">
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">花の表現</span> <span class="momas-ex-old-date">1988.4.6 - 5.5</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">インド部族芸術展&mdash;生きている土の鼓動</span> <span class="momas-ex-old-date">1988.6.17 - 8.5</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">1920-30年代 ラプソディ・イン・パリ&mdash;田中保をめぐる画家たち&mdash;</span> <span class="momas-ex-old-date">1988.8.14 - 9.30</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">動きの表現</span> <span class="momas-ex-old-date">1988.10.8 - 12.11</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">地・間・余白&mdash;今日の表現から</span> <span class="momas-ex-old-date">1989.2.3 - 3.21</span></div>
+</li>
+</ul>
+</section>
+<section class="momas-ex-past-year">
+<div class="momas-ex-past-year-head">
+<h3>1987年度</h3>
+</div>
+<ul class="momas-ex-old-list">
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">巨匠の名画100年 新潟県美術博物館所蔵名品展</span> <span class="momas-ex-old-date">1987.4.5 - 5.5</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">現代のイコン&mdash;かみ と ひと と もの と ときのなかに&mdash;</span> <span class="momas-ex-old-date">1987.6.13 - 8.2</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">斎藤豊作と日本の点描</span> <span class="momas-ex-old-date">1987.8.8 - 9.30</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">現代オーストラリア美術展&mdash;埼玉県・クィーンズランド州姉妹提携3周年記念</span> <span class="momas-ex-old-date">1987.10.9 - 12.16</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">日本画の裸婦</span> <span class="momas-ex-old-date">1988.2.6 - 3.21</span></div>
+</li>
+</ul>
+</section>
+<section class="momas-ex-past-year">
+<div class="momas-ex-past-year-head">
+<h3>1986年度</h3>
+</div>
+<ul class="momas-ex-old-list">
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">生誕100年記念 アルプ展</span> <span class="momas-ex-old-date">1986.4.5 - 5.5</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">瑛九とその周辺</span> <span class="momas-ex-old-date">1986.6.14 - 8.3</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">イタリア美術展 シルヴァーノ・ロディ・コレクション&mdash;知られざる静物画の伝統&mdash;</span> <span class="momas-ex-old-date">1986.8.8 - 9.21</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">現代の「白と黒」</span> <span class="momas-ex-old-date">1986.10.5 - 12.14</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">文人の書</span> <span class="momas-ex-old-date">1987.2.8 - 3.22</span></div>
+</li>
+</ul>
+</section>
+<section class="momas-ex-past-year">
+<div class="momas-ex-past-year-head">
+<h3>1985年度</h3>
+</div>
+<ul class="momas-ex-old-list">
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">萩原守衛と日本の近代彫刻〜ロダンの系譜〜</span> <span class="momas-ex-old-date">1985.4.6 - 5.6</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">寺内萬治郎展&mdash;小麦色の裸婦の詩</span> <span class="momas-ex-old-date">1985.6.15 - 8.11</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">現代のセルフポートレート</span> <span class="momas-ex-old-date">1985.8.22 - 10.20</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">メキシコの美術&mdash;革命と情熱&mdash;</span> <span class="momas-ex-old-date">1985.11.3 - 1986.1.19</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">武蔵 その色とかたち</span> <span class="momas-ex-old-date">1986.2.5 - 3.23</span></div>
+</li>
+</ul>
+</section>
+<section class="momas-ex-past-year">
+<div class="momas-ex-past-year-head">
+<h3>1984年度</h3>
+</div>
+<ul class="momas-ex-old-list">
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">アンソール展&mdash;仮面と幻想の巨匠</span> <span class="momas-ex-old-date">1984.4.7 - 5.6</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">ジャコモ・マンズー展</span> <span class="momas-ex-old-date">1984.6.23 - 7.29</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">小茂田青樹とその周辺〜近代日本画の青春譜〜</span> <span class="momas-ex-old-date">1984.8.9 - 9.24</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">現代のユーモア</span> <span class="momas-ex-old-date">1984.10.6 - 12.16</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">岐阜県美術館所蔵名品展</span> <span class="momas-ex-old-date">1985.2.16 - 3.24</span></div>
+</li>
+</ul>
+</section>
+<section class="momas-ex-past-year">
+<div class="momas-ex-past-year-head">
+<h3>1983年度</h3>
+</div>
+<ul class="momas-ex-old-list">
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">現代・紙の造形&mdash;日本と韓国&mdash;</span> <span class="momas-ex-old-date">1983.4.2 - 5.8</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">武蔵野に生きる 埼玉の美術家たち 木村直道・小村雪岱・中野四郎・森田恒友</span> <span class="momas-ex-old-date">1983.6.18 - 9.18</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">現代のリアリズム</span> <span class="momas-ex-old-date">1983.10.4 - 12.4</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">19世紀ヨーロッパ風景画展 自然へ向かう眼</span> <span class="momas-ex-old-date">1984.1.5 - 1.29</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">版画の今日 埼玉の現代美術</span> <span class="momas-ex-old-date">1984.2.7 - 3.25</span></div>
+</li>
+</ul>
+</section>
+<section class="momas-ex-past-year">
+<div class="momas-ex-past-year-head">
+<h3>1982年度</h3>
+</div>
+<ul class="momas-ex-old-list">
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">開館記念展 印象派からエコール・ド・パリへ&mdash;その熱情と苦悩</span> <span class="momas-ex-old-date">1982.11.3 - 12.12</span></div>
+</li>
+<li>
+<div class="momas-ex-old-link momas-ex-old-link--plain"><span class="momas-ex-old-title">木のかたちとエスプリ</span> <span class="momas-ex-old-date">1983.2.5 - 3.21</span></div>
+</li>
+</ul>
+</section>
+</div>
+</details></div>	</div>
+</section>
+</div></div></div>
+							</div>
+<footer id="container-footer" role="contentinfo">
+<div class="boxes-5">
+	<div id="box-45">
+<section class="frame panel-none nc-content-list plugin-announcements">
+	<div class="panel-body block">
+<div class="momas_footer">
+<div class="momas_footer_inner">
+<div class="momas_footer_cols">
+<div class="momas_footer_logo_col"><a title="埼玉県立近代美術館トップページへのリンク" href="https://pref.spec.ed.jp/momas/">  </a></div>
+<div class="momas_footer_col">
+<div class="momas_footer_title">埼玉県立近代美術館</div>
+〒330-0061<br /> 埼玉県さいたま市浦和区常盤9-30-1<br /> TEL：048-824-0111<br /> FAX：048-824-0119<br /> MAIL：p240111@pref.saitama.lg.jp</div>
+<div class="momas_footer_col momas_footer_col--guide">
+<div class="momas_footer_title">利用案内</div>
+<a href="https://pref.spec.ed.jp/momas/%E5%88%A9%E7%94%A8%E6%A1%88%E5%86%85---%E4%BA%A4%E9%80%9A%E6%A1%88%E5%86%85"> 利用案内 / 交通案内 </a> <br /> <a class="momas_footer_park_link" href="https://pref.spec.ed.jp/momas/%E5%8C%97%E6%B5%A6%E5%92%8C%E5%85%AC%E5%9C%92">佐伯工務店アートパーク<br />（北浦和公園）</a> <br /> <a href="https://pref.spec.ed.jp/momas/%E3%83%95%E3%83%AD%E3%82%A2%E3%82%AC%E3%82%A4%E3%83%89"> フロアガイド </a> <br /> <a href="https://pref.spec.ed.jp/momas/%E4%B8%80%E8%88%AC%E5%B1%95%E7%A4%BA%E5%AE%A4---%E8%AC%9B%E5%A0%82-1"> 一般展示室 / 講堂 </a></div>
+<div class="momas_footer_col">
+<div class="momas_footer_title">展覧会・イベント</div>
+<a href="https://pref.spec.ed.jp/momas/%E4%BC%81%E7%94%BB%E5%B1%95"> 企画展 </a> <br /> <a href="https://pref.spec.ed.jp/momas/MOMAS%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3"> MOMASコレクション </a> <br /> <a href="https://pref.spec.ed.jp/momas/%E5%B9%B4%E9%96%93%E3%82%B9%E3%82%B1%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB"> 年間スケジュール </a> <br /> <a href="https://pref.spec.ed.jp/momas/MOMAS%E3%81%AE%E3%81%A8%E3%81%B3%E3%82%89"> MOMASのとびら </a></div>
+<div class="momas_footer_col">
+<div class="momas_footer_title">SNS</div>
+<div class="momas_footer_sns"><a href="https://www.instagram.com/momas_museum_art_saitama/" target="_blank" rel="noopener noreferrer">  </a> <a href="https://X.com/momas_kouhou" target="_blank" rel="noopener noreferrer">  </a> <a href="https://www.facebook.com/momaspr" target="_blank" rel="noopener noreferrer">  </a> <a href="https://www.youtube.com/user/momasjp" target="_blank" rel="noopener noreferrer">  </a></div>
+</div>
+</div>
+<nav class="momas_footer_utility">
+<ul>
+<li><a href="https://pref.spec.ed.jp/momas/%E3%83%AA%E3%83%B3%E3%82%AF"> リンク </a></li>
+<li><a href="https://pref.spec.ed.jp/momas/%E3%82%B5%E3%82%A4%E3%83%88%E3%83%9E%E3%83%83%E3%83%97"> サイトマップ </a></li>
+<li><a href="https://pref.spec.ed.jp/momas/accessibility"> ウェブアクセシビリティ </a></li>
+</ul>
+</nav>
+<div class="momas_footer_bottom">
+<div>&copy; The Museum of Modern Art, Saitama</div>
+<div><a class="momas_footer_login" href="https://pref.spec.ed.jp/momas/auth/login"> 管理用ログイン </a></div>
+</div>
+</div>
+</div>	</div>
+</section>
+</div></div></footer>
+		</main>
+		<footer id="nc-system-footer" role="contentinfo">
+	<div class="box-footer">
+		<div class="copyright">Powered by NetCommons</div>
+	</div>
+</footer>
+			</body>
+</html>

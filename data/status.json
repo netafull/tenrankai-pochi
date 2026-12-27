@@ -115,5 +115,41 @@
   "last_ok": "2026-12-27",
   "fail_streak": 0,
   "last_error": null
+ },
+ "kyuhaku": {
+  "last_ok": "2026-12-27",
+  "fail_streak": 0,
+  "last_error": null
+ },
+ "mitsui": {
+  "last_ok": "2026-12-27",
+  "fail_streak": 0,
+  "last_error": null
+ },
+ "ota": {
+  "fail_streak": 0,
+  "last_error": null,
+  "last_fail": "2026-12-27",
+  "last_ok": "2026-12-27"
+ },
+ "senoku": {
+  "last_ok": "2026-12-27",
+  "fail_streak": 0,
+  "last_error": null
+ },
+ "momas": {
+  "last_ok": "2026-12-27",
+  "fail_streak": 0,
+  "last_error": null
+ },
+ "chiba": {
+  "last_ok": "2026-12-27",
+  "fail_streak": 0,
+  "last_error": null
+ },
+ "yokosuka": {
+  "last_ok": "2026-12-27",
+  "fail_streak": 0,
+  "last_error": null
  }
 }

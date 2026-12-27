@@ -1,0 +1,34 @@
+{
+ "museum": "ota",
+ "id": "2013_warau-ukiyoe",
+ "url": "https://www.ukiyoe-ota-muse.jp/exhibition/2013_warau-ukiyoe",
+ "title": "『笑う浮世絵－戯画と国芳一門』",
+ "category": "特別展",
+ "start": "2013-10-01",
+ "end": "2013-11-26",
+ "end_note": null,
+ "parts": [
+  {
+   "label": "前期",
+   "start": "2013-10-01",
+   "end": "2013-10-27"
+  },
+  {
+   "label": "後期",
+   "start": "2013-11-01",
+   "end": "2013-11-26"
+  }
+ ],
+ "period_text": "2013年10月1日(火）～11月26日(火）",
+ "venue": null,
+ "closed": null,
+ "hours": null,
+ "fee": null,
+ "tentative": false,
+ "lastmod": null,
+ "first_seen": "2026-12-27",
+ "initial": true,
+ "detail_on": null,
+ "updated_on": "2026-12-27",
+ "history": []
+}

@@ -1,0 +1,34 @@
+{
+ "museum": "ota",
+ "id": "lastukiyoe",
+ "url": "https://www.ukiyoe-ota-muse.jp/exhibition/lastukiyoe",
+ "title": "ラスト・ウキヨエ 浮世絵を継ぐ者たち ―悳俊彦コレクション",
+ "category": null,
+ "start": "2019-11-02",
+ "end": "2019-12-22",
+ "end_note": null,
+ "parts": [
+  {
+   "label": "前期",
+   "start": "2019-11-02",
+   "end": "2019-11-24"
+  },
+  {
+   "label": "後期",
+   "start": "2019-11-29",
+   "end": "2019-12-22"
+  }
+ ],
+ "period_text": "2019年11月2日（土）～12月22日（日）",
+ "venue": null,
+ "closed": null,
+ "hours": null,
+ "fee": null,
+ "tentative": false,
+ "lastmod": null,
+ "first_seen": "2026-12-27",
+ "initial": true,
+ "detail_on": null,
+ "updated_on": "2026-12-27",
+ "history": []
+}

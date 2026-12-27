@@ -1,0 +1,34 @@
+{
+ "museum": "ota",
+ "id": "ohara-koson",
+ "url": "https://www.ukiyoe-ota-muse.jp/exhibition/ohara-koson",
+ "title": "小原古邨",
+ "category": "企画展",
+ "start": "2019-02-01",
+ "end": "2019-03-24",
+ "end_note": null,
+ "parts": [
+  {
+   "label": "前期",
+   "start": "2019-02-01",
+   "end": "2019-02-24"
+  },
+  {
+   "label": "後期",
+   "start": "2019-03-01",
+   "end": "2019-03-24"
+  }
+ ],
+ "period_text": "2019年2月1日（金）～3月24日（日）",
+ "venue": null,
+ "closed": null,
+ "hours": null,
+ "fee": null,
+ "tentative": false,
+ "lastmod": null,
+ "first_seen": "2026-12-27",
+ "initial": true,
+ "detail_on": null,
+ "updated_on": "2026-12-27",
+ "history": []
+}
