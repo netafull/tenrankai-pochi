@@ -46,7 +46,7 @@ class OfflineCrawlTest(unittest.TestCase):
         return r
 
     def test_museum_count(self):
-        self.assertEqual(len(self.slugs), 19)
+        self.assertEqual(len(self.slugs), 27)
 
     def test_all_museums_ok(self):
         bad = {s: r for s, r in self.summary["museums"].items() if r["status"] not in ("ok", "paused")}
@@ -189,6 +189,92 @@ class OfflineCrawlTest(unittest.TestCase):
         self.assertEqual(venues, {"葉山館", "鎌倉別館"})
         self.assertNotRegex(self.rec("kanagawamoma", "2025-uchima-ansei-and-toshiko")["title"], "あんせい")
 
+    def test_mitsui_schedule_past_and_current_page(self):
+        r = self.rec("mitsui", "s20261212")
+        self.assertEqual((r["title"], r["start"], r["end"]), ("国宝 雪松図と四季", "2026-12-12", "2027-01-30"))
+        self.assertEqual(r["url"], "https://www.mitsui-museum.jp/exhibition/index.html")
+        self.assertIn("1,200", r["fee"])
+        self.assertTrue(r["closed"] and r["hours"])
+        r = self.rec("mitsui", "s20270413")
+        self.assertEqual((r["category"], r["title"]), ("特別展", "ワンニャン対決！ 犬と猫の日本美術史"))
+        self.assertEqual(self.rec("mitsui", "s20051008")["category"], "開館記念特別展 I")
+        # [第1部][第2部]の会期
+        self.assertEqual([p["label"] for p in self.rec("mitsui", "s20200701")["parts"]], ["第1部", "第2部"])
+
+    def test_ota_schedule_parts_fee_and_old_pages(self):
+        r = self.rec("ota", "anatanoshiranai")
+        self.assertEqual((r["start"], r["end"]), ("2026-12-12", "2027-01-17"))
+        self.assertIn("10時30分", r["hours"])
+        self.assertIn("1000円", r["fee"])
+        self.assertIn("休館", r["closed"])
+        r = self.rec("ota", "yukakubijutsu")
+        self.assertEqual([p["label"] for p in r["parts"]], ["前期", "後期"])
+        self.assertIn("1200円", r["fee"])
+        self.assertEqual(self.rec("ota", "80oharakoson")["start"], "2025-04-03")   # 前年度の年度別ページ
+
+    def test_senoku_tokyo_only(self):
+        ids = {i for m, i in self.recs if m == "senoku"}
+        self.assertIn("t_202701_collectiondig", ids)
+        self.assertNotIn("20270327_bronzegallery", ids)   # 京都館(ページ下の京都の展覧会情報)
+        self.assertNotIn("202703_bambooart", ids)
+        r = self.rec("senoku", "t_202701_collectiondig")
+        self.assertEqual((r["start"], r["end"]), ("2027-01-30", "2027-03-22"))
+        self.assertIn("六本木", r["venue"])
+        self.assertIn("1200円", r["fee"])
+        self.assertEqual(self.rec("senoku", "t_202611_karamono")["end"], "2026-12-13")
+
+    def test_fuchu_kara_made(self):
+        r = self.rec("fuchu", "2026_PostalArt")
+        self.assertEqual((r["start"], r["end"]), ("2026-12-12", "2027-02-21"))
+        self.assertIn("800円", r["fee"])
+        self.assertNotIn("注記", r["fee"])
+        self.assertEqual(self.rec("fuchu", "2027_TaniBuncho")["end"], "2027-05-09")
+        # これまでの企画展は会期が無いので、個別ページを読むまでは記録しない(一覧の件数には入る)
+        self.assertGreaterEqual(self.summary["museums"]["fuchu"]["listed"], 100)
+
+    def test_momas_schedule_and_kikaku_archive(self):
+        r = self.rec("momas", "2026uchima")
+        self.assertEqual((r["start"], r["end"], r["category"]), ("2026-10-10", "2027-01-17", "企画展"))
+        self.assertEqual([p["label"] for p in r["parts"]], ["前期", "後期"])
+        self.assertIn("2階企画展示室", r["venue"])
+        self.assertIn("1,400円", r["fee"])
+        self.assertTrue(r["hours"] and r["closed"])
+        self.assertEqual(self.rec("momas", "2026momas03")["category"], "MOMASコレクション")
+        self.assertEqual(self.rec("momas", "artist-project210")["fee"], "無料")
+        self.assertEqual(self.rec("momas", "k19821103")["start"], "1982-11-03")   # 開館記念展(リンクなし)
+        titles = {x["title"] for (m, _), x in self.recs.items() if m == "momas"}
+        self.assertFalse(any("県展" in t for t in titles))   # 公募展は対象外
+
+    def test_chiba_excludes_traveling_and_ticket(self):
+        ids = {i for m, i in self.recs if m == "chiba"}
+        self.assertNotIn("event-12397", ids)   # 千葉県移動美術館(柏市の会場)
+        titles = {x["title"] for (m, _), x in self.recs.items() if m == "chiba"}
+        self.assertFalse(any("移動美術館" in t or "チケット" in t for t in titles))
+        r = self.rec("chiba", "event-11041")
+        self.assertEqual((r["start"], r["end"], r["category"]), ("2027-01-30", "2027-04-11", "企画展"))
+        self.assertIn("1,000円", r["fee"])
+        self.assertIn("千葉県立美術館", r["venue"])
+        self.assertEqual(self.rec("chiba", "event-11025")["category"], "コレクション展")
+
+    def test_yokosuka_categories_and_taniuchi(self):
+        r = self.rec("yokosuka", "20260905-996")
+        self.assertEqual((r["category"], r["venue"]), ("谷内六郎館", "谷内六郎館"))
+        self.assertIn("12月29日", r["closed"])
+        self.assertEqual(self.rec("yokosuka", "20270313-931")["start"], "2027-03-13")
+        self.assertEqual(self.rec("yokosuka", "20250913-1004")["end"], "2025-11-03")   # 前年度のアーカイブ
+
+    def test_kyuhaku_special_and_4f(self):
+        r = self.rec("kyuhaku", "s78")
+        self.assertEqual((r["start"], r["end"], r["category"]), ("2026-10-31", "2027-01-11", "特別展"))
+        self.assertIn("2,000円", r["fee"])
+        self.assertNotIn("。", r["fee"])
+        self.assertEqual(self.rec("kyuhaku", "s79")["start"], "2027-04-24")   # 個別ページ前の特別展はチラシのフォルダ名
+        r = self.rec("kyuhaku", "pre204")
+        self.assertEqual((r["category"], r["venue"]), ("新春特別公開", "文化交流展示室 J室（旧 第9室）"))
+        self.assertEqual(self.rec("kyuhaku", "pre200")["title"], "科学の眼でみる遼の金工品")   # 括弧のふりがなを捨てる
+        ids = {i for m, i in self.recs if m == "kyuhaku"}
+        self.assertFalse(any(i.startswith("t") for i in ids))   # きゅーはくツアーは対象外
+
     def test_titles_have_no_markup_leftovers(self):
         for r in self.recs.values():
             self.assertNotRegex(r["title"], r"-->|<|>", r["id"])
@@ -222,6 +308,93 @@ class OldDetailPagesTest(unittest.TestCase):
         fee = "一般1400円(1200円)、中学生以下無料(付添者の同伴が必要です)"
         self.assertEqual(yamatane.cut_fee(fee + " 作品を一堂に展示！特別展です。相互割引サービス 100円引き"), fee)
         self.assertEqual(yamatane.cut_fee(fee + " 相互割引サービス 100円引き"), fee)
+
+    def test_ota_before2007_and_2015(self):
+        from museums import ota
+        u = "https://www.ukiyoe-ota-muse.jp/exhibition/before2007"
+        es = ota.parse_index((FIX / "ota-before2007.html").read_text(encoding="utf-8"), u, TODAY)
+        self.assertGreater(len(es), 200)
+        self.assertEqual(len({e.id for e in es}), len(es))
+        self.assertTrue(all(e.id.startswith("o") and e.url == u for e in es))
+        es = ota.parse_index((FIX / "ota-2015.html").read_text(encoding="utf-8"), "x", TODAY)
+        e = next(x for x in es if x.id == "2015_hirosige_kiyochika")
+        self.assertEqual(e.category, "特別展")
+        rec = crawl.build_record("ota", e, TODAY)
+        self.assertEqual([p["label"] for p in rec["parts"]], ["前期", "後期"])
+
+    def test_senoku_old_japanese_slugs_and_kyoto_guard(self):
+        from museums import senoku
+        es = senoku.parse_past((FIX / "senoku-past-4.html").read_text(encoding="utf-8"), TODAY)
+        self.assertEqual(len(es), 20)
+        self.assertTrue(any(e.id.startswith("u") for e in es))
+        for e in es:
+            self.assertRegex(e.id, crawl.ID_RE)
+        with self.assertRaises(ValueError):
+            senoku.parse_detail("<dl><dt>会期</dt><dd>2027.1.1～2027.2.1</dd><dt>会場</dt><dd>泉屋博古館（京都・鹿ヶ谷）</dd></dl>")
+
+    def test_fuchu_old_detail_with_parts(self):
+        from museums import fuchu
+        f = fuchu.parse_detail((FIX / "fuchu-haeru.html").read_text(encoding="utf-8"))
+        e = crawl.mc.Entry(id="2021_1_haeru", url="x", title="映えるNIPPON", period_text=f["period_text"],
+                           period_extra=f["period_extra"])
+        rec = crawl.build_record("fuchu", e, TODAY)
+        self.assertEqual((rec["start"], rec["end"]), ("2021-05-22", "2021-07-11"))
+        self.assertEqual([p["label"] for p in rec["parts"]], ["前期", "後期"])
+
+    def test_fuchu_old_combined_heading_and_no_heading(self):
+        # 「会期・開館時間」とまとめた見出し(2008〜2012年ごろ)と、見出しが無いページ(南蛮)
+        from museums import fuchu
+        f = fuchu.parse_detail((FIX / "fuchu-jinbutsu.html").read_text(encoding="utf-8"))
+        e = crawl.mc.Entry(id="jinbutsu", url="x", title="x", period_text=f["period_text"],
+                           period_extra=f["period_extra"])
+        rec = crawl.build_record("fuchu", e, TODAY)
+        self.assertEqual((rec["start"], rec["end"]), ("2011-03-25", "2011-05-08"))
+        self.assertEqual([p["label"] for p in rec["parts"]], ["前期", "後期"])
+        n = fuchu.parse_detail((FIX / "fuchu-nanban.html").read_text(encoding="utf-8"))
+        e = crawl.mc.Entry(id="nanban", url="x", title="x", period_text=n["period_text"])
+        rec = crawl.build_record("fuchu", e, TODAY)
+        self.assertEqual((rec["start"], rec["end"]), ("2008-03-15", "2008-05-11"))
+        self.assertNotIn("注記", f["fee"] or "")
+
+    def test_ota_japanese_slug_id(self):
+        # 日本語(%エンコード)の slug は「u」+ハッシュ。英数字の slug はそのまま
+        from museums import ota
+        u = "https://www.ukiyoe-ota-muse.jp/%e6%9c%88%e5%b2%a1%e8%8a%b3%e5%b9%b4/"
+        self.assertRegex(ota._id_from_url(u), r"^u[0-9a-f]{10}$")
+        self.assertRegex(ota._id_from_url(u), crawl.ID_RE)
+        self.assertEqual(ota._id_from_url(u), ota._id_from_url(u.upper().replace("HTTPS://WWW.UKIYOE-OTA-MUSE.JP", "https://www.ukiyoe-ota-muse.jp")))
+        self.assertEqual(ota._id_from_url("https://www.ukiyoe-ota-muse.jp/yukakubijutsu/"), "yukakubijutsu")
+
+    def test_chiba_old_page_slug(self):
+        from museums import chiba
+        es = chiba.parse_list((FIX / "chiba-past-9.html").read_text(encoding="utf-8"), TODAY)
+        self.assertEqual([e.id for e in es], ["page-1518668908293"])
+
+    def test_yokosuka_detail_and_old_archive(self):
+        from museums import yokosuka
+        e = crawl.mc.Entry(id="20261114-1008", url="x", category="企画展")
+        f = yokosuka.parse_detail((FIX / "yokosuka-migishi.html").read_text(encoding="utf-8"), e)
+        self.assertEqual(f["hours"], "10:00～18:00")
+        self.assertIn("1,500", f["fee"])
+        self.assertIsNone(f["venue"])
+        es = yokosuka.parse_archive((FIX / "yokosuka-2010.html").read_text(encoding="utf-8"), TODAY)
+        self.assertEqual(len(es), 6)
+
+    def test_kyuhaku_can_exclude_4f(self):
+        from museums import kyuhaku
+        html = (FIX / "kyuhaku-schedule.html").read_text(encoding="utf-8")
+        try:
+            kyuhaku.INCLUDE_4F = False
+            self.assertEqual({e.category for e in kyuhaku.parse_schedule(html, TODAY)}, {"特別展"})
+        finally:
+            kyuhaku.INCLUDE_4F = True
+
+    def test_mitsui_detail_must_match_period(self):
+        from museums import mitsui
+        html = (FIX / "mitsui-index.html").read_text(encoding="utf-8")
+        with self.assertRaises(ValueError):   # 案内ページの展覧会が替わっていたら使わない
+            mitsui.parse_detail(html, crawl.mc.Entry(id="s20270211", url="x"), TODAY)
+        self.assertTrue(mitsui.parse_detail(html, crawl.mc.Entry(id="s20261212", url="x"), TODAY)["fee"])
 
     def test_sompo_japanese_slug_id(self):
         from museums import sompo
