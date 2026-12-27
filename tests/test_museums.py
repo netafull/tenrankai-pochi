@@ -46,8 +46,7 @@ class OfflineCrawlTest(unittest.TestCase):
         return r
 
     def test_museum_count(self):
-        self.assertGreaterEqual(len(self.slugs), 14)
-        self.assertLessEqual(len(self.slugs), 20)
+        self.assertEqual(len(self.slugs), 19)
 
     def test_all_museums_ok(self):
         bad = {s: r for s, r in self.summary["museums"].items() if r["status"] not in ("ok", "paused")}
@@ -140,6 +139,56 @@ class OfflineCrawlTest(unittest.TestCase):
         r = self.rec("rekihaku", "2027_exhibitions_kikaku_hatamoto")
         self.assertEqual([p["label"] for p in r["parts"]], ["前期", "後期"])
 
+    def test_nezu_schedule_past_and_plans(self):
+        r = self.rec("nezu", "v122")
+        self.assertEqual((r["title"], r["start"], r["end"], r["venue"]), ("彫る漆", "2026-12-05", "2027-01-17", "展示室 1・2"))
+        self.assertIn("1400円", r["fee"])
+        self.assertTrue(r["closed"] and r["hours"])
+        # 個別ページの無い予告は仮ID、過去一覧は2009年の新創から
+        self.assertEqual(self.rec("nezu", "plan-20270130")["title"], "根津美術館の仏像コレクション")
+        self.assertEqual(self.rec("nezu", "v1")["start"] if ("nezu", "v1") in self.recs else "2009-10-07",
+                         min(x["start"] for (m, _), x in self.recs.items() if m == "nezu"))
+        # スケジュールと過去一覧の両方にある展覧会はスケジュールの展覧会名
+        self.assertEqual(self.rec("nezu", "v121")["title"], "舞楽装束")
+
+    def test_yamatane_double_dash_and_fee_cut(self):
+        r = self.rec("yamatane", "2026-yamatane-collection2")
+        self.assertEqual((r["start"], r["end"]), ("2026-12-12", "2027-03-07"))
+        self.assertEqual(r["category"], "開館60周年記念特別展 4")
+        self.assertNotIn("相互割引", r["fee"])
+        self.assertEqual(self.rec("yamatane", "2026-flower2026")["start"], "2026-02-28")
+        self.assertGreaterEqual(self.summary["museums"]["yamatane"]["listed"], 50)  # サイトマップの展覧会ページも一覧に入る
+
+    def test_sompo_schedule_and_detail(self):
+        r = self.rec("sompo", "2025-togoseiji-130th-anniversary")
+        self.assertEqual((r["title"], r["start"], r["end"]), ("生誕130年 東郷青児展", "2027-01-09", "2027-02-21"))
+        self.assertIn("1,600円", r["fee"])
+        self.assertIn("月曜日", r["closed"])
+        self.assertNotIn("説明文", r["closed"])
+        self.assertIn("10:00", r["hours"])
+        self.assertTrue(r["lastmod"])
+        self.assertTrue(self.rec("sompo", "2026-photography_and_architecture")["tentative"])
+
+    def test_hanga_ids_across_fiscal_years(self):
+        r = self.rec("hanga", "e638")
+        self.assertEqual((r["start"], r["end"], r["venue"], r["fee"]), ("2026-11-27", "2027-02-23", "常設展示室", "無料"))
+        self.assertEqual(r["category"], "ミニ企画展")
+        # 前年度の過去ページと今年度のスケジュールの両方にある展覧会は1件(番号のID)
+        self.assertEqual(self.rec("hanga", "e628")["url"], "https://hanga-museum.jp/exhibition/schedule/2026-628")
+        # HTMLコメントの中の古い年度(2017年度)は拾わない
+        self.assertNotIn(("hanga", "e333"), self.recs)
+
+    def test_kanagawamoma_venues(self):
+        r = self.rec("kanagawamoma", "2026-matsumoto-yoko")
+        self.assertEqual((r["venue"], r["start"], r["end"]), ("葉山館", "2026-11-28", "2027-02-28"))
+        self.assertIn("午前9時30分", r["hours"])
+        self.assertNotIn("開催時間", r["closed"])
+        self.assertEqual(self.rec("kanagawamoma", "2026-a-collection1")["venue"], "鎌倉別館")
+        self.assertEqual(self.rec("kanagawamoma", "x-h-20270313-k")["title"], "須田悦弘")
+        venues = {x["venue"] for (m, _), x in self.recs.items() if m == "kanagawamoma"}
+        self.assertEqual(venues, {"葉山館", "鎌倉別館"})
+        self.assertNotRegex(self.rec("kanagawamoma", "2025-uchima-ansei-and-toshiko")["title"], "あんせい")
+
     def test_titles_have_no_markup_leftovers(self):
         for r in self.recs.values():
             self.assertNotRegex(r["title"], r"-->|<|>", r["id"])
@@ -148,6 +197,31 @@ class OfflineCrawlTest(unittest.TestCase):
     def test_ids_are_safe(self):
         for (_, i) in self.recs:
             self.assertRegex(i, crawl.ID_RE)
+
+
+class OldDetailPagesTest(unittest.TestCase):
+    """過去分(--backfill)で読む古い個別ページ。日次の保存ページ巡回では予算の都合で読まない分を直接確かめる。"""
+
+    def test_sompo_2019(self):
+        from museums import sompo
+        f = sompo.parse_detail((FIX / "sompo-leo-lionni.html").read_text(encoding="utf-8"))
+        self.assertEqual(f["title"], "みんなのレオ・レオーニ展")
+        self.assertTrue(crawl.periods.parse_period(f["period_text"]))
+        self.assertTrue(f["fee"] and f["hours"])
+
+    def test_yamatane_2016(self):
+        from museums import yamatane
+        e = crawl.mc.Entry(id="2016-jakuchu", url="https://www.yamatane-museum.jp/exhibitions/2016/jakuchu.html")
+        f = yamatane.parse_detail((FIX / "yamatane-jakuchu.html").read_text(encoding="utf-8"), e)
+        self.assertTrue(f["title"].startswith("伊藤若冲"))
+        self.assertNotIn("（2016年）", f["title"])
+        self.assertEqual(crawl.periods.parse_period(f["period_text"])["start"], "2016-01-03")
+
+    def test_sompo_japanese_slug_id(self):
+        from museums import sompo
+        u = "https://www.sompo-museum.org/exhibitions/2014/%e3%82%af%e3%82%a4%e3%83%b3%e3%83%86%e3%83%83%e3%83%88/"
+        self.assertRegex(sompo._id(u), r"^2014-u[0-9a-f]{10}$")
+        self.assertEqual(sompo._id(u), sompo._id(u.upper().replace("HTTPS://WWW.SOMPO-MUSEUM.ORG/EXHIBITIONS/", "https://www.sompo-museum.org/exhibitions/")))
 
 
 class CleanTitleTest(unittest.TestCase):

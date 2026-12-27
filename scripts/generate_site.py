@@ -504,7 +504,7 @@ def render_top(items: list[dict], today: datetime.date, now: datetime.datetime) 
         f'<h2>これから始まる（{up_days}日以内）</h2><p class="lead">{len(starting)}件。始まる順。'
         '<a href="/upcoming/">もっと先の予定も見る</a></p>',
         render_grid(starting, today, f"{up_days}日以内に始まる展覧会はありません。"),
-        f'<p class="lead">開催中 {len(c["current"])}件・開催予定 {len(c["upcoming"])}件・記録 {len(items):,}件（{len(MUSEUMS)}館）。'
+        f'<p class="lead">開催中 {len(c["current"])}件・開催予定 {len(c["upcoming"])}件・記録 {len(items):,}件（{museums_with_records(items)}館）。'
         f'最終更新: {esc(now.strftime("%Y年%m月%d日 %H:%M"))}</p>',
         '<p class="more"><a href="/current/">開催中をすべて見る</a> ｜ <a href="/museums/">館別</a> ｜ '
         '<a href="/pref/">都道府県別</a> ｜ <a href="/month/">月別</a></p>',
@@ -539,7 +539,8 @@ def facts_rows(ex: dict) -> list[tuple[str, str]]:
     rows.append(("館", m["name"]))
     if ex.get("venue"):
         rows.append(("会場", ex["venue"]))
-    addr = m.get("address")
+    # 会場ごとに所在地が違う館(神奈川県立近代美術館の葉山館・鎌倉別館)は、会場の所在地を出す
+    addr = (m.get("venue_addresses") or {}).get(ex.get("venue")) or m.get("address")
     loc = addr if addr and addr.startswith(m.get("pref", "")) else f'{m.get("pref", "")}{m.get("city", "")}' + (f" {addr}" if addr else "")
     rows.append(("所在地", loc))
     for k, label in (("closed", "休館日"), ("hours", "開館時間"), ("fee", "観覧料")):
@@ -580,6 +581,18 @@ def render_ex_page(ex: dict, today: datetime.date, same_museum: list[dict]) -> s
                       extra_head=breadcrumb_ld(crumbs), header_ad=True)
 
 
+def museums_with_records(items) -> int:
+    """展覧会の記録がある館の数(巡回を止めていて記録が0件の館は数えない)。トップと館別の館数はこの数にそろえる。"""
+    return len({ex["museum"] for ex in items} & set(MUSEUMS))
+
+
+def museums_lead(items) -> str:
+    n = museums_with_records(items)
+    rest = len(MUSEUMS) - n
+    note = f"（このほか、いまは展覧会情報を取得できていない館が{rest}館あります）" if rest else ""
+    return f"展覧会を掲載している{n}館{note}。過去の記録は各館の公式サイトに残っている範囲から取り込んだものです。"
+
+
 def render_museums_index(items, today) -> str:
     by = defaultdict(list)
     for ex in items:
@@ -593,13 +606,15 @@ def render_museums_index(items, today) -> str:
              '<th>過去の記録</th></tr></thead><tbody>\n' + "\n".join(rows) + "\n</tbody></table></div>")
     crumbs = [("トップ", ""), ("館別", "museums/")]
     return list_page("館別の展覧会", "館別の展覧会", "掲載している美術館・博物館の一覧と、館ごとの開催中・これからの展覧会。",
-                     "museums/", crumbs, table, lead=f"掲載している{len(MUSEUMS)}館。過去の記録は各館の公式サイトに残っている範囲から取り込んだものです。")
+                     "museums/", crumbs, table, lead=museums_lead(items))
 
 
 def render_museum_page(m: dict, items, today, status_info: dict) -> str:
     c = classify(items, today)
     addr = m.get("address")
     loc = addr if addr and addr.startswith(m["pref"]) else f'{m["pref"]}{m.get("city", "")}' + (f" {addr}" if addr else "")
+    if m.get("venue_addresses"):
+        loc = "、".join(f"{k}（{v}）" for k, v in m["venue_addresses"].items())
     off = safe_http_url(m.get("official_url"))
     last_ok = status_info.get("last_ok")
     body = [f'<p class="lead">所在地：{esc(loc)} ｜ <a href="{esc(off)}" target="_blank" rel="noopener">公式サイト</a>'
