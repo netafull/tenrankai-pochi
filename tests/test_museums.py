@@ -46,7 +46,7 @@ class OfflineCrawlTest(unittest.TestCase):
         return r
 
     def test_museum_count(self):
-        self.assertEqual(len(self.slugs), 27)
+        self.assertEqual(len(self.slugs), 26)
 
     def test_all_museums_ok(self):
         bad = {s: r for s, r in self.summary["museums"].items() if r["status"] not in ("ok", "paused")}
@@ -223,15 +223,6 @@ class OfflineCrawlTest(unittest.TestCase):
         self.assertIn("1200円", r["fee"])
         self.assertEqual(self.rec("senoku", "t_202611_karamono")["end"], "2026-12-13")
 
-    def test_fuchu_kara_made(self):
-        r = self.rec("fuchu", "2026_PostalArt")
-        self.assertEqual((r["start"], r["end"]), ("2026-12-12", "2027-02-21"))
-        self.assertIn("800円", r["fee"])
-        self.assertNotIn("注記", r["fee"])
-        self.assertEqual(self.rec("fuchu", "2027_TaniBuncho")["end"], "2027-05-09")
-        # これまでの企画展は会期が無いので、個別ページを読むまでは記録しない(一覧の件数には入る)
-        self.assertGreaterEqual(self.summary["museums"]["fuchu"]["listed"], 100)
-
     def test_momas_schedule_and_kikaku_archive(self):
         r = self.rec("momas", "2026uchima")
         self.assertEqual((r["start"], r["end"], r["category"]), ("2026-10-10", "2027-01-17", "企画展"))
@@ -331,46 +322,6 @@ class OldDetailPagesTest(unittest.TestCase):
             self.assertRegex(e.id, crawl.ID_RE)
         with self.assertRaises(ValueError):
             senoku.parse_detail("<dl><dt>会期</dt><dd>2027.1.1～2027.2.1</dd><dt>会場</dt><dd>泉屋博古館（京都・鹿ヶ谷）</dd></dl>")
-
-    def test_fuchu_old_detail_with_parts(self):
-        from museums import fuchu
-        f = fuchu.parse_detail((FIX / "fuchu-haeru.html").read_text(encoding="utf-8"))
-        e = crawl.mc.Entry(id="2021_1_haeru", url="x", title="映えるNIPPON", period_text=f["period_text"],
-                           period_extra=f["period_extra"])
-        rec = crawl.build_record("fuchu", e, TODAY)
-        self.assertEqual((rec["start"], rec["end"]), ("2021-05-22", "2021-07-11"))
-        self.assertEqual([p["label"] for p in rec["parts"]], ["前期", "後期"])
-
-    def test_fuchu_period_without_year(self):
-        from museums import fuchu
-        html = ("<title>x</title><h2>会期</h2><p>3月4日（土曜日）から4月16日（日曜日）</p>"
-                "<h2>開館時間</h2><p>午前10時から午後5時</p><p>注記：入場は午後4時半まで</p>")
-        past = {e.id: e for e in fuchu.parse_past((FIX / "fuchu-kikakuitiran.html").read_text(encoding="utf-8"))}
-        e = past["aododenzen"]
-        self.assertEqual(e.ref_year, 2006)
-        f = fuchu.parse_detail(html, e, TODAY)
-        self.assertNotIn("注記", f["hours"] or "")
-        e.period_text = f["period_text"]
-        rec = crawl.build_record("fuchu", e, TODAY)
-        self.assertEqual((rec["start"], rec["end"]), ("2006-03-04", "2006-04-16"))
-        unknown = crawl.mc.Entry(id="unknown", url="https://www.city.fuchu.tokyo.jp/art/x.html", title="x")
-        self.assertIsNone(fuchu.parse_detail(html, unknown, TODAY)["period_text"])
-        self.assertTrue(set(fuchu.YEARS) <= set(past))
-
-    def test_fuchu_old_combined_heading_and_no_heading(self):
-        # 「会期・開館時間」とまとめた見出し(2008〜2012年ごろ)と、見出しが無いページ(南蛮)
-        from museums import fuchu
-        f = fuchu.parse_detail((FIX / "fuchu-jinbutsu.html").read_text(encoding="utf-8"))
-        e = crawl.mc.Entry(id="jinbutsu", url="x", title="x", period_text=f["period_text"],
-                           period_extra=f["period_extra"])
-        rec = crawl.build_record("fuchu", e, TODAY)
-        self.assertEqual((rec["start"], rec["end"]), ("2011-03-25", "2011-05-08"))
-        self.assertEqual([p["label"] for p in rec["parts"]], ["前期", "後期"])
-        n = fuchu.parse_detail((FIX / "fuchu-nanban.html").read_text(encoding="utf-8"))
-        e = crawl.mc.Entry(id="nanban", url="x", title="x", period_text=n["period_text"])
-        rec = crawl.build_record("fuchu", e, TODAY)
-        self.assertEqual((rec["start"], rec["end"]), ("2008-03-15", "2008-05-11"))
-        self.assertNotIn("注記", f["fee"] or "")
 
     def test_ota_japanese_slug_id(self):
         # 日本語(%エンコード)の slug は「u」+ハッシュ。英数字の slug はそのまま
