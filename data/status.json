@@ -90,5 +90,30 @@
   "listed": 2,
   "fail_streak": 0,
   "last_error": null
+ },
+ "sompo": {
+  "last_ok": "2026-12-27",
+  "fail_streak": 0,
+  "last_error": null
+ },
+ "hanga": {
+  "last_ok": "2026-12-27",
+  "fail_streak": 0,
+  "last_error": null
+ },
+ "kanagawamoma": {
+  "last_ok": "2026-12-27",
+  "fail_streak": 0,
+  "last_error": null
+ },
+ "nezu": {
+  "last_ok": "2026-12-27",
+  "fail_streak": 0,
+  "last_error": null
+ },
+ "yamatane": {
+  "last_ok": "2026-12-27",
+  "fail_streak": 0,
+  "last_error": null
  }
 }

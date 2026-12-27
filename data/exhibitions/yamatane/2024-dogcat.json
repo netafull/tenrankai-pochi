@@ -1,0 +1,34 @@
+{
+ "museum": "yamatane",
+ "id": "2024-dogcat",
+ "url": "https://www.yamatane-museum.jp/exhibitions/2024/dogcat.html",
+ "title": "犬派？猫派？ ―俵屋宗達、竹内栖鳳、藤田嗣治から山口晃まで―",
+ "category": "特別展",
+ "start": "2024-05-12",
+ "end": "2024-07-07",
+ "end_note": null,
+ "parts": [
+  {
+   "label": "前期",
+   "start": "2024-05-12",
+   "end": "2024-06-09"
+  },
+  {
+   "label": "後期",
+   "start": "2024-06-11",
+   "end": "2024-07-07"
+  }
+ ],
+ "period_text": "2024年5月12日(日)～7月7日(日)",
+ "venue": "山種美術館",
+ "closed": "月曜日",
+ "hours": "午前10時～午後5時(入館は午後4時30分まで)",
+ "fee": "一般1400円(1200円)、大学生・高校生1100円（1000円）、中学生以下無料(付添者の同伴が必要です)",
+ "tentative": false,
+ "lastmod": null,
+ "first_seen": "2026-12-27",
+ "initial": true,
+ "detail_on": "2026-12-27",
+ "updated_on": "2026-12-27",
+ "history": []
+}

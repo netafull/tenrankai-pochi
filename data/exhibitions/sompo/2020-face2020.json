@@ -1,0 +1,23 @@
+{
+ "museum": "sompo",
+ "id": "2020-face2020",
+ "url": "https://www.sompo-museum.org/exhibitions/2020/face2020/",
+ "title": "FACE展 2020",
+ "category": null,
+ "start": "2020-02-15",
+ "end": "2020-03-15",
+ "end_note": null,
+ "parts": [],
+ "period_text": "2020.02.15（土）- 03.15（日）",
+ "venue": null,
+ "closed": "月曜日※展示替期間／年末年始 ※ 祝日・振替休日の場合は開館 ※ 2月24日は開館、翌25日も開館",
+ "hours": "10：00 ― 18：00（入館は閉館30分前まで）",
+ "fee": "一般 個人600円・前売／団体※500円、高校生以下 個人無料・前売／団体※無料",
+ "tentative": false,
+ "lastmod": "2026-08-12T11:50:27+09:00",
+ "first_seen": "2026-12-27",
+ "initial": true,
+ "detail_on": "2026-12-27",
+ "updated_on": "2026-12-27",
+ "history": []
+}

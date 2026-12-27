@@ -1,0 +1,23 @@
+{
+ "museum": "sompo",
+ "id": "2024-modern-art",
+ "url": "https://www.sompo-museum.org/exhibitions/2024/modern-art/",
+ "title": "モダンアートの街・新宿",
+ "category": null,
+ "start": "2026-01-10",
+ "end": "2026-02-15",
+ "end_note": null,
+ "parts": [],
+ "period_text": "2026.01.10（土）- 02.15（日）",
+ "venue": null,
+ "closed": "月曜日、1月13日（ただし1月12日は開館）",
+ "hours": "10:00 - 18:00（金曜日は20:00まで）（入館は閉館30分前まで）",
+ "fee": "一般（26歳以上） 当日券1,500円・事前購入券1,400円、25歳以下 当日券1,100円・事前購入券1,000円、小中高校生 当日券無料・事前購入券無料、障がい者手帳をお持ちの方 当日券無料・事前購入券無料",
+ "tentative": false,
+ "lastmod": "2026-08-04T11:09:14+09:00",
+ "first_seen": "2026-12-27",
+ "initial": true,
+ "detail_on": "2026-12-27",
+ "updated_on": "2026-12-27",
+ "history": []
+}
