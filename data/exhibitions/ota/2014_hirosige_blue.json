@@ -1,0 +1,34 @@
+{
+ "museum": "ota",
+ "id": "2014_hirosige_blue",
+ "url": "https://www.ukiyoe-ota-muse.jp/exhibition/2014_hirosige_blue",
+ "title": "『広重ブルー －世界を魅了した青』",
+ "category": "企画展",
+ "start": "2014-04-01",
+ "end": "2014-05-28",
+ "end_note": null,
+ "parts": [
+  {
+   "label": "前期",
+   "start": "2014-04-01",
+   "end": "2014-04-27"
+  },
+  {
+   "label": "後期",
+   "start": "2014-05-01",
+   "end": "2014-05-28"
+  }
+ ],
+ "period_text": "2014年4月1日（火）～5月28日（水）",
+ "venue": null,
+ "closed": null,
+ "hours": null,
+ "fee": null,
+ "tentative": false,
+ "lastmod": null,
+ "first_seen": "2026-12-27",
+ "initial": true,
+ "detail_on": null,
+ "updated_on": "2026-12-27",
+ "history": []
+}

@@ -1,0 +1,23 @@
+{
+ "museum": "chiba",
+ "id": "event-11041",
+ "url": "https://www.chiba-muse.or.jp/ART/exhibition/events/event-11041/",
+ "title": "大髙正人展―建築と都市のヒューマニズム―",
+ "category": "企画展",
+ "start": "2027-01-30",
+ "end": "2027-04-11",
+ "end_note": null,
+ "parts": [],
+ "period_text": "2027年01月30日（土）～2027年04月11日（日）",
+ "venue": "千葉県立美術館 第1・2・3・7・8展示室",
+ "closed": "月曜日(ただし3月22日(月)は開館)、3月23日(火)",
+ "hours": "午前9時~午後4時30分(入場は午後4時まで)",
+ "fee": "一般1,000円(団体一般800円)、高大生500円(団体高大生400円)",
+ "tentative": false,
+ "lastmod": null,
+ "first_seen": "2026-12-27",
+ "initial": true,
+ "detail_on": "2026-12-27",
+ "updated_on": "2026-12-27",
+ "history": []
+}

@@ -1,0 +1,34 @@
+{
+ "museum": "ota",
+ "id": "edonoaku2",
+ "url": "https://www.ukiyoe-ota-muse.jp/exhibition/edonoaku2",
+ "title": "江戸の悪 PARTⅡ",
+ "category": "特別展",
+ "start": "2018-06-02",
+ "end": "2018-07-29",
+ "end_note": null,
+ "parts": [
+  {
+   "label": "前期",
+   "start": "2018-06-02",
+   "end": "2018-06-27"
+  },
+  {
+   "label": "後期",
+   "start": "2018-06-30",
+   "end": "2018-07-29"
+  }
+ ],
+ "period_text": "2018年6月2日（土）～7月29日（日）",
+ "venue": null,
+ "closed": null,
+ "hours": null,
+ "fee": null,
+ "tentative": false,
+ "lastmod": null,
+ "first_seen": "2026-12-27",
+ "initial": true,
+ "detail_on": null,
+ "updated_on": "2026-12-27",
+ "history": []
+}

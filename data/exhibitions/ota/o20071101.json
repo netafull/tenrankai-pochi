@@ -1,0 +1,34 @@
+{
+ "museum": "ota",
+ "id": "o20071101",
+ "url": "https://www.ukiyoe-ota-muse.jp/exhibition/before2007",
+ "title": "特別展 肉筆広重展 初代から四代まで",
+ "category": null,
+ "start": "2007-11-01",
+ "end": "2007-12-12",
+ "end_note": null,
+ "parts": [
+  {
+   "label": "前期",
+   "start": "2007-11-01",
+   "end": "2007-11-25"
+  },
+  {
+   "label": "後期",
+   "start": "2007-12-01",
+   "end": "2007-12-12"
+  }
+ ],
+ "period_text": "前期：2007年11月1日（木）～11月25日（日）",
+ "venue": null,
+ "closed": null,
+ "hours": null,
+ "fee": null,
+ "tentative": false,
+ "lastmod": null,
+ "first_seen": "2026-12-27",
+ "initial": true,
+ "detail_on": null,
+ "updated_on": "2026-12-27",
+ "history": []
+}

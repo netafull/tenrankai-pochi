@@ -1,0 +1,34 @@
+{
+ "museum": "ota",
+ "id": "o19911101",
+ "url": "https://www.ukiyoe-ota-muse.jp/exhibition/before2007",
+ "title": "長瀬武郎コレクション 葛飾北斎展",
+ "category": null,
+ "start": "1991-11-01",
+ "end": "1991-12-18",
+ "end_note": null,
+ "parts": [
+  {
+   "label": "前期",
+   "start": "1991-11-01",
+   "end": "1991-11-24"
+  },
+  {
+   "label": "後期",
+   "start": "1991-12-01",
+   "end": "1991-12-18"
+  }
+ ],
+ "period_text": "前期：1991年11月1日～24日",
+ "venue": null,
+ "closed": null,
+ "hours": null,
+ "fee": null,
+ "tentative": false,
+ "lastmod": null,
+ "first_seen": "2026-12-27",
+ "initial": true,
+ "detail_on": null,
+ "updated_on": "2026-12-27",
+ "history": []
+}

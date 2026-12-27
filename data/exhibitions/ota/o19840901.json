@@ -1,0 +1,34 @@
+{
+ "museum": "ota",
+ "id": "o19840901",
+ "url": "https://www.ukiyoe-ota-muse.jp/exhibition/before2007",
+ "title": "銅版画の先駆者 司馬江漢展",
+ "category": null,
+ "start": "1984-09-01",
+ "end": "1984-10-24",
+ "end_note": null,
+ "parts": [
+  {
+   "label": "前期",
+   "start": "1984-09-01",
+   "end": "1984-09-27"
+  },
+  {
+   "label": "後期",
+   "start": "1984-10-02",
+   "end": "1984-10-24"
+  }
+ ],
+ "period_text": "前期：1984年9月1日～27日",
+ "venue": null,
+ "closed": null,
+ "hours": null,
+ "fee": null,
+ "tentative": false,
+ "lastmod": null,
+ "first_seen": "2026-12-27",
+ "initial": true,
+ "detail_on": null,
+ "updated_on": "2026-12-27",
+ "history": []
+}

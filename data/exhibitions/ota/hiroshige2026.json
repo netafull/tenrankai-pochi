@@ -1,0 +1,34 @@
+{
+ "museum": "ota",
+ "id": "hiroshige2026",
+ "url": "https://www.ukiyoe-ota-muse.jp/hiroshige2026/",
+ "title": "歌川広重「名所江戸百景」 最後の挑戦",
+ "category": null,
+ "start": "2026-04-15",
+ "end": "2026-06-14",
+ "end_note": null,
+ "parts": [
+  {
+   "label": "前期",
+   "start": "2026-04-15",
+   "end": "2026-05-10"
+  },
+  {
+   "label": "後期",
+   "start": "2026-05-15",
+   "end": "2026-06-14"
+  }
+ ],
+ "period_text": "2026年4月15日（水）～6月14日（日）",
+ "venue": null,
+ "closed": null,
+ "hours": null,
+ "fee": "一般 1200円 大高生 800円 中学生（15歳）以下無料",
+ "tentative": false,
+ "lastmod": null,
+ "first_seen": "2026-12-27",
+ "initial": true,
+ "detail_on": null,
+ "updated_on": "2026-12-27",
+ "history": []
+}

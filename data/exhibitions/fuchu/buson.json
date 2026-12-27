@@ -1,0 +1,34 @@
+{
+ "museum": "fuchu",
+ "id": "buson",
+ "url": "https://www.city.fuchu.tokyo.jp/art/tenrankai/kikakuitiran/buson.html",
+ "title": "春の江戸絵画まつり 与謝蕪村 「ぎこちない」を芸術にした画家",
+ "category": null,
+ "start": "2021-03-13",
+ "end": "2021-05-09",
+ "end_note": null,
+ "parts": [
+  {
+   "label": "前期",
+   "start": "2021-03-13",
+   "end": "2021-04-11"
+  },
+  {
+   "label": "後期",
+   "start": "2021-04-13",
+   "end": "2021-05-09"
+  }
+ ],
+ "period_text": "2021年3月13日（土曜日）から5月9日（日曜日）まで",
+ "venue": null,
+ "closed": "月曜日（5月3日は開館）",
+ "hours": "午前10時から午後5時（入場は午後4時30分まで）",
+ "fee": "一般700円（560円）、高校生・大学生350円（280円）、小学生・中学生150円（120円）",
+ "tentative": false,
+ "lastmod": null,
+ "first_seen": "2026-12-27",
+ "initial": true,
+ "detail_on": "2026-12-27",
+ "updated_on": "2026-12-27",
+ "history": []
+}

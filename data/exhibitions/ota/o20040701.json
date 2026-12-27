@@ -1,0 +1,34 @@
+{
+ "museum": "ota",
+ "id": "o20040701",
+ "url": "https://www.ukiyoe-ota-muse.jp/exhibition/before2007",
+ "title": "特別展 遊べや遊べ！ 子ども浮世絵展",
+ "category": null,
+ "start": "2004-07-01",
+ "end": "2004-08-25",
+ "end_note": null,
+ "parts": [
+  {
+   "label": "前期",
+   "start": "2004-07-01",
+   "end": "2004-07-25"
+  },
+  {
+   "label": "後期",
+   "start": "2004-08-01",
+   "end": "2004-08-25"
+  }
+ ],
+ "period_text": "前期：2004年7月1日（木）～7月25日（日）",
+ "venue": null,
+ "closed": null,
+ "hours": null,
+ "fee": null,
+ "tentative": false,
+ "lastmod": null,
+ "first_seen": "2026-12-27",
+ "initial": true,
+ "detail_on": null,
+ "updated_on": "2026-12-27",
+ "history": []
+}

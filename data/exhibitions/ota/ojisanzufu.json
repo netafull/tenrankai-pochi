@@ -1,0 +1,34 @@
+{
+ "museum": "ota",
+ "id": "ojisanzufu",
+ "url": "https://www.ukiyoe-ota-muse.jp/exhibition/ojisanzufu",
+ "title": "広重おじさん図譜",
+ "category": null,
+ "start": "2023-02-03",
+ "end": "2023-03-26",
+ "end_note": null,
+ "parts": [
+  {
+   "label": "前期",
+   "start": "2023-02-03",
+   "end": "2023-02-26"
+  },
+  {
+   "label": "後期",
+   "start": "2023-03-03",
+   "end": "2023-03-26"
+  }
+ ],
+ "period_text": "2023年2月3日（金）～3月26日（日）",
+ "venue": null,
+ "closed": null,
+ "hours": null,
+ "fee": "一般 800円 大高生 600円 中学生以下無料",
+ "tentative": false,
+ "lastmod": null,
+ "first_seen": "2026-12-27",
+ "initial": true,
+ "detail_on": null,
+ "updated_on": "2026-12-27",
+ "history": []
+}

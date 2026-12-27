@@ -1,0 +1,34 @@
+{
+ "museum": "ota",
+ "id": "uchiwa",
+ "url": "https://www.ukiyoe-ota-muse.jp/uchiwa/",
+ "title": "国芳の団扇絵 ―猫と歌舞伎とチャキチャキ娘",
+ "category": null,
+ "start": "2024-06-01",
+ "end": "2024-07-28",
+ "end_note": null,
+ "parts": [
+  {
+   "label": "前期",
+   "start": "2024-06-01",
+   "end": "2024-06-25"
+  },
+  {
+   "label": "後期",
+   "start": "2024-06-29",
+   "end": "2024-07-28"
+  }
+ ],
+ "period_text": "2024年6月1日（土）～7月28日（日）",
+ "venue": null,
+ "closed": null,
+ "hours": null,
+ "fee": "一般 1000円 大高生 700円 中学生（15歳）以下無料",
+ "tentative": false,
+ "lastmod": null,
+ "first_seen": "2026-12-27",
+ "initial": true,
+ "detail_on": null,
+ "updated_on": "2026-12-27",
+ "history": []
+}

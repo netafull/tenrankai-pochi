@@ -1,0 +1,39 @@
+{
+ "museum": "ota",
+ "id": "2014_youkai_daizukan",
+ "url": "https://www.ukiyoe-ota-muse.jp/exhibition/2014_youkai_daizukan",
+ "title": "『江戸妖怪大図鑑』",
+ "category": "特別展",
+ "start": "2014-07-01",
+ "end": "2014-09-25",
+ "end_note": null,
+ "parts": [
+  {
+   "label": "第1部",
+   "start": "2014-07-01",
+   "end": "2014-07-27"
+  },
+  {
+   "label": "第2部",
+   "start": "2014-08-01",
+   "end": "2014-08-26"
+  },
+  {
+   "label": "第3部",
+   "start": "2014-08-30",
+   "end": "2014-09-25"
+  }
+ ],
+ "period_text": "2014年7月1日(火)～9月25日(木)",
+ "venue": null,
+ "closed": null,
+ "hours": null,
+ "fee": null,
+ "tentative": false,
+ "lastmod": null,
+ "first_seen": "2026-12-27",
+ "initial": true,
+ "detail_on": null,
+ "updated_on": "2026-12-27",
+ "history": []
+}

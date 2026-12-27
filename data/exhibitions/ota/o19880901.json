@@ -1,0 +1,34 @@
+{
+ "museum": "ota",
+ "id": "o19880901",
+ "url": "https://www.ukiyoe-ota-muse.jp/exhibition/before2007",
+ "title": "浮世絵 江戸の一年展",
+ "category": null,
+ "start": "1988-09-01",
+ "end": "1988-10-23",
+ "end_note": null,
+ "parts": [
+  {
+   "label": "前期",
+   "start": "1988-09-01",
+   "end": "1988-09-25"
+  },
+  {
+   "label": "後期",
+   "start": "1988-10-01",
+   "end": "1988-10-23"
+  }
+ ],
+ "period_text": "前期：1988年9月1日～25日",
+ "venue": null,
+ "closed": null,
+ "hours": null,
+ "fee": null,
+ "tentative": false,
+ "lastmod": null,
+ "first_seen": "2026-12-27",
+ "initial": true,
+ "detail_on": null,
+ "updated_on": "2026-12-27",
+ "history": []
+}

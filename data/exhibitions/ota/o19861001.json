@@ -1,0 +1,34 @@
+{
+ "museum": "ota",
+ "id": "o19861001",
+ "url": "https://www.ukiyoe-ota-muse.jp/exhibition/before2007",
+ "title": "歌川派展 国貞・国芳・広重を中心として",
+ "category": null,
+ "start": "1986-10-01",
+ "end": "1986-11-23",
+ "end_note": null,
+ "parts": [
+  {
+   "label": "前期",
+   "start": "1986-10-01",
+   "end": "1986-10-26"
+  },
+  {
+   "label": "後期",
+   "start": "1986-11-01",
+   "end": "1986-11-23"
+  }
+ ],
+ "period_text": "前期：1986年10月1日～26日",
+ "venue": null,
+ "closed": null,
+ "hours": null,
+ "fee": null,
+ "tentative": false,
+ "lastmod": null,
+ "first_seen": "2026-12-27",
+ "initial": true,
+ "detail_on": null,
+ "updated_on": "2026-12-27",
+ "history": []
+}

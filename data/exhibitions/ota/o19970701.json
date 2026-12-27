@@ -1,0 +1,34 @@
+{
+ "museum": "ota",
+ "id": "o19970701",
+ "url": "https://www.ukiyoe-ota-muse.jp/exhibition/before2007",
+ "title": "近代浮世絵名品展 芳年・国周・暁斎・清親",
+ "category": null,
+ "start": "1997-07-01",
+ "end": "1997-08-26",
+ "end_note": null,
+ "parts": [
+  {
+   "label": "前期",
+   "start": "1997-07-01",
+   "end": "1997-07-26"
+  },
+  {
+   "label": "後期",
+   "start": "1997-08-01",
+   "end": "1997-08-26"
+  }
+ ],
+ "period_text": "前期：1997年7月1日～26日",
+ "venue": null,
+ "closed": null,
+ "hours": null,
+ "fee": null,
+ "tentative": false,
+ "lastmod": null,
+ "first_seen": "2026-12-27",
+ "initial": true,
+ "detail_on": null,
+ "updated_on": "2026-12-27",
+ "history": []
+}

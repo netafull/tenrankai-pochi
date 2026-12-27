@@ -1,0 +1,34 @@
+{
+ "museum": "ota",
+ "id": "o20051001",
+ "url": "https://www.ukiyoe-ota-muse.jp/exhibition/before2007",
+ "title": "特別展 浮世絵の楽器たち",
+ "category": null,
+ "start": "2005-10-01",
+ "end": "2005-11-26",
+ "end_note": null,
+ "parts": [
+  {
+   "label": "前期",
+   "start": "2005-10-01",
+   "end": "2005-10-26"
+  },
+  {
+   "label": "後期",
+   "start": "2005-11-01",
+   "end": "2005-11-26"
+  }
+ ],
+ "period_text": "前期：2005年10月1日（土）～10月26日（水）",
+ "venue": null,
+ "closed": null,
+ "hours": null,
+ "fee": null,
+ "tentative": false,
+ "lastmod": null,
+ "first_seen": "2026-12-27",
+ "initial": true,
+ "detail_on": null,
+ "updated_on": "2026-12-27",
+ "history": []
+}

@@ -1,0 +1,34 @@
+{
+ "museum": "fuchu",
+ "id": "hesomagari",
+ "url": "https://www.city.fuchu.tokyo.jp/art/tenrankai/kikakuitiran/hesomagari.html",
+ "title": "春の江戸絵画まつり へそまがり日本美術 禅画からヘタウマまで",
+ "category": null,
+ "start": "2019-03-16",
+ "end": "2019-05-12",
+ "end_note": null,
+ "parts": [
+  {
+   "label": "前期",
+   "start": "2019-03-16",
+   "end": "2019-04-14"
+  },
+  {
+   "label": "後期",
+   "start": "2019-04-16",
+   "end": "2019-05-12"
+  }
+ ],
+ "period_text": "2019年3月16日（土曜日）から5月12日（日曜日）まで",
+ "venue": null,
+ "closed": "月曜日（4月29日、5月6日は開館）、5月7日（火曜日）",
+ "hours": "午前10時から午後5時（入場は午後4時30分まで）",
+ "fee": "一般700円（560円）、高校生・大学生350円（280円）、小学生・中学生150円（120円）",
+ "tentative": false,
+ "lastmod": null,
+ "first_seen": "2026-12-27",
+ "initial": true,
+ "detail_on": "2026-12-27",
+ "updated_on": "2026-12-27",
+ "history": []
+}

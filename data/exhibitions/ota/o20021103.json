@@ -1,0 +1,34 @@
+{
+ "museum": "ota",
+ "id": "o20021103",
+ "url": "https://www.ukiyoe-ota-muse.jp/exhibition/before2007",
+ "title": "浮世絵 －西洋表現の受容－",
+ "category": null,
+ "start": "2002-11-03",
+ "end": "2002-12-20",
+ "end_note": null,
+ "parts": [
+  {
+   "label": "前期",
+   "start": "2002-11-03",
+   "end": "2002-11-26"
+  },
+  {
+   "label": "後期",
+   "start": "2002-12-01",
+   "end": "2002-12-20"
+  }
+ ],
+ "period_text": "前期：2002年11月3（日）～11月26日（火）",
+ "venue": null,
+ "closed": null,
+ "hours": null,
+ "fee": null,
+ "tentative": false,
+ "lastmod": null,
+ "first_seen": "2026-12-27",
+ "initial": true,
+ "detail_on": null,
+ "updated_on": "2026-12-27",
+ "history": []
+}

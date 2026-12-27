@@ -1,0 +1,34 @@
+{
+ "museum": "ota",
+ "id": "tsutaya-juzaburo-and-the-chronicles-of-publishers",
+ "url": "https://www.ukiyoe-ota-muse.jp/tsutaya-juzaburo-and-the-chronicles-of-publishers/",
+ "title": "蔦屋重三郎と版元列伝",
+ "category": null,
+ "start": "2025-08-30",
+ "end": "2025-11-03",
+ "end_note": null,
+ "parts": [
+  {
+   "label": "前期",
+   "start": "2025-08-30",
+   "end": "2025-09-28"
+  },
+  {
+   "label": "後期",
+   "start": "2025-10-03",
+   "end": "2025-11-03"
+  }
+ ],
+ "period_text": "2025年8月30日（土）～11月3日（月・祝）",
+ "venue": null,
+ "closed": null,
+ "hours": null,
+ "fee": "一般 1200円 大高生 800円 中学生（15歳）以下無料",
+ "tentative": false,
+ "lastmod": null,
+ "first_seen": "2026-12-27",
+ "initial": true,
+ "detail_on": null,
+ "updated_on": "2026-12-27",
+ "history": []
+}

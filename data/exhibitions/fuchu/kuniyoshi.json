@@ -1,0 +1,34 @@
+{
+ "museum": "fuchu",
+ "id": "kuniyoshi",
+ "url": "https://www.city.fuchu.tokyo.jp/art/tenrankai/kikakuitiran/kuniyoshi.html",
+ "title": "歌川国芳 奇と笑いの木版画",
+ "category": null,
+ "start": "2027-03-20",
+ "end": "2027-05-09",
+ "end_note": null,
+ "parts": [
+  {
+   "label": "前期",
+   "start": "2027-03-20",
+   "end": "2027-04-18"
+  },
+  {
+   "label": "後期",
+   "start": "2027-04-20",
+   "end": "2027-05-09"
+  }
+ ],
+ "period_text": "前期 3月20日（土曜日）から4月18日（日曜日）",
+ "venue": null,
+ "closed": "月曜日（3月22日、5月3日をのぞく）、3月23日（火曜日）、4月30日（金曜日）、5月6日（木曜日）",
+ "hours": "午前10時から午後5時まで 注記：入場は午後4時半までです。",
+ "fee": "一般600円、高校生・大学生300円、小学生・中学生150円",
+ "tentative": false,
+ "lastmod": null,
+ "first_seen": "2026-12-27",
+ "initial": true,
+ "detail_on": "2026-12-27",
+ "updated_on": "2026-12-27",
+ "history": []
+}

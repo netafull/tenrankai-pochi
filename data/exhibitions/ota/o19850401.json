@@ -1,0 +1,34 @@
+{
+ "museum": "ota",
+ "id": "o19850401",
+ "url": "https://www.ukiyoe-ota-muse.jp/exhibition/before2007",
+ "title": "開館5周年記念 太田記念美術館所蔵 肉筆浮世絵名品展 －師宣から清親まで－",
+ "category": null,
+ "start": "1985-04-01",
+ "end": "1985-05-24",
+ "end_note": null,
+ "parts": [
+  {
+   "label": "前期",
+   "start": "1985-04-01",
+   "end": "1985-04-24"
+  },
+  {
+   "label": "後期",
+   "start": "1985-05-01",
+   "end": "1985-05-24"
+  }
+ ],
+ "period_text": "前期：1985年4月1日～24日",
+ "venue": null,
+ "closed": null,
+ "hours": null,
+ "fee": null,
+ "tentative": false,
+ "lastmod": null,
+ "first_seen": "2026-12-27",
+ "initial": true,
+ "detail_on": null,
+ "updated_on": "2026-12-27",
+ "history": []
+}

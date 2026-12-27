@@ -1,0 +1,34 @@
+{
+ "museum": "ota",
+ "id": "animalsmonsters",
+ "url": "https://www.ukiyoe-ota-muse.jp/animalsmonsters/",
+ "title": "アニマル＆モンスター かわいい・怖い・ちょっと変",
+ "category": null,
+ "start": "2026-06-23",
+ "end": "2026-08-23",
+ "end_note": null,
+ "parts": [
+  {
+   "label": "前期",
+   "start": "2026-06-23",
+   "end": "2026-07-20"
+  },
+  {
+   "label": "後期",
+   "start": "2026-07-25",
+   "end": "2026-08-23"
+  }
+ ],
+ "period_text": "2026年6月23日（火）～8月23日（日）",
+ "venue": null,
+ "closed": null,
+ "hours": null,
+ "fee": "一般 1200円 大高生 800円 中学生（15歳）以下無料",
+ "tentative": false,
+ "lastmod": null,
+ "first_seen": "2026-12-27",
+ "initial": true,
+ "detail_on": null,
+ "updated_on": "2026-12-27",
+ "history": []
+}

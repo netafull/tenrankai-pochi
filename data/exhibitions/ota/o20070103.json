@@ -1,0 +1,34 @@
+{
+ "museum": "ota",
+ "id": "o20070103",
+ "url": "https://www.ukiyoe-ota-muse.jp/exhibition/before2007",
+ "title": "特別展 初公開 ギメ東洋美術館所蔵浮世絵名品展",
+ "category": null,
+ "start": "2007-01-03",
+ "end": "2007-02-25",
+ "end_note": null,
+ "parts": [
+  {
+   "label": "前期",
+   "start": "2007-01-03",
+   "end": "2007-01-26"
+  },
+  {
+   "label": "後期",
+   "start": "2007-02-01",
+   "end": "2007-02-25"
+  }
+ ],
+ "period_text": "前期：2007年1月3日（水）～1月26日（金）",
+ "venue": null,
+ "closed": null,
+ "hours": null,
+ "fee": null,
+ "tentative": false,
+ "lastmod": null,
+ "first_seen": "2026-12-27",
+ "initial": true,
+ "detail_on": null,
+ "updated_on": "2026-12-27",
+ "history": []
+}

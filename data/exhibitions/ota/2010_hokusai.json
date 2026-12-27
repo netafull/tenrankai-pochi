@@ -1,0 +1,34 @@
+{
+ "museum": "ota",
+ "id": "2010_hokusai",
+ "url": "https://www.ukiyoe-ota-muse.jp/exhibition/2010%e5%b9%b4/2010_hokusai",
+ "title": "『生誕250周年記念 -北斎とその時代-』",
+ "category": "特別展",
+ "start": "2010-06-01",
+ "end": "2010-07-25",
+ "end_note": null,
+ "parts": [
+  {
+   "label": "前期",
+   "start": "2010-06-01",
+   "end": "2010-06-27"
+  },
+  {
+   "label": "後期",
+   "start": "2010-07-01",
+   "end": "2010-07-25"
+  }
+ ],
+ "period_text": "2010年6月1日（火）～7月25日（日）",
+ "venue": null,
+ "closed": null,
+ "hours": null,
+ "fee": null,
+ "tentative": false,
+ "lastmod": null,
+ "first_seen": "2026-12-27",
+ "initial": true,
+ "detail_on": null,
+ "updated_on": "2026-12-27",
+ "history": []
+}

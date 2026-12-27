@@ -1,0 +1,34 @@
+{
+ "museum": "ota",
+ "id": "u39c2204a2c",
+ "url": "https://www.ukiyoe-ota-muse.jp/exhibition/%e6%98%8e%e6%b2%bb%e7%b6%ad%e6%96%b0150%e5%b9%b4%e3%80%80%e5%b9%95%e6%9c%ab%e3%83%bb%e6%98%8e%e6%b2%bb",
+ "title": "明治維新150年 幕末・明治 ―激動する浮世絵",
+ "category": "企画展",
+ "start": "2018-01-05",
+ "end": "2018-02-25",
+ "end_note": null,
+ "parts": [
+  {
+   "label": "前期",
+   "start": "2018-01-05",
+   "end": "2018-01-28"
+  },
+  {
+   "label": "後期",
+   "start": "2018-02-02",
+   "end": "2018-02-25"
+  }
+ ],
+ "period_text": "2018年1月5日（金）～2月25日（日）",
+ "venue": null,
+ "closed": null,
+ "hours": null,
+ "fee": null,
+ "tentative": false,
+ "lastmod": null,
+ "first_seen": "2026-12-27",
+ "initial": true,
+ "detail_on": null,
+ "updated_on": "2026-12-27",
+ "history": []
+}
