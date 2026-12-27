@@ -1,0 +1,34 @@
+{
+ "museum": "yamatane",
+ "id": "2019-hayamigyoshu",
+ "url": "https://www.yamatane-museum.jp/exhibitions/2019/hayamigyoshu.html",
+ "title": "生誕125年記念 速水御舟",
+ "category": "山種美術館 広尾開館10周年記念特別展",
+ "start": "2019-06-08",
+ "end": "2019-08-04",
+ "end_note": null,
+ "parts": [
+  {
+   "label": "前期",
+   "start": "2019-06-08",
+   "end": "2019-07-07"
+  },
+  {
+   "label": "後期",
+   "start": "2019-07-09",
+   "end": "2019-08-04"
+  }
+ ],
+ "period_text": "2019年6月8日(土)～8月4日(日)",
+ "venue": "山種美術館",
+ "closed": "月曜日［但し、7/15(月・祝)は開館、7/16(火)は休館］",
+ "hours": "午前10時～午後5時（入館は午後4時30分まで）",
+ "fee": "一般1200円(1000円)、大学生・高校生900円(800円)、中学生以下無料",
+ "tentative": false,
+ "lastmod": null,
+ "first_seen": "2026-12-27",
+ "initial": true,
+ "detail_on": "2026-12-27",
+ "updated_on": "2026-12-27",
+ "history": []
+}

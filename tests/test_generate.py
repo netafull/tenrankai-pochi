@@ -36,6 +36,7 @@ RECORDS = [
     rec("momat", "576", "新しく始まった展", "2026-12-22", "2027-03-01"),
     rec("nmwa", "2026cinf", "終了未定の展", "2026-03-28", None, end_note="2027年1月中旬予定"),
     rec("mori", "old-initial", "初期取り込みの展", "2026-12-23", "2027-01-31", initial=True),
+    rec("kanagawamoma", "2026-a-collection1", "鎌倉別館の展", "2026-10-17", "2027-01-31", venue="鎌倉別館"),
 ]
 
 
@@ -112,6 +113,28 @@ class GenerateTest(unittest.TestCase):
         page = self.read("museums/tnm/index.html")  # テストデータに東博は無い
         self.assertIn("取得できていません", page)
         self.assertNotIn("開催中の展覧会はありません", page)
+
+    def test_museum_count_matches_records(self):
+        # 館数は展覧会の記録がある館の数(館マスタの数ではない)。記録の無い館は別に書く
+        n = len({r["museum"] for r in RECORDS})
+        self.assertIn(f"（{n}館）", self.read("index.html"))
+        lead = self.read("museums/index.html")
+        self.assertIn(f"展覧会を掲載している{n}館", lead)
+        self.assertIn(f"取得できていない館が{len(gs.MUSEUMS) - n}館", lead)
+
+    def test_venue_address(self):
+        page = self.read("ex/kanagawamoma/2026-a-collection1/index.html")
+        self.assertIn("神奈川県鎌倉市雪ノ下2-8-1", page)
+        self.assertNotIn("葉山町一色", page)
+        self.assertIn("葉山館（神奈川県三浦郡葉山町一色2208-1）", self.read("museums/kanagawamoma/index.html"))
+
+    def test_official_links_open_new_window(self):
+        # SOMPO美術館の規約(新しいウインドウで開く)。公式へのリンクは全館 target="_blank" rel="noopener"
+        page = self.read("museums/sompo/index.html")
+        for a in re.findall(r'<a [^>]*href="https://www\.sompo-museum\.org/[^"]*"[^>]*>', page):
+            self.assertIn('target="_blank"', a)
+            self.assertIn('rel="noopener"', a)
+        self.assertRegex(page, r'href="https://www\.sompo-museum\.org/"')
 
     def test_open_end_shown_as_text(self):
         self.assertIn("2027年1月中旬予定", self.read("ex/nmwa/2026cinf/index.html"))

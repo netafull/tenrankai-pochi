@@ -1,0 +1,23 @@
+{
+ "museum": "sompo",
+ "id": "2018-face2018",
+ "url": "https://www.sompo-museum.org/exhibitions/2018/face2018/",
+ "title": "FACE展 2018",
+ "category": null,
+ "start": "2018-02-24",
+ "end": "2018-03-30",
+ "end_note": null,
+ "parts": [],
+ "period_text": "2018.02.24（土）- 03.30（金）",
+ "venue": null,
+ "closed": "月曜日※展示替期間／年末年始 ※ 祝日・振替休日の場合は開館",
+ "hours": "10：00 ― 18：00（入館は閉館30分前まで）",
+ "fee": "一般 個人600円・前売／団体※500円、大学生 個人400円・前売／団体※300円、高校生以下 個人無料・前売／団体※無料",
+ "tentative": false,
+ "lastmod": "2026-08-18T14:47:17+09:00",
+ "first_seen": "2026-12-27",
+ "initial": true,
+ "detail_on": "2026-12-27",
+ "updated_on": "2026-12-27",
+ "history": []
+}

@@ -1,0 +1,23 @@
+{
+ "museum": "sompo",
+ "id": "2020-opening_exhibition2",
+ "url": "https://www.sompo-museum.org/exhibitions/2020/opening_exhibition2/",
+ "title": "開館記念展Ⅱ",
+ "category": null,
+ "start": "2020-07-18",
+ "end": "2020-09-04",
+ "end_note": null,
+ "parts": [],
+ "period_text": "2020.07.18（土）- 09.04（金）",
+ "venue": null,
+ "closed": "月曜日※／展示替期間／年末年始 ※ 祝日・振替休日の場合は開館",
+ "hours": "10:00 - 18:00（入館は閉館30分前まで）",
+ "fee": null,
+ "tentative": false,
+ "lastmod": "2020-09-05T09:45:38+09:00",
+ "first_seen": "2026-12-27",
+ "initial": true,
+ "detail_on": "2026-12-27",
+ "updated_on": "2026-12-27",
+ "history": []
+}

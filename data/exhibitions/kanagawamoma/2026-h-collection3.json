@@ -1,0 +1,29 @@
+{
+ "museum": "kanagawamoma",
+ "id": "2026-h-collection3",
+ "url": "https://www.moma.pref.kanagawa.jp/exhibition/2026-h-collection3/",
+ "title": "マルク・シャガール『ラ・フォンテーヌ寓話集』",
+ "category": "コレクション展",
+ "start": "2026-11-28",
+ "end": "2027-02-28",
+ "end_note": null,
+ "parts": [
+  {
+   "label": "前期",
+   "start": "2026-11-28",
+   "end": "2027-01-17"
+  }
+ ],
+ "period_text": "2026年11月28日 – 2027年2月28日",
+ "venue": "葉山館",
+ "closed": "月曜日（1月11日を除く）、12月28日– 1月4日",
+ "hours": "午前9時30分－午後5時（入館は午後4時30分まで）",
+ "fee": "一般250（150）円 20歳未満・学生150（100）円 65歳以上100円 高校生100円",
+ "tentative": false,
+ "lastmod": null,
+ "first_seen": "2026-12-27",
+ "initial": true,
+ "detail_on": "2026-12-27",
+ "updated_on": "2026-12-27",
+ "history": []
+}

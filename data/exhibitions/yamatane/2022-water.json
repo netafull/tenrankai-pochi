@@ -1,0 +1,34 @@
+{
+ "museum": "yamatane",
+ "id": "2022-water",
+ "url": "https://www.yamatane-museum.jp/exhibitions/2022/water.html",
+ "title": "水のかたち ―《源平合戦図》から千住博の「滝」まで―",
+ "category": "特別展",
+ "start": "2022-07-09",
+ "end": "2022-09-25",
+ "end_note": null,
+ "parts": [
+  {
+   "label": "前期",
+   "start": "2022-07-09",
+   "end": "2022-08-14"
+  },
+  {
+   "label": "後期",
+   "start": "2022-08-16",
+   "end": "2022-09-25"
+  }
+ ],
+ "period_text": "2022年7月9日(土)～9月25日(日)",
+ "venue": "山種美術館",
+ "closed": "月曜日 [7/18(月)、9/19(月)は開館、7/19(火)、9/20(火)は休館]",
+ "hours": "午前10時～午後5時(入館は午後4時30分まで)",
+ "fee": "一般1300円、中学生以下無料(付添者の同伴が必要です) 夏の学割 大学生・高校生500円 ※本展に限り、入館料が通常1000円のところ特別に半額となります。",
+ "tentative": false,
+ "lastmod": null,
+ "first_seen": "2026-12-27",
+ "initial": true,
+ "detail_on": "2026-12-27",
+ "updated_on": "2026-12-27",
+ "history": []
+}
