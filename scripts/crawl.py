@@ -278,7 +278,8 @@ def build_record(museum: str, e: mc.Entry, today: datetime.date) -> dict | None:
     if not per:
         return None
     title = mc.clean_title(e.title)[:200]
-    f = e.facts or {}
+    # 館のパーサーが overview_facts を通さずに作った値(一覧から取った値など)も、同じ後始末をかける
+    f = mc.sanitize_facts(e.facts or {})
     return {
         "museum": museum, "id": e.id, "url": e.url, "title": title, "category": e.category,
         "start": per["start"], "end": per["end"], "end_note": per["end_note"], "parts": per["parts"],

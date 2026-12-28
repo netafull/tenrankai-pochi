@@ -95,6 +95,12 @@ class OfflineCrawlTest(unittest.TestCase):
     def test_craft(self):
         self.assertEqual(self.rec("craft", "574")["start"], "2027-02-26")
 
+    def test_craft_fee_table_keeps_column_labels(self):
+        # 料金表の列見出し(個人・団体・割引料金)が金額と一緒に残る。スマートフォン用の重複欄は二重に拾わない(2026-12-27 監査)
+        self.assertEqual(self.rec("craft", "569")["fee"],
+                         "一般：個人 1,000円／団体（20名以上） 900円／割引料金 900円 "
+                         "大学生：個人 700円／団体（20名以上） 600円／割引料金 600円")
+
     def test_nmwa_open_end_kept_as_text(self):
         r = self.rec("nmwa", "2026cinf")
         self.assertIsNone(r["end"])

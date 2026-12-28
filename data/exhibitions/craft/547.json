@@ -12,7 +12,7 @@
  "venue": null,
  "closed": "月曜日",
  "hours": "午前9時30分-午後5時30分 ※入館時間は閉館30分前まで",
- "fee": "一般 900円 600円 800円 大学生 600円",
+ "fee": null,
  "tentative": false,
  "lastmod": "2023-12-27T11:31:48",
  "first_seen": "2026-12-24",
