@@ -28,7 +28,9 @@ ALL_LABELS = {lab: key for key, labs in FIELD_LABELS.items() for lab in labs}
 STOP_LABELS = ("主催", "共催", "後援", "協賛", "協力", "特別協力", "お問い合わせ", "問い合わせ", "チケット取扱い",
                "チケット販売", "前売券", "割引", "アクセス", "関連イベント", "関連プログラム", "展覧会公式サイト",
                "シェアする", "SHARE", "Share", "このページの先頭へ", "ページトップ", "PAGE TOP", "企画", "助成",
-               "巡回", "展示替え", "出品リスト", "作品リスト", "音声ガイド", "図録", "グッズ")
+               "巡回", "展示替え", "出品リスト", "作品リスト", "音声ガイド", "図録", "グッズ",
+               # 開館時間・休館日の後ろに続く案内(2026-12-27 監査で開館時間・休館日に混入していた見出し)
+               "交通", "場所")
 TEXT_LIMIT = {"venue": 120, "closed": 240, "hours": 240, "fee": 240}
 
 
@@ -60,10 +62,47 @@ def nfkc(s: str) -> str:
     return unicodedata.normalize("NFKC", s or "")
 
 
+_AMOUNT = re.compile(r"円|無料")
+
+
+def _flatten_fee_table(m: re.Match) -> str:
+    """料金表(1行目が列見出し、2行目以降が「区分の見出し＋金額」)を、行ごとに
+    「一般：個人 1,000円／団体（20名以上） 900円」の1行にする。
+    表をセルごとの行に分けると列見出し(個人・団体・当日・前売など)が金額から離れて落ちるため(2026-12-27 監査)。
+    形が合わない表はそのまま返す(ほかの欄・ほかの館の読み取りを変えない)。"""
+    tbl = m.group(0)
+    if "円" not in tbl:
+        return tbl
+    rows = []
+    for tr in re.findall(r"<tr\b[^>]*>(.*?)</tr>", tbl, flags=re.S | re.I):
+        rows.append([clean_title(c) for c in re.findall(r"<t[hd]\b[^>]*>(.*?)</t[hd]>", tr, flags=re.S | re.I)])
+    rows = [r for r in rows if any(r)]
+    if len(rows) < 2:
+        return tbl
+    head = rows[0]
+    if any(_AMOUNT.search(c) for c in head) or sum(1 for c in head if c) < 2:
+        return tbl
+    out = []
+    for r in rows[1:]:
+        if len(r) == len(head):
+            label, vals, cols = r[0], r[1:], head[1:]
+        elif len(r) == len(head) + 1:   # 左上の空きセルが無い表
+            label, vals, cols = r[0], r[1:], head
+        else:
+            return tbl
+        if not label or _AMOUNT.search(label) or not any(_AMOUNT.search(v) for v in vals):
+            return tbl
+        cells = [f"{c} {v}".strip() for c, v in zip(cols, vals) if v]
+        out.append(f"{label}：" + "／".join(cells))
+    return "".join(f"<p>{htmllib.escape(x)}</p>" for x in out)
+
+
 def html_to_lines(fragment: str) -> list[str]:
-    """HTML を行のリストにする(script・style・コメントは捨てる。ブロック要素と<br>で改行)。"""
+    """HTML を行のリストにする(script・style・コメントは捨てる。ブロック要素と<br>で改行)。
+    列見出しのある料金表は、行ごとに区分と金額をまとめた1行にする(_flatten_fee_table)。"""
     s = re.sub(r"<!--.*?-->", " ", fragment or "", flags=re.S)
     s = re.sub(r"<(script|style|noscript|svg)\b[^>]*>.*?</\1>", " ", s, flags=re.S | re.I)
+    s = re.sub(r"<table\b[^>]*>.*?</table>", _flatten_fee_table, s, flags=re.S | re.I)
     s = re.sub(r"<br\s*/?>", "\n", s, flags=re.I)
     s = re.sub(r"</?(p|div|li|ul|ol|dt|dd|dl|tr|td|th|table|h[1-6]|section|article|header|footer|span class=\"-period[^\"]*\")\b[^>]*>",
                "\n", s, flags=re.I)
@@ -109,17 +148,22 @@ def _is_stop(line: str) -> bool:
     # 住所・電話・URLの行から先は開催概要ではない(別会場の案内や説明文を拾わない)
     if re.match(r"^(〒|TEL|Tel|tel|電話)", t) or "http://" in t or "https://" in t:
         return True
+    # 著作権表示(「©2023 …」「(C) …」)は欄の値ではない
+    if re.match(r"^(©|Ⓒ|\(C\)|（C）)", t):
+        return True
     return t in STOP_LABELS or any(t.startswith(s + "：") or t.startswith(s + ":") for s in STOP_LABELS)
 
 
-def extract_fields(lines: list[str], start_at: int = 0, max_lines: int = 12) -> dict:
+def extract_fields(lines: list[str], start_at: int = 0, max_lines: int = 12, window: int | None = None) -> dict:
     """開催概要の見出しと値を拾う。{"period": [行...], "venue": [...], ...}。
     最初の「会期」見出しの位置から読み始め、止めの見出し(主催・お問い合わせ等)か max_lines で各欄を打ち切る。
-    同じ欄が2回出たら最初のものを使う(説明文中の「会期」は見出し行ではないので拾わない)。"""
+    同じ欄が2回出たら最初のものを使う(説明文中の「会期」は見出し行ではないので拾わない)。
+    window を渡すと、読み始めから window 行だけを見る(開催概要が冒頭の数行だけで、下に関連イベントの
+    「時間」「会場」が続く館で、イベントの値を拾わないため)。"""
     out: dict[str, list[str]] = {}
     cur = None
     count = 0
-    for ln in lines[start_at:]:
+    for ln in lines[start_at:(start_at + window) if window else None]:
         key, rest = _label_of(ln)
         if key:
             if key in out:
@@ -170,9 +214,63 @@ def clip(lines: list[str] | None, limit: int) -> str | None:
     return s if len(s) <= limit else s[:limit].rstrip() + "…"
 
 
-def overview_facts(lines: list[str]) -> dict:
-    """個別ページの行から {period_text, period_extra, venue, closed, hours, fee} を作る。"""
-    f = extract_fields(lines, find_overview_start(lines))
+# --- 欄の値の後始末(2026-12-27 監査: 開館時間などへの文章混入・観覧料の料金区分欠け) ---
+# 料金表を _flatten_fee_table でまとめた行(「一般：個人 1,000円／団体 900円」)
+_TABLE_ROW = re.compile(r"^[^：]{1,40}：.*(円|無料).*／")
+_BARE_AMOUNT = re.compile(r"^[0-9０-９,，]+\s*円$")
+# 区分の名前が無いまま金額が続く観覧料(「一般 1,400円 1,120円 1,120円 890円」)。どの金額が何の料金か読めない
+_UNLABELED_FEE = re.compile(r"\d\s*円\s*[）)]?\s+[\d,]+\s*円")
+# 関連イベント(講演会・ギャラリートーク等)の欄の言葉。開館時間・会場に入っていたらイベントの値を拾っている
+_EVENT_WORDS = re.compile(r"定員|申込|申し込み|参加費|参加無料|整理券|ギャラリートーク|講演会|対談|鑑賞プログラム|"
+                          r"解説します|日程\s*[:：]|手話通訳|予約制")
+# 開館時間・休館日の値の後ろに続いてしまった別の案内(著作権表示・場所・交通・「詳しくはこちら」のリンク文字)
+_TAIL = re.compile(r"\s*(?:©|Ⓒ|\(C\)|（C）|(?<!\S)場所\s|(?<!\S)交通\s|(?<!\S)\S*詳細はこちら|(?<!\S)詳しくは).*$", re.S)
+_T = r"\d{1,2}\s*(?:時(?:\s*\d{1,2}\s*分)?|[:：]\s*\d{2})"
+# 休館日の値の末尾に入った開館時間(「…年末年始(…)午前10時～午後5時（入館は、午後4時30分まで）」
+# 「毎週月曜日 時間：10:00～20:00(入館は閉館の30分前まで…)」)。見出し「時間：」ごと開館時間へ移す
+_HOURS_IN_CLOSED = re.compile(rf"(?:(?:開館|開室)?時間\s*[:：]\s*)?(?:午前\s*)?{_T}\s*[～〜~\-－–—ー]\s*(?:午後\s*)?{_T}\s*[（(](?:入館|入場)は[^）)]*[）)]$")
+_FIRST_TIME = re.compile(r"^\D{0,2}?(午前|午後)?\s*(\d{1,2})\s*(?:[:：]\s*\d{2}|時)")
+
+
+def _event_time(hours: str) -> bool:
+    """開館時間が正午以降に始まる(「14:00-15:00」「18:00 定員…」)なら、イベントの時刻を拾っている。"""
+    m = _FIRST_TIME.match(nfkc(hours))
+    return bool(m) and (m.group(1) == "午後" or int(m.group(2)) >= 12)
+
+
+def sanitize_facts(facts: dict) -> dict:
+    """venue/closed/hours/fee の値から、別の欄の文章が混ざったものを落とす。混ざった部分だけ切れるものは切り、
+    値そのものがイベント等のものなら None にする(公式ページで確認してもらう。推測で値を作らない)。
+    観覧料は、区分の名前が無いまま金額が続くもの(どの金額が何の料金か読めない)を None にする。"""
+    out = dict(facts)
+    for k in ("hours", "closed"):
+        v = out.get(k)
+        if v:
+            v = _TAIL.sub("", v).strip() or None
+        out[k] = v
+    closed = out.get("closed")
+    if closed:
+        m = _HOURS_IN_CLOSED.search(closed)
+        if m:
+            out["closed"] = closed[:m.start()].strip() or None
+            if not out.get("hours"):
+                out["hours"] = re.sub(r"^(?:開館|開室)?時間\s*[:：]\s*", "", m.group(0).strip())
+    hours = out.get("hours")
+    if hours and (_EVENT_WORDS.search(hours) or _event_time(hours)):
+        out["hours"] = None
+    venue = out.get("venue")
+    if venue and _EVENT_WORDS.search(venue):
+        out["venue"] = None
+    fee = out.get("fee")
+    if fee and _UNLABELED_FEE.search(nfkc(fee)):
+        out["fee"] = None
+    return out
+
+
+def overview_facts(lines: list[str], window: int | None = None) -> dict:
+    """個別ページの行から {period_text, period_extra, venue, closed, hours, fee} を作る。
+    最後に sanitize_facts で混入・料金区分の欠けを落とす。window は extract_fields と同じ。"""
+    f = extract_fields(lines, find_overview_start(lines), window=window)
     per = f.get("period") or []
     facts = {k: clip(f.get(k), TEXT_LIMIT[k]) for k in ("closed", "hours")}
     # 会場は最初の1行だけ(住所・アクセス案内・ナビの文字を拾わない)
@@ -181,12 +279,18 @@ def overview_facts(lines: list[str]) -> dict:
     # 観覧料は金額の書かれた行だけ、先頭から4行まで(割引・販売方法の注記は載せない)
     raw_fee = f.get("fee") or []
     fee = []
+    table_seen = False
     for i, ln in enumerate(raw_fee):
         if ln.startswith(("※", "・", "*", "＊")):
             continue
         has_yen = re.search(r"円|無料", ln) and len(ln) <= 80
         # 「前売」「当日」「［平日］」のような短い見出しは、次の行が金額のときだけ残す
         is_head = len(ln) <= 8 and i + 1 < len(raw_fee) and re.search(r"円|無料", raw_fee[i + 1])
+        if table_seen and (is_head or _BARE_AMOUNT.match(ln)):
+            # 料金表のあとに同じ料金をスマートフォン用に並べ直した欄が続く館がある(国立工芸館)。二重に拾わない
+            continue
+        if _TABLE_ROW.match(ln):
+            table_seen = True
         if has_yen or is_head:
             fee.append(ln)
         if sum(1 for x in fee if re.search(r"円|無料", x)) >= 4:
@@ -201,7 +305,7 @@ def overview_facts(lines: list[str]) -> dict:
                 break
     facts["period_text"] = per[0] if per else None
     facts["period_extra"] = "\n".join(per[1:6])
-    return facts
+    return sanitize_facts(facts)
 
 
 def slug_from_url(url: str, strip_ext: bool = True) -> str:

@@ -3,7 +3,7 @@
 一覧: 展覧会のサイトマップ /exhibition-sitemap.xml(1990年〜の約580件と lastmod)。1リクエスト。
 サイトマップには展覧会名・会期が無いので、個別ページ /exhibition/<番号>/ を読む。
 古い展覧会まで毎日たどらないよう、日次は「記録済み」か「lastmod が直近 DAILY_WINDOW_DAYS 日以内」のものだけを対象にする。
-個別: og:title(「展覧会：<名前> | 東京都写真美術館」)・会期・休館日・観覧料。
+個別: og:title(「展覧会：<名前> | 東京都写真美術館」)・会期・休館日・観覧料(「開催期間」から OVERVIEW_WINDOW 行だけ)。
 過去分(--backfill): lastmod が BACKFILL_SINCE 以降のもの(古い展覧会ページの一括更新が2025〜2026年にあり、それ以前は未取り込み)。
 ID: 「x<番号>」。
 """
@@ -51,8 +51,12 @@ def list_entries(get, today, known=None, backfill=False):
     return mc.ListResult(entries, notes=[f"sitemap {len(rows)}件"])
 
 
+# 開催概要は「開催期間」の行から数行(休館日・料金)だけ。その下の関連イベントの「時間」「会場」を拾わない(2026-12-27 監査)
+OVERVIEW_WINDOW = 6
+
+
 def parse_detail(html, entry=None, today=None):
-    facts = mc.overview_facts(mc.html_to_lines(html))
+    facts = mc.overview_facts(mc.html_to_lines(html), window=OVERVIEW_WINDOW)
     t = mc.og_title(html) or mc.page_title(html)
     if t:
         t = t.split(" | ")[0].strip()
