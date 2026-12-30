@@ -42,6 +42,7 @@
   {"name": "100均ポチ", "desc": "ダイソーの新商品", "url": "https://100kin.netaful.jp/"},
   {"name": "ガチャポチ", "desc": "ガチャの新作", "url": "https://gacha.netaful.jp/"},
   {"name": "SA・PAポチ", "desc": "高速道路の駐車場と設備", "url": "https://sapa.netaful.jp/"},
+  {"name": "食べ物の重さポチ", "desc": "食べ物の実測の重さ", "url": "https://omosa.netaful.jp/"},
   {"name": "新発売ポチ", "desc": "新商品を発売日でまとめて", "url": "https://shinhatsubai.netaful.jp/"},
   {"name": "ニュースポチ", "desc": "ブログの新着をまとめて", "url": "https://news.netaful.jp/"}
  ],
