@@ -3,6 +3,40 @@
  "site": "tenrankai",
  "site_name": "展覧会ポチ",
  "site_url": "https://tenrankai.netaful.jp/",
- "generated": "2026-12-31T08:02:16+09:00",
- "items": []
+ "generated": "2027-01-01T08:02:14+09:00",
+ "items": [
+  {
+   "id": "tenrankai:tnm:p2778",
+   "title": "宋時代へのあこがれ―中国と日本をつなぐ美の古典―",
+   "url": "https://tenrankai.netaful.jp/ex/tnm/p2778/",
+   "date": "2027-01-01",
+   "note": "開幕・3月22日まで",
+   "brand": "東京国立博物館",
+   "source": "tenrankai",
+   "source_name": "展覧会ポチ",
+   "icon": null
+  },
+  {
+   "id": "tenrankai:tnm:p2775",
+   "title": "特集 博物館に初もうで —羊（よう）こそメェ～でたきヒツジたち―",
+   "url": "https://tenrankai.netaful.jp/ex/tnm/p2775/",
+   "date": "2027-01-01",
+   "note": "開幕・1月31日まで",
+   "brand": "東京国立博物館",
+   "source": "tenrankai",
+   "source_name": "展覧会ポチ",
+   "icon": null
+  },
+  {
+   "id": "tenrankai:kyuhaku:pre204",
+   "title": "徳川美術館所蔵 国宝 初音の調度",
+   "url": "https://tenrankai.netaful.jp/ex/kyuhaku/pre204/",
+   "date": "2027-01-01",
+   "note": "開幕・1月31日まで",
+   "brand": "九州国立博物館",
+   "source": "tenrankai",
+   "source_name": "展覧会ポチ",
+   "icon": null
+  }
+ ]
 }
